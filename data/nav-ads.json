@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T20:54:44+00:00",
+ "generatedAt": "2026-11-29T02:03:33+00:00",
  "tokenType": "public",
  "lookbackDays": 8,
  "municipalities": [
@@ -7,6 +7,31 @@
  ],
  "count": 369,
  "ads": [
+  {
+   "id": "nav-4a1d7308-bae6-49e2-867a-72c2c1b0248b",
+   "uuid": "4a1d7308-bae6-49e2-867a-72c2c1b0248b",
+   "title": "Baker/Pizzabaker (fatayer, manakish, pide, pizza og nanbrød)",
+   "jobtitle": "Pizzabaker",
+   "employer": "Kebabish Original Oslo As",
+   "location": "OSLO, OSLO",
+   "postalCode": "0187",
+   "published": "2026-11-28T23:41:05+01:00",
+   "updated": "2026-11-28T23:41:49.884018+01:00",
+   "expires": "2026-12-19T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4a1d7308-bae6-49e2-867a-72c2c1b0248b",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "2026-11-28",
+   "occupations": [
+    "Reiseliv og mat / Kokk"
+   ],
+   "description": "Kebabish i Oslo søker en erfaren baker til vårt kjøkken! Vi ser etter deg som kan bake fatayer, manakish, pide, pizza og nanbrød. Hos oss får du en viktig rolle i å levere ferske og smakfulle bakervarer av høy kvalitet til våre gjester.\n\nHva vi ser etter\n\n• \nDu har praktisk erfaring som baker, pizzabaker eller spesialbaker (muallem muajanat) med bakst fra Midtøsten, Nord-Afrika, Tyrkia eller Sør-Asia.\n\n• \nDu har god erfaring med gjærdeig, steketemperaturer og ulike ovnstyper (for eksempel steinoven, pizzaovn eller tandoor).\n\n• \nDu er punktlig, samarbeidsvillig og trives med et høyt arbeidstempo.\n\n• \nSpråk: Det er en fordel om du snakker noe norsk eller engelsk, men god praktisk bakerfaring er det aller viktigste for oss.\n\nArbeidsoppgaver\n\n• \nTilberedning av ulike typer deig, fyll og krydderblandinger etter oppskrift.\n\n• \nUtbaking og steking av fatayer, manakish, pide, pizza og ferskt nanbrød.\n\n• \nSørge for god flyt, jevn kvalitet og effektivitet på kjøkkenet i travle perioder.\n\n• \nHolde arbeidsstasjonen og ovnene rene og ryddige i tråd med kravene til hygiene og IK-mat.\n\nVi tilbyr\n\n• \nEt hyggelig, uformelt og inkluderende arbeidsmiljø.\n\n• \nMulighet for rask oppstart og praktisk prøvedag på kjøkkenet."
+  },
   {
    "id": "nav-aa2a0cc4-0e65-4778-87f5-2c5ab9c8fe0b",
    "uuid": "aa2a0cc4-0e65-4778-87f5-2c5ab9c8fe0b",
@@ -56,6 +81,31 @@
     "Transport og lager / Tog-, sporvogn- og vegtrafikk"
    ],
    "description": "Avask Matter og Mopper AS søker serviceinnstilte og pålitelige sjåfører med førerkort klasse B.\n\nVi er en etablert bedrift i Oslo som tilbyr matteservice, matteutleie, moppeutleie og vaskeritjenester til bedriftskunder. Vi søker nå engasjerte medarbeidere som ønsker å bli en del av vårt team.\n\nArbeidsoppgaver:\n\n• \nLevering og henting av matter, mopper, kluter og andre produkter hos våre kunder.\n\n• \nGjennomføring av tildelte kjøreruter.\n\n• \nLasting og lossing av varer.\n\n• \nKundekontakt og god kundeservice.\n\n• \nEnkle lager- og vaskerioppgaver ved behov.\n\nKvalifikasjoner:\n\n• \nGyldig førerkort klasse B.\n\n• \nErfaring med varebil og distribusjon er en fordel, men ikke et krav.\n\n• \nGode kommunikasjonsevner på norsk eller engelsk.\n\n• \nEvne til å arbeide selvstendig og effektivt.\n\n• \nMå kunne håndtere fysisk arbeid.\n\nPersonlige egenskaper:\n\n• \nPålitelig, punktlig og ansvarsbevisst.\n\n• \nServiceinnstilt og positiv.\n\n• \nStrukturert og løsningsorientert.\n\n• \nFleksibel og samarbeidsvillig.\n\n• \nTar godt vare på firmabil, utstyr og kundenes eiendeler.\n\nVi tilbyr:\n\n• \nVikariat med mulighet for fast ansettelse.\n\n• \nForutsigbare lønnsbetingelser.\n\n• \nFleksibel arbeidshverdag med varierende kjøreruter.\n\n• \nGarantert ordinær lønn tilsvarende 7,5 timer per arbeidsdag ved full stilling, også når dagens arbeidsoppgaver avsluttes tidligere.\n\n• \nNødvendig opplæring.\n\n• \nEt hyggelig og inkluderende arbeidsmiljø.\n\n• \nPensjons- og forsikringsordninger.\n\nArbeidsstedet er vårt vaskeri i Tvetenveien 152, 0671 Oslo, med kjøreruter i Oslo og øvrige deler av Østlandet.\n\nAvask Matter og Mopper AS er en Miljøfyrtårn-sertifisert bedrift og en del av Akershus Vask AS.\n\nVi vurderer søknader fortløpende og ser frem til å høre fra deg!"
+  },
+  {
+   "id": "nav-efb7b1e0-f014-48f3-8ea4-07c659081f1c",
+   "uuid": "efb7b1e0-f014-48f3-8ea4-07c659081f1c",
+   "title": "Control Systems Engineer",
+   "jobtitle": "",
+   "employer": "Photoncycle",
+   "location": "OSLO, OSLO",
+   "postalCode": "0010",
+   "published": "2026-11-28T00:03:40.041+01:00",
+   "updated": "2026-11-29T01:00:54.48953+01:00",
+   "expires": "2027-05-28T00:00:00+02:00",
+   "applicationDue": "",
+   "applicationUrl": "https://thehub.io/jobs/6b0a1a5c00e34177315e10cd",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/efb7b1e0-f014-48f3-8ea4-07c659081f1c",
+   "sourceurl": "https://thehub.io/jobs/6b0a1a5c00e34177315e10cd",
+   "source": "IMPORTAPI",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "",
+   "starttime": "",
+   "occupations": [
+    "IT / Utvikling"
+   ],
+   "description": "Photoncycle is reimagining the energy landscape by delivering energy as a service. Our mission is to build, install, own, and operate a fleet of distributed energy storage systems and the digital infrastructure required to function as an aggregator under the EU Clean Energy Package 4 and Directive 2019/944. We empower prosumers and local energy communities by enabling flexible, decentralized participation in energy markets. Photoncycle is financed by venture capital, with Lifeline Ventures, one of the leading early-stage investors in the Nordics, as the largest external owner.\n\nThe Role\nWe are seeking a Technology Developer to play a key role in the development of Control Systems for the Energy Management Platform of our household energy units. These systems translate dispatch schedules from our Optimization Engine into real-time control signals for the various subsystems — including battery, thermal, and chemical storage — ensuring safe, efficient, and adaptive operation under uncertainty.\nThis role will work closely with the developer responsible for the Data Analytics and Optimization Engine, forming a core part of our Software Development team.\n\nKey Responsibilities\n• Design and implement the embedded control system that governs real-time operation of the household energy unit.\n\n• Support specialists from other engineering disciplines to design, document, and test control strategies for the household energy unit using a model-based development approach.\n\n• Implement Model Predictive Control (MPC) and rolling horizon planning strategies to anticipate and adapt to changing conditions (e.g., weather, solar PV output, user behavior).\n\n• Translate high-level dispatch schedules into actionable setpoints for subsystems, balancing energy efficiency, safety, and user comfort.\n\n• Implement control process control sequences using state machines for deployment on real-time embedded systems.\n\n• Implement Continuous Integration and Continuous Delivery/Deployment (CI/CD) practices for the Energy Management Platform.\n\n• Conduct Verification and Validation of requirements using hardware-in-the-loop (HIL) and software-in-the-loop (SIL) to ensure robust and reliable system behavior.\n\n• Collaborate with a cross-functional software development team to integrate the control systems with the broader energy platform and fleet management system.\n\nQualifications\n• Strong background in control systems engineering, with a focus on embedded systems and real-time control. Hands-on experience with implementation of Model Predictive Control (MPC) in uncertain environments is a strong plus.\n\n• Hands-on experience with embedded systems software development, verification, and validation in C# and C++ using ARM-based processors. Experience with PLCs and IEC 61131-3-based programming is considered a plus.\n\n• Proficiency in model-based control design leveraging tools such as Matlab, Amesim, and DWSIM. Experience with Functional Mockup Units (FMUs) is a strong differentiator.\n\n• Familiarity with CI/CD pipelines for embedded software is a strong plus.\n\n• Knowledge of energy systems, thermal/electrical storage, or household energy applications is desirable.\n\n• Comfortable working in a fast-paced, collaborative startup environment.\n\nWhat We Offer\nWe hope that you find our journey ahead as exciting as we do. We have invested significantly in our technology, and you will now be an integral part of securing state-of-the-art quality to our products. Your work and your impact will be central to the company's future success and growth.\nAt Photoncycle, you can expect favourable conditions, and an exceptional opportunity for your professional journey that include:\n• A chance to shape the future of decentralized energy systems.\n\n• Work on cutting-edge technology with real-world climate impact.\n\n• A collaborative, mission-driven team culture.\n\n• A centrally located office in Forskningsparken with excellent infrastructure and amenities (wardrobe with showers, bike parking and wash, gym, free beer on Fridays, sport groups, social gatherings).\n\n• A flexible work culture that encourages in-person collaboration, with one designated focus day per week for remote work.\n\nNext step\nFeel free to apply via the apply button. At this stage we only require a copy of your CV or LinkedIn profile."
   },
   {
    "id": "nav-317ebb44-8e7a-4ac8-9ea5-ebf5f476d9a2",
@@ -9222,56 +9272,6 @@
     "Reiseliv og mat / Kokk"
    ],
    "description": "Vil du bli en del av et spennende japansk konsept?\n\nVi søker kokker til vår japanske restaurant i Oslo sentrum. Genji Izakaya ønsker å gi gjestene en opplevelse av japansk kultur gjennom mat, drikke og interiør.\n\nDa trenger vi gode kollegaer, Er du den vi ser etter?\n\nVi søker energiske, positive og initiativrike personer som er med på å skape gode opplevelser for våre gjester, liker å jobbe i team og du må jobbe systematisk og effektivt i et profesjonelt hektisk kjøkken. Andre egenskaper er at du er fleksibel, kan håndtere stress og er lojal. Har stor interesse for mat og drikke.\n\nBeherske et av språkene norsk/svensk eller engelsk.\n\nØnskede kvalifikasjoner\n\n• \nErfaring med a la carte servering.\n\n• \nGod arbeidsmoral.\n\n• \nPositiv og vil yte den beste servicen til gjestene.\n\n• \nLiker å jobbe i høyt tempo.\n\n• \nRyddig og løsningsorientert\n\nStilling\n\nHeltidsstilling.\n\nArbeidstid\n\nMandag-søndag kl: 15.30 - 23.00\n\nDagtid, kveld, helg\n\nVi tilbyr\n\nEt godt og uformelt arbeidsmiljø.\n\nDu blir en del av et team og er med på videreutvikle et spennende konsept.\n\nGrundig opplæring."
-  },
-  {
-   "id": "nav-34ef72a2-4f8d-4d57-b827-44a107c21061",
-   "uuid": "34ef72a2-4f8d-4d57-b827-44a107c21061",
-   "title": "Senior Integration Engineer",
-   "jobtitle": "",
-   "employer": "Monil AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0010",
-   "published": "2026-11-21T00:02:33.739+01:00",
-   "updated": "2026-11-24T11:01:53.191242+01:00",
-   "expires": "2027-05-23T00:00:00+02:00",
-   "applicationDue": "",
-   "applicationUrl": "https://thehub.io/jobs/6b00df9911b481613b57e865",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/34ef72a2-4f8d-4d57-b827-44a107c21061",
-   "sourceurl": "https://thehub.io/jobs/6b00df9911b481613b57e865",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "",
-   "occupations": [
-    "IT / Utvikling"
-   ],
-   "description": "Monil is building technology that helps farmers manage their animals through virtual fencing. As we grow, our systems need to support more customers, more activity, and increasingly complex operations.\nWe are looking for a Senior Integration Engineer to take ownership of the integration lifecycle at Monil - from technology decisions and design to implementation and operations. You will connect our business systems with each other and with our product platform, helping data flow reliably and processes run with less manual work.\nJoining Monil means becoming part of a fast-growing company where the integrations you build will play a key role in enabling our next stage of growth. You will have the opportunity to shape how our systems work together, make technology decisions, and see your work make a difference across the business. If you enjoy building, taking ownership, and growing alongside a company with big ambitions, this is an exciting time to come on board.\nAt Monil, growing the company is a team sport - we roll up our sleeves, turn ideas into reality, and see the impact of what we build.\n\nYour role\nYou will shape and develop Monil’s integration capabilities, making practical technology and architecture decisions while delivering solutions that address real business needs.\nWorking closely with Business Technology colleagues, product engineering teams, business stakeholders, and external partners, you will own integrations throughout their lifecycle. This includes improving existing solutions, building new ones, and evolving or retiring them as our needs change.\n\nWhat you will do\nMake technology and design decisions\n• Own integrations and microservices throughout their lifecycle - from technology choices and design to development and operations.\n\n• Connect our business systems and product platform, automating processes and reducing manual work.\n\n• Build secure, reliable solutions with reusable components, automated testing, and effective monitoring.\n\n• Collaborate across teams to understand needs, troubleshoot issues, and continuously improve solutions.\n\nWhat you bring\n• Experience designing, building, and operating integrations, APIs, or microservices in production.\n\n• Python skills\n\n• Experience using Claude to support integration development, with careful review and validation of generated code.\n\n• Proficiency with Git, automated testing, and deployment practices.\n\n• Experience with event-driven architectures, cloud services, and infrastructure as code.\n\n• Sound technical judgment and the ability to communicate clearly with both technical and non-technical colleagues.\n\nYou do not need experience with every technology we use - we value strong engineering fundamentals, curiosity, and the ability to learn.\n\nHow you work\nYou enjoy making technical decisions and turning them into working solutions. You take ownership, keep things practical, and balance delivery speed with reliability. You collaborate openly, share knowledge, and adapt as Monil grows.\n\nWhat success looks like\n• Business systems and the product platform exchange data securely and reliably.\n\n• Integrations have clear ownership throughout their lifecycle.\n\n• New integrations are easier and faster to deliver through reusable components and practical standards.\n\n• Business processes require fewer manual steps and handovers.\n\n• Problems are detected early and are straightforward to diagnose and resolve.\n\n• Solutions remain understandable and maintainable as Monil grows."
-  },
-  {
-   "id": "nav-c8d7e989-1cd5-455e-a242-8193c341d2d4",
-   "uuid": "c8d7e989-1cd5-455e-a242-8193c341d2d4",
-   "title": "Senior UX/Service Designer in Oda Systems",
-   "jobtitle": "",
-   "employer": "Oda",
-   "location": "OSLO, OSLO",
-   "postalCode": "0010",
-   "published": "2026-11-21T00:01:17.619+01:00",
-   "updated": "2026-11-24T11:04:06.279788+01:00",
-   "expires": "2026-11-29T00:00:00+01:00",
-   "applicationDue": "Snarest",
-   "applicationUrl": "https://thehub.io/jobs/6b00df4d11b481613b57b3f0",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c8d7e989-1cd5-455e-a242-8193c341d2d4",
-   "sourceurl": "https://thehub.io/jobs/6b00df4d11b481613b57b3f0",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "",
-   "occupations": [
-    "IT / Interaksjonsdesign"
-   ],
-   "description": "The opportunity\nYou'll design the tools that get groceries onto millions of doorsteps: not what shoppers see, but the systems used by people working in logistics operations at our fulfillment centers.\nOda’s mission is to build the world’s most efficient retail system, so people have space for life. A huge part of that is our sophisticated fulfillment and delivery system, designed and built entirely by us. It packs and delivers nearly half a million items every day to around 80.000 homes and businesses across Norway and Sweden. What we’ve built is second-to-none in the world when it comes to efficiency, and it’s held together by internal tools and processes that make the jobs of operators and drivers easy, fast, ergonomic, and smooth. That's where you come in.\nYou'll work in close collaboration with our colleagues in both Norway and at our sister company Mathem in Stockholm, and you’ll help us on the path to launching Oda Systems in new markets as we find customers who want to work with us to bring the most efficient solution for online groceries to more parts of the world.\n\nThe role\nService/UX designers play a major part in the design of our processes and tooling. Great processes are as much about ergonomics, workflow, physical space, team structures, and incentives as they are about screens. You’ll get the chance to not only work on software solutions but also consider how digital experiences should best interact with hardware/machinery, the physical space they’re situated in, and last but not least the operator routines around them. That combination is what makes logistics design at Oda different from most UX roles: you're never just designing a screen, you're designing a multi-dimensional workflow.\nYou’ll join the Delivery team within Oda’s Logistics platform, which is responsible for everything that happens out on the road. You’ll design the best possible experience for employees working with everything from capacity and route planning to traffic coordination, delivering groceries to customers, and leaders following up drivers and operations. While we’re happy with today’s processes, we’re not satisfied: there is a ton to be done to make things more efficient, more automated, and smarter, so that we have even better control over capacity, drivers have a better workday, and customers get their food on time and in full.\nYou'll work embedded in a cross-functional team, closely collaborating with other disciplines – Product Management, Engineering, Data and Insight, and Logistics development. This is a hands-on, office-based role. You'll be at our Fulfillment Center in Lier regularly, and at our Tøyen office most of the week (most of the team is at Tøyen at least 3 days a week). You’ll use AI actively in your processes, and contribute to driving agentic UX forwards.\n\nWhat you'll do in Oda\n• Lead big projects from start to finish: own them from the initial idea through concept, design, prototyping, implementation, testing, and follow-up after launch, working closely with your product team, as well as stakeholders in Logistics. You should feel comfortable putting on the PM hat and driving projects.\n\n• Conduct UX research and data analysis: observe what’s going on in operations, run workshops with your team and stakeholders, look at the data, gather feedback in operations.\n\n• Communicate and present your work to peers as well as stakeholders, showing your process, and the impact of your designs.\n\n• Map and model complex, systemic workflows.\n\n• Design user interfaces and build prototypes. You don’t have to be a pixel perfectionist, but you will draw screens. Prototype in Figma, or directly in code – whatever’s the fastest way to test an idea, with room to ship and test changes in production alongside developers.\n\n• Work closely with teammates and stakeholders all the way from ideation to roll-out, rather than handing off at the end of a solo-design process.\n\n• Contribute to setting the direction of the Delivery team, which determines its own projects based on company strategy\n\n• Work with other designers to spar, give feedback, and build a stronger design community across Oda.\n\nWhat we're looking for 🌟\n• At least 8 years of experience in UX, interaction, or service design, in-house or agency, with a portfolio showing full ownership from insight to shipped product\n\n• A full-stack design attitude: insight, concept, structure, and visual design, without waiting for handovers. Being open to being hands-on both on the warehouse floor and in our codebase.\n\n• Very solid fundamentals in product sense and design: demonstrated insight-centric process, root cause analysis, work framed in desired outcomes, ability to distill complexity.\n\n• Speed over perfection: You understand the importance of shipping fast, learning, and iterating over polishing a \"perfect\" blueprint. You leverage the advantage we have with having short feedback loops with our end-users.\n\n• A track record of driving process change: not just shipping a solution, but bringing the operators who'll use it along with you.\n\n• You already use AI as part of your own design process: you're genuinely interested in an AI-enhanced product development workflow, not just AI features bolted onto Figma.\n\n• Fluent English. Intermediate Norwegian or Swedish is a strong plus, since you'll be working directly with traffic coordinators, drivers, and leaders on-site.\n\n• Previous logistics experience is a plus, not a requirement.\n\nWhat we offer 🚀\n• A flexible schedule built around a healthy work-life balance.\n\n• Modern, empowered product teams: democratized data access, good tools, a sustainable pace. We ship, and you will immediately see the impact of your work.\n\n• A team that's actively working AI into both design and development, not just talking about it, and genuinely open to designers who want to prototype or write code.\n\n• A design community across all Oda teams: UX design, Service design, Digital design, UX research, Content design, and Graphic design.\n\n• A culture that values kindness, transparency, and taking action over process for its own sake.\n\n• A modern office at Tøyen with an amazing subsidized canteen by Naked Lunch, bike parking, and a great rooftop terrace.\n\nYou'll be working with people who are ambitious about logistics in a way most designers never get to be. Come build the future with us!\n\nOda is committed to being an inclusive community, cultivating diversity, equity, and belonging into our everyday workplace culture. When hiring for our team, we welcome the unique contributions that people can add with different cultural backgrounds, ethnicity, race, gender, gender identity and expression, nationality, age, languages spoken, color, religion, disability, sexual orientation, education and beliefs. If you have a disability such as a hearing, visual impairment or any other neurodivergent need that requires accommodating during the hiring process, please let us know in advance. You can do this by contacting the job owner or hiring manager.\nPlease apply latest November 29th.\nWe look forward to hearing from you! 💛"
   }
  ]
 }
