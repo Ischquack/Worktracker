@@ -1,12 +1,112 @@
 {
- "generatedAt": "2026-12-06T11:51:57+00:00",
+ "generatedAt": "2026-12-06T21:16:20+00:00",
  "tokenType": "public",
  "lookbackDays": 8,
  "municipalities": [
   "OSLO"
  ],
- "count": 402,
+ "count": 403,
  "ads": [
+  {
+   "id": "nav-cbe9903b-dee6-4dee-a0ea-7fed53ee8f0a",
+   "uuid": "cbe9903b-dee6-4dee-a0ea-7fed53ee8f0a",
+   "title": "Taxi sjåfører søkes",
+   "jobtitle": "Taxisjåfør",
+   "employer": "Atlas Taxi As",
+   "location": "OSLO",
+   "postalCode": null,
+   "published": "2026-12-06T21:34:37+01:00",
+   "updated": "2026-12-06T21:35:17.398332+01:00",
+   "expires": "2026-12-27T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cbe9903b-dee6-4dee-a0ea-7fed53ee8f0a",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Transport og lager / Tog-, sporvogn- og vegtrafikk"
+   ],
+   "description": "Taxi Sjåfører Søkes\n\nHva vi ser etter\n\nVi søker pålitelige,punktlige viljestyrke personer.\n\nDu serviceinnstilt,liker å jobbe med mennesker,sosial og positiv blid.\n\nArbeidsoppgaver\n\n• \nTransport av passasjerer -- hente og kjøre kunder til ønsket bestemmelsessted.\n\n• \nKundeservice -- møte passasjerer på en hyggelig og profesjonell måte.\n\n• \nSikker kjøring -- følge trafikkreglene og sørge for trygg transport.\n\n• \nPlanlegging av ruter -- bruke GPS og velge effektive kjøreruter.\n\n• \nBetaling -- ta imot betaling og håndtere kort- og kontantbetaling.\n\n• \nVedlikehold av bilen -- sørge for at bilen er ren, ryddig og i god teknisk stand.\n\n• \nKontroll av kjøretøyet -- kontrollere dekk, lys, drivstoff og annet nødvendig utstyr.\n\n• \nHåndtering av bagasje -- hjelpe passasjerer med bagasje ved behov.\n\n• \nKommunikasjon -- ta imot bestillinger og holde kontakt med taxisentralen.\n\n• \nAnsvar og punktlighet -- møte presis og behandle alle passasjerer med respekt.\n\nVi tilbyr\n\nVi tilbyr provisjons jobb 50%.\n\nEn spennende jobb mulighet for de som liker å være egen sjef og som er glad i å kjøre bil.\n\nDu skal få bestemme din arbeidstid.En jobb som er fleksibelt og spennende.\n\nIngen dag er lik.Nødvendig opplæring vil bli gitt."
+  },
+  {
+   "id": "nav-75a7b503-f9b7-458e-9296-3148699c0771",
+   "uuid": "75a7b503-f9b7-458e-9296-3148699c0771",
+   "title": "Vi søker Tømrer – fagbrev eller min. 5 års erfaring",
+   "jobtitle": "Tømrer",
+   "employer": "Christiania Malerbedrift AS",
+   "location": "OSLO",
+   "postalCode": null,
+   "published": "2026-12-06T14:49:34+01:00",
+   "updated": "2026-12-06T14:50:20.111884+01:00",
+   "expires": "2026-12-31T00:00:00+01:00",
+   "applicationDue": "2026-12-31",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/75a7b503-f9b7-458e-9296-3148699c0771",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Håndverkere / Tømrer og snekker"
+   ],
+   "description": "Christiania Malerbedrift har siden 2009 utført tømrerarbeider for våre kunder. I forbindelse med at en av våre snekkere nærmer seg 70 år, søker vi nå en erfaren Tømrer til vår tømreravdeling.\n\nArbeidsoppgaver:\n\n• \nInnvendige og utvendige tømrerarbeider, rehabilitering og ombygging\n\n• \nMontering av lettvegger, himlinger, dører, vinduer og listverk\n\n• \nPlanlegging av egne arbeider og samarbeid med våre andre tømrere, malere og gulvleggere\n\n• \nOppdrag for statlige og kommunale oppdragsgivere, entreprenører og eget eiendomsselskap\n\nKvalifikasjoner:\n\n• \nFagbrev som tømrer, eller minimum 5 års erfaring i faget\n\n• \nSelvstendig, nøyaktig og løsningsorientert\n\n• \nGod forståelse for tegninger\n\n• \nNorsk / Skandinavisk muntlig og skriftlig\n\n• \nFørerkort klasse B\n\nEnkelte av våre oppdrag for statlige oppdragsgivere har sikkerhetskrav som innebærer norsk statsborgerskap og sikkerhetsklarering. Oppgi gjerne i søknaden om du oppfyller dette.\n\nVi kan tilby:\n\n• \nGodt arbeidsmiljø\n\n• \nTjenestepensjon\n\n• \nKonkurransedyktige betingelser\n\n• \nArbeidsklær og verktøy\n\n• \nLøpende kursing og faglig utvikling\n\n• \nNorskspråklig arbeidsmiljø\n\nHos oss får du varierte oppdrag, et godt fagmiljø med hyggelige kolleger og flinke lærlinger. Vi ønsker større mangfold i faget og oppfordrer kvinner til å søke.\n\nKortfattet søknad merket <<Tømrer>>, med CV og eventuelle referanser, sendes på e-post: amanda@cmbas.no"
+  },
+  {
+   "id": "nav-823ab2a1-c3b3-41ab-8bcb-e892acbfd4f6",
+   "uuid": "823ab2a1-c3b3-41ab-8bcb-e892acbfd4f6",
+   "title": "Vi søker etter flere Malere – fagbrev eller min. 5 års erfaring",
+   "jobtitle": "Maler",
+   "employer": "Christiania Malerbedrift AS",
+   "location": "OSLO",
+   "postalCode": null,
+   "published": "2026-12-06T14:41:00+01:00",
+   "updated": "2026-12-06T14:41:48.948774+01:00",
+   "expires": "2026-12-31T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/823ab2a1-c3b3-41ab-8bcb-e892acbfd4f6",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Håndverkere / Maler"
+   ],
+   "description": "Christiania Malerbedrift opplever stor etterspørsel etter våre tjenester, og vi søker derfor etter flere Malere til oppdrag innen Maler- og Gulvfaget.\n\nArbeidsoppgaver:\n\n• \nPlanlegging av egne arbeider og samarbeid i team\n\n• \nUtføre nødvendige forarbeider tilpasset underlaget\n\n• \nUtføre komplette og varierte Maler- og Gulvarbeider\n\n• \nOppdrag for statlige og kommunale oppdragsgivere, kjedekunder\n\nEntreprenører og næringsbygg\n\nKvalifikasjoner:\n\n• \nFagbrev i Maler- og overflateteknikkfaget, eller minimum 5 års erfaring i faget\n\n• \nLøsningsorientert og nøyaktig\n\n• \nNorsk / Skandinavisk muntlig og skriftlig\n\n• \nFørerkort klasse B er en fordel\n\nEnkelte av våre oppdrag for statlige oppdragsgivere har sikkerhetskrav som innebærer norsk statsborgerskap og sikkerhetsklarering. Oppgi gjerne i søknaden om du oppfyller dette.\n\nVi kan tilby:\n\n• \nGodt norskspråklig arbeidsmiljø\n\n• \nTjenestepensjon, reisepenger\n\n• \nKonkurransedyktige betingelser\n\n• \nArbeidsklær og verktøy\n\n• \nLøpende kursing og faglig utvikling i opplæringsbedrift\n\nHos oss får du varierte oppdrag, et godt fagmiljø med hyggelige kolleger og flinke lærlinger. Vi ønsker større mangfold i faget og oppfordrer kvinner til å søke.\n\nKortfattet søknad med CV med eventuelle referanser sendes på e-post: amanda@cmbas.no"
+  },
+  {
+   "id": "nav-34edc5d9-ec2f-4837-877b-738f1c6bf953",
+   "uuid": "34edc5d9-ec2f-4837-877b-738f1c6bf953",
+   "title": "Senior løsningsarkitekt/dataarkitekt (50-60%)",
+   "jobtitle": "Løsningsarkitekt",
+   "employer": "Bra Folk AS",
+   "location": "OSLO, OSLO",
+   "postalCode": "0106",
+   "published": "2026-12-06T00:00:01+01:00",
+   "updated": "2026-12-06T21:56:08.494351+01:00",
+   "expires": "2027-01-17T23:59:59+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "https://apply.recman.page/job_post.php?id=495162&path=nav&sub_id=1385",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/34edc5d9-ec2f-4837-877b-738f1c6bf953",
+   "sourceurl": "",
+   "source": "IMPORTAPI",
+   "engagementtype": "Engasjement",
+   "extent": "Deltid",
+   "sector": "Privat",
+   "starttime": "",
+   "occupations": [
+    "IT / Utvikling"
+   ],
+   "description": "Senior løsningsarkitekt / Dataarkitekt (50–60 %)\nBra Folk AS søker på vegne av en etablert og seriøs aktør\n• Oppstart: Snarest\n• Omfang: 50–60 %\n• Varighet: Inntil 6 måneder, med mulighet for forlengelse\n• Arbeidssted: Sentralt i Oslo sentrum\n• Hjemmekontor: Ikke mulig\n• Søknadsfrist: Snarest – aktuelle kandidater vurderes fortløpende\nVil du være med på å forme fremtidens dataplattform?\nPå vegne av en etablert og seriøs aktør søker Bra Folk AS en erfaren og teknisk sterk Senior løsningsarkitekt / Dataarkitekt til et spennende digitaliseringsprosjekt.\nVirksomheten er ansvarlig for et av Norges største fordelsprogrammer, med over én million medlemmer, og er godt i gang med en omfattende digitaliseringsreise. En sentral satsing er å modernisere og flytte et omfattende medlemsregister til en moderne, skybasert dataplattform.\nProsjektet er allerede i gang, og det er nå behov for å styrke teamet med en erfaren arkitekt som kan bidra til videreutvikling av arkitekturen og sikre god fremdrift.\nDette er en spennende mulighet for deg som ønsker en sentral faglig rolle, hvor du får kombinere overordnet arkitekturforståelse med praktisk teknisk arbeid tett på utviklingsteamet.\nArbeidsoppgaver\nDu vil jobbe tett med eksisterende arkitekt og utviklingsteam, og få en sentral rolle i utformingen og videreutviklingen av dataplattformens arkitektur.\nDine viktigste arbeidsoppgaver vil være:\n• Utarbeide, videreutvikle og kvalitetssikre løsnings- og dataarkitektur for dataplattformen.\n• Designe og dokumentere ende-til-ende dataflyt, fra datakilder til ferdige dataprodukter og rapportering.\n• Utarbeide arkitekturdiagrammer, tekniske løsningsbeskrivelser og beslutningsgrunnlag.\n• Bidra til etablering og videreutvikling av lagdelt dataarkitektur (Bronze, Silver og Gold).\n• Sikre gode prinsipper for datakvalitet, sporbarhet, gjenbruk og dataforvaltning.\n• Identifisere tekniske avhengigheter, risikoer og konsekvenser av arkitekturmessige valg.\n• Samarbeide tett med utviklere gjennom teknisk sparring, veiledning og kvalitetssikring.\n• Bidra aktivt i tekniske diskusjoner og være hands-on ved behov.\n• Dokumentere og følge opp tekniske beslutninger for å sikre en helhetlig og bærekraftig løsning.\nØnsket kompetanse og erfaring\nVi ser etter en seniorprofil med solid erfaring innen løsningsarkitektur, dataarkitektur og moderne dataplattformer.\nVi ønsker at du har erfaring med flere av følgende teknologier og fagområder:\n• Løsningsarkitektur og dataarkitektur.\n• Snowflake.\n• dbt Cloud.\n• SQL og datamodellering.\n• CI/CD og GitHub.\n• Moderne dataplattformarkitektur.\n• Design og utvikling av datapipelines og dataflyt.\n• Lagdelt dataarkitektur, herunder Bronze, Silver og Gold.\n• Arkitekturdokumentasjon og tekniske beslutningsprosesser.\nDet er en fordel dersom du også har erfaring med:\n• Migrering fra Oracle, Informatica eller tilsvarende eldre plattformer.\n• Python.\n• AWS, særlig dataflyt og integrasjon mot dataplattformer.\n• Terraform og Infrastructure as Code.\n• Sigma eller tilsvarende rapporterings- og analyseverktøy.\n• Modernisering og migrering fra lokale driftsmiljøer (on-premise) til skybaserte løsninger.\nDu trenger ikke nødvendigvis å ha erfaring med absolutt alle teknologiene, men du må ha en solid teknisk grunnkompetanse og evne til raskt å sette deg inn i nye løsninger.\nHvem ser vi etter?\nVi ser etter en person som både evner å se det store bildet og samtidig er komfortabel med å gå ned i tekniske detaljer.\nVi tror du kjenner deg igjen i følgende:\n• Du er analytisk, strukturert og selvstendig.\n• Du har en pragmatisk og løsningsorientert tilnærming til utfordringer.\n• Du er opptatt av fremdrift og gode leveranser.\n• Du er teknisk sterk og trives med å være tett på implementeringen.\n• Du kommuniserer tydelig og samarbeider godt med utviklere og andre fagmiljøer.\n• Du er trygg i dine faglige anbefalinger og evner å begrunne tekniske beslutninger.\n• Du er god til å dokumentere og visualisere komplekse tekniske løsninger.\n• Du tør å utfordre eksisterende løsninger og foreslå forbedringer på en konstruktiv måte.\nDet er særlig viktig at du ikke bare ønsker å jobbe med arkitektur på et overordnet nivå. Du må trives med å omsette arkitektoniske prinsipper til konkrete tekniske løsninger i samarbeid med utviklingsteamet.\nVi tilbyr\n• En sentral faglig rolle i et viktig og pågående digitaliseringsprosjekt.\n• Muligheten til å påvirke arkitekturen i en moderne, skybasert dataplattform.\n• Tett samarbeid med et kompetent arkitekt- og utviklingsmiljø.\n• Et oppdrag med 50–60 % arbeidsomfang.\n• En innledende varighet på inntil 6 måneder, med mulighet for forlengelse.\n• Arbeidssted sentralt i Oslo sentrum.\nInteressert?\nKjenner du deg igjen i beskrivelsen og ønsker å bidra i et spennende moderniseringsprosjekt?\n\nDa ønsker vi å høre fra deg!\n\nSend oss CV og en kort beskrivelse av din relevante erfaring så snart som mulig. Vi vurderer kandidater fortløpende.\nBra Folk AS – Din lokale bemanningspartner"
+  },
   {
    "id": "nav-1c38538e-42f3-41bb-9620-6c94dc3f0cbd",
    "uuid": "1c38538e-42f3-41bb-9620-6c94dc3f0cbd",
@@ -10036,81 +10136,6 @@
     "Reiseliv og mat / Kokk"
    ],
    "description": "Kebabish i Oslo søker en erfaren baker til vårt kjøkken! Vi ser etter deg som kan bake fatayer, manakish, pide, pizza og nanbrød. Hos oss får du en viktig rolle i å levere ferske og smakfulle bakervarer av høy kvalitet til våre gjester.\n\nHva vi ser etter\n\n• \nDu har praktisk erfaring som baker, pizzabaker eller spesialbaker (muallem muajanat) med bakst fra Midtøsten, Nord-Afrika, Tyrkia eller Sør-Asia.\n\n• \nDu har god erfaring med gjærdeig, steketemperaturer og ulike ovnstyper (for eksempel steinoven, pizzaovn eller tandoor).\n\n• \nDu er punktlig, samarbeidsvillig og trives med et høyt arbeidstempo.\n\n• \nSpråk: Det er en fordel om du snakker noe norsk eller engelsk, men god praktisk bakerfaring er det aller viktigste for oss.\n\nArbeidsoppgaver\n\n• \nTilberedning av ulike typer deig, fyll og krydderblandinger etter oppskrift.\n\n• \nUtbaking og steking av fatayer, manakish, pide, pizza og ferskt nanbrød.\n\n• \nSørge for god flyt, jevn kvalitet og effektivitet på kjøkkenet i travle perioder.\n\n• \nHolde arbeidsstasjonen og ovnene rene og ryddige i tråd med kravene til hygiene og IK-mat.\n\nVi tilbyr\n\n• \nEt hyggelig, uformelt og inkluderende arbeidsmiljø.\n\n• \nMulighet for rask oppstart og praktisk prøvedag på kjøkkenet."
-  },
-  {
-   "id": "nav-aa2a0cc4-0e65-4778-87f5-2c5ab9c8fe0b",
-   "uuid": "aa2a0cc4-0e65-4778-87f5-2c5ab9c8fe0b",
-   "title": "Digital Markedsfører",
-   "jobtitle": "Digital markedsfører",
-   "employer": "Sponsora As",
-   "location": "OSLO, OSLO",
-   "postalCode": "0155",
-   "published": "2026-11-28T15:44:24+01:00",
-   "updated": "2026-11-30T07:44:35.357451+01:00",
-   "expires": "2026-12-11T00:00:00+01:00",
-   "applicationDue": "Snarest",
-   "applicationUrl": "",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/aa2a0cc4-0e65-4778-87f5-2c5ab9c8fe0b",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Deltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "Salg og service / Markedsføring og reklame"
-   ],
-   "description": "Sponsora hjelper lag over hele Norge med å samle inn penger. Nå søker vi deg som kan lage innhold ute hos lagene og bruke det i annonser som skaffer nye kunder.\n\nOm jobben\n\nDu vil kombinere to hovedoppgaver:\n\n• \nSkape innhold: Besøke lag, filme, gjøre intervjuer og redigere innhold til annonser og sosiale medier.\n\n• \nDrive paid social: Sette opp og følge opp betalte kampanjer, særlig på Facebook og Instagram, og forbedre dem ut fra resultatene.\n\nVi ser etter deg som har praktisk erfaring med annonsering og som selv kan filme og redigere. Interesse for idrett og menneskene rundt lagene er en fordel.\n\nRammer for stillingen\n\n50 % stilling med 30 000 kroner brutto i månedslønn.\n\nInnholdet skapes hovedsakelig hos lag på Østlandet, med enkelte reiser ellers i Norge. Opptak vil også foregå på kvelder og i helger. Øvrig arbeid kan gjøres fra kontoret vårt ved Karl Johan i Oslo. Arbeidet planlegges innenfor stillingens omfang.\n\nPå sikt kan stillingen utvides til 100 %, dersom det passer begge parter.\n\nSlik søker du\n\nSend CV og eksempler på tidligere arbeid til marius@sponsora.com. Vis gjerne både innhold du selv har laget og betalte kampanjer du har jobbet med, inkludert resultater."
-  },
-  {
-   "id": "nav-6351830b-55a0-4243-8007-5d54b9f62d0e",
-   "uuid": "6351830b-55a0-4243-8007-5d54b9f62d0e",
-   "title": "Forretningsutvikler - Coor Service Management AS",
-   "jobtitle": "",
-   "employer": "Assessit",
-   "location": "OSLO, OSLO",
-   "postalCode": "0158",
-   "published": "2026-11-28T13:21:26+01:00",
-   "updated": "2026-12-02T15:19:42.362134+01:00",
-   "expires": "2027-01-11T22:59:59+01:00",
-   "applicationDue": "2027-01-11",
-   "applicationUrl": "https://kollegia.no/jobs/qd7d7vqjng264mk8233r58r1b98k8s64?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/6351830b-55a0-4243-8007-5d54b9f62d0e",
-   "sourceurl": "https://kollegia.no/jobs/qd7d7vqjng264mk8233r58r1b98k8s64?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "",
-   "occupations": [
-    "Salg og service / Markedsføring og reklame"
-   ],
-   "description": "Vil du lede prosjekter på tvers av hele Coor?\nCoor er et nordisk konsern innen facility management og leverer blant annet eiendomsdrift, mat og drikke og renholdstjenester. I Coor Norge har avdelingen Projects & Integrations ansvaret for selskapets viktigste interne utviklingsprosjekter samt å starte opp nye store kundekontrakter. Nå søker vi en erfaren og selvstendig forretningsutvikler som skal lede prosjekter i et lite team.\nOm stillingen\nSom forretningsutvikler i Projects & Integrations leder du to typer prosjekter. Integrasjonsprosjektene sørger for at nye, store kundeavtaler kommer trygt i drift. De strategiske utviklingsprosjektene kan handle om alt fra implementering av nye systemer, organisasjonsutvikling eller forbedringer i driften.\nDu får ansvaret tidlig i prosjektløpet, ofte når det bare finnes en problemstilling eller en grov skisse. Du utformer mandatet, etablerer styringsgruppe og prosjektteam, og har ansvaret for fremdrift og rapportering til prosjektet er levert. I de største prosjektene leder du deltakere fra hele Coor.\nI integrasjonsprosjektene er du kundens viktigste kontaktperson i oppstartsfasen. Internt samarbeider du tett med ledelsen, kommersielt team, drift og de andre prosjektlederne i avdelingen. Gode kommunikasjonsferdigheter og evnen til å tilpasse et budskap vil derfor være viktige egenskaper i denne rollen.\nStillingen rapporterer til Head of Projects & Integrations.\nKvalifikasjoner\n• Høyere utdanning, fortrinnsvis på masternivå. Bachelor kombinert med relevant erfaring kan også være aktuelt\n\n• Minst 3 års erfaring som prosjektleder, der du selv har hatt ansvaret fra etablering til avslutning\n\n• Erfaring med å rapportere til og jobbe med styringsgrupper\n\n• Erfaring fra prosjekter med mange involverte og høyt tempo\n\n• God tallforståelse og erfaring med business case og prosjektøkonomi\n\n• Gode ferdigheter i Excel og PowerPoint\n\n• Gode kommunikasjonsferdigheter på norsk og engelsk, muntlig og skriftlig\n\n• Interesse for og bruk av AI-verktøy i arbeidet\n\n• Erfaring fra eiendom, mat, renhold eller tilsvarende bransjer er positivt\n\nHvem du er\nDu tar eierskap og sørger for fremdrift, også når ingen gir deg detaljerte føringer. Du lager planer og struktur og får andre til å jobbe etter dem. Du er trygg i rollen, sier fra og står for egne vurderinger.\nDu samarbeider godt med folk med ulik bakgrunn og kan stille vanskelige spørsmål uten å skade samarbeidet. Når tempoet øker, beholder du oversikten. Du trives like godt med en strukturert kontraktsoppstart som med et åpent, strategisk prosjekt.\nEn rolle med ansvar og påvirkning\nDette er en mulighet for deg som vil jobbe med en variert prosjektportefølje og bli kjent med hele Coors virksomhet. Du får reelt ansvar og stor innflytelse.\nArbeidssted er Coors hovedkontor på Skøyen i Oslo.\nSøknadsfrist er 11. januar 2027. Søknader vurderes fortløpende.\nFor mer informasjon om stillingen, kontakt August Fagerheim, konsulent i Assessit, på august.fagerheim@assessit.no eller +47 976 28 573."
-  },
-  {
-   "id": "nav-104b6e87-a6d9-4eb2-99b5-a1d993184969",
-   "uuid": "104b6e87-a6d9-4eb2-99b5-a1d993184969",
-   "title": "sjåfører med førerkort kl. B ",
-   "jobtitle": "Sjåfør klasse B (personbil)",
-   "employer": "Avask Matter og Mopper AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0671",
-   "published": "2026-11-28T12:30:34+01:00",
-   "updated": "2026-11-30T07:41:05.19038+01:00",
-   "expires": "2027-01-15T00:00:00+01:00",
-   "applicationDue": "Snarest",
-   "applicationUrl": "",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/104b6e87-a6d9-4eb2-99b5-a1d993184969",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Vikariat",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "Transport og lager / Tog-, sporvogn- og vegtrafikk"
-   ],
-   "description": "Avask Matter og Mopper AS søker serviceinnstilte og pålitelige sjåfører med førerkort klasse B.\n\nVi er en etablert bedrift i Oslo som tilbyr matteservice, matteutleie, moppeutleie og vaskeritjenester til bedriftskunder. Vi søker nå engasjerte medarbeidere som ønsker å bli en del av vårt team.\n\nArbeidsoppgaver:\n\n• \nLevering og henting av matter, mopper, kluter og andre produkter hos våre kunder.\n\n• \nGjennomføring av tildelte kjøreruter.\n\n• \nLasting og lossing av varer.\n\n• \nKundekontakt og god kundeservice.\n\n• \nEnkle lager- og vaskerioppgaver ved behov.\n\nKvalifikasjoner:\n\n• \nGyldig førerkort klasse B.\n\n• \nErfaring med varebil og distribusjon er en fordel, men ikke et krav.\n\n• \nGode kommunikasjonsevner på norsk eller engelsk.\n\n• \nEvne til å arbeide selvstendig og effektivt.\n\n• \nMå kunne håndtere fysisk arbeid.\n\nPersonlige egenskaper:\n\n• \nPålitelig, punktlig og ansvarsbevisst.\n\n• \nServiceinnstilt og positiv.\n\n• \nStrukturert og løsningsorientert.\n\n• \nFleksibel og samarbeidsvillig.\n\n• \nTar godt vare på firmabil, utstyr og kundenes eiendeler.\n\nVi tilbyr:\n\n• \nVikariat med mulighet for fast ansettelse.\n\n• \nForutsigbare lønnsbetingelser.\n\n• \nFleksibel arbeidshverdag med varierende kjøreruter.\n\n• \nGarantert ordinær lønn tilsvarende 7,5 timer per arbeidsdag ved full stilling, også når dagens arbeidsoppgaver avsluttes tidligere.\n\n• \nNødvendig opplæring.\n\n• \nEt hyggelig og inkluderende arbeidsmiljø.\n\n• \nPensjons- og forsikringsordninger.\n\nArbeidsstedet er vårt vaskeri i Tvetenveien 152, 0671 Oslo, med kjøreruter i Oslo og øvrige deler av Østlandet.\n\nAvask Matter og Mopper AS er en Miljøfyrtårn-sertifisert bedrift og en del av Akershus Vask AS.\n\nVi vurderer søknader fortløpende og ser frem til å høre fra deg!"
   }
  ]
 }
