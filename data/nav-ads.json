@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T21:17:03+00:00",
+ "generatedAt": "2026-12-06T02:24:50+00:00",
  "tokenType": "public",
  "lookbackDays": 8,
  "municipalities": [
   "OSLO"
  ],
- "count": 404,
+ "count": 402,
  "ads": [
   {
    "id": "nav-1c38538e-42f3-41bb-9620-6c94dc3f0cbd",
@@ -6704,7 +6704,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0581",
    "published": "2026-12-01T18:03:38+01:00",
-   "updated": "2026-12-02T07:42:03.221846+01:00",
+   "updated": "2026-12-06T01:31:12.317744+01:00",
    "expires": "2026-12-06T00:00:00+01:00",
    "applicationDue": "Snarest",
    "applicationUrl": "",
@@ -9263,7 +9263,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0257",
    "published": "2026-11-30T06:00:00+01:00",
-   "updated": "2026-11-30T07:49:38.196505+01:00",
+   "updated": "2026-12-06T01:31:10.642538+01:00",
    "expires": "2026-12-06T00:00:00+01:00",
    "applicationDue": "2026-12-06",
    "applicationUrl": "",
@@ -10111,57 +10111,6 @@
     "Transport og lager / Tog-, sporvogn- og vegtrafikk"
    ],
    "description": "Avask Matter og Mopper AS søker serviceinnstilte og pålitelige sjåfører med førerkort klasse B.\n\nVi er en etablert bedrift i Oslo som tilbyr matteservice, matteutleie, moppeutleie og vaskeritjenester til bedriftskunder. Vi søker nå engasjerte medarbeidere som ønsker å bli en del av vårt team.\n\nArbeidsoppgaver:\n\n• \nLevering og henting av matter, mopper, kluter og andre produkter hos våre kunder.\n\n• \nGjennomføring av tildelte kjøreruter.\n\n• \nLasting og lossing av varer.\n\n• \nKundekontakt og god kundeservice.\n\n• \nEnkle lager- og vaskerioppgaver ved behov.\n\nKvalifikasjoner:\n\n• \nGyldig førerkort klasse B.\n\n• \nErfaring med varebil og distribusjon er en fordel, men ikke et krav.\n\n• \nGode kommunikasjonsevner på norsk eller engelsk.\n\n• \nEvne til å arbeide selvstendig og effektivt.\n\n• \nMå kunne håndtere fysisk arbeid.\n\nPersonlige egenskaper:\n\n• \nPålitelig, punktlig og ansvarsbevisst.\n\n• \nServiceinnstilt og positiv.\n\n• \nStrukturert og løsningsorientert.\n\n• \nFleksibel og samarbeidsvillig.\n\n• \nTar godt vare på firmabil, utstyr og kundenes eiendeler.\n\nVi tilbyr:\n\n• \nVikariat med mulighet for fast ansettelse.\n\n• \nForutsigbare lønnsbetingelser.\n\n• \nFleksibel arbeidshverdag med varierende kjøreruter.\n\n• \nGarantert ordinær lønn tilsvarende 7,5 timer per arbeidsdag ved full stilling, også når dagens arbeidsoppgaver avsluttes tidligere.\n\n• \nNødvendig opplæring.\n\n• \nEt hyggelig og inkluderende arbeidsmiljø.\n\n• \nPensjons- og forsikringsordninger.\n\nArbeidsstedet er vårt vaskeri i Tvetenveien 152, 0671 Oslo, med kjøreruter i Oslo og øvrige deler av Østlandet.\n\nAvask Matter og Mopper AS er en Miljøfyrtårn-sertifisert bedrift og en del av Akershus Vask AS.\n\nVi vurderer søknader fortløpende og ser frem til å høre fra deg!"
-  },
-  {
-   "id": "nav-efb7b1e0-f014-48f3-8ea4-07c659081f1c",
-   "uuid": "efb7b1e0-f014-48f3-8ea4-07c659081f1c",
-   "title": "Control Systems Engineer",
-   "jobtitle": "",
-   "employer": "Photoncycle",
-   "location": "OSLO, OSLO",
-   "postalCode": "0010",
-   "published": "2026-11-28T00:03:40.041+01:00",
-   "updated": "2026-11-30T12:19:32.619609+01:00",
-   "expires": "2027-05-28T00:00:00+02:00",
-   "applicationDue": "",
-   "applicationUrl": "https://thehub.io/jobs/6b0a1a5c00e34177315e10cd",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/efb7b1e0-f014-48f3-8ea4-07c659081f1c",
-   "sourceurl": "https://thehub.io/jobs/6b0a1a5c00e34177315e10cd",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "",
-   "occupations": [
-    "IT / Utvikling"
-   ],
-   "description": "Photoncycle is reimagining the energy landscape by delivering energy as a service. Our mission is to build, install, own, and operate a fleet of distributed energy storage systems and the digital infrastructure required to function as an aggregator under the EU Clean Energy Package 4 and Directive 2019/944. We empower prosumers and local energy communities by enabling flexible, decentralized participation in energy markets. Photoncycle is financed by venture capital, with Lifeline Ventures, one of the leading early-stage investors in the Nordics, as the largest external owner.\n\nThe Role\nWe are seeking a Technology Developer to play a key role in the development of Control Systems for the Energy Management Platform of our household energy units. These systems translate dispatch schedules from our Optimization Engine into real-time control signals for the various subsystems — including battery, thermal, and chemical storage — ensuring safe, efficient, and adaptive operation under uncertainty.\nThis role will work closely with the developer responsible for the Data Analytics and Optimization Engine, forming a core part of our Software Development team.\n\nKey Responsibilities\n• Design and implement the embedded control system that governs real-time operation of the household energy unit.\n\n• Support specialists from other engineering disciplines to design, document, and test control strategies for the household energy unit using a model-based development approach.\n\n• Implement Model Predictive Control (MPC) and rolling horizon planning strategies to anticipate and adapt to changing conditions (e.g., weather, solar PV output, user behavior).\n\n• Translate high-level dispatch schedules into actionable setpoints for subsystems, balancing energy efficiency, safety, and user comfort.\n\n• Implement control process control sequences using state machines for deployment on real-time embedded systems.\n\n• Implement Continuous Integration and Continuous Delivery/Deployment (CI/CD) practices for the Energy Management Platform.\n\n• Conduct Verification and Validation of requirements using hardware-in-the-loop (HIL) and software-in-the-loop (SIL) to ensure robust and reliable system behavior.\n\n• Collaborate with a cross-functional software development team to integrate the control systems with the broader energy platform and fleet management system.\n\nQualifications\n• Strong background in control systems engineering, with a focus on embedded systems and real-time control. Hands-on experience with implementation of Model Predictive Control (MPC) in uncertain environments is a strong plus.\n\n• Hands-on experience with embedded systems software development, verification, and validation in C# and C++ using ARM-based processors. Experience with PLCs and IEC 61131-3-based programming is considered a plus.\n\n• Proficiency in model-based control design leveraging tools such as Matlab, Amesim, and DWSIM. Experience with Functional Mockup Units (FMUs) is a strong differentiator.\n\n• Familiarity with CI/CD pipelines for embedded software is a strong plus.\n\n• Knowledge of energy systems, thermal/electrical storage, or household energy applications is desirable.\n\n• Comfortable working in a fast-paced, collaborative startup environment.\n\nWhat We Offer\nWe hope that you find our journey ahead as exciting as we do. We have invested significantly in our technology, and you will now be an integral part of securing state-of-the-art quality to our products. Your work and your impact will be central to the company's future success and growth.\nAt Photoncycle, you can expect favourable conditions, and an exceptional opportunity for your professional journey that include:\n• A chance to shape the future of decentralized energy systems.\n\n• Work on cutting-edge technology with real-world climate impact.\n\n• A collaborative, mission-driven team culture.\n\n• A centrally located office in Forskningsparken with excellent infrastructure and amenities (wardrobe with showers, bike parking and wash, gym, free beer on Fridays, sport groups, social gatherings).\n\n• A flexible work culture that encourages in-person collaboration, with one designated focus day per week for remote work.\n\nNext step\nFeel free to apply via the apply button. At this stage we only require a copy of your CV or LinkedIn profile."
-  },
-  {
-   "id": "nav-317ebb44-8e7a-4ac8-9ea5-ebf5f476d9a2",
-   "uuid": "317ebb44-8e7a-4ac8-9ea5-ebf5f476d9a2",
-   "title": "Operatør til vår metallavdeling i Oslo.",
-   "jobtitle": "",
-   "employer": "NG Nordic",
-   "location": "OSLO",
-   "postalCode": null,
-   "published": "2026-11-27T23:40:42.684+01:00",
-   "updated": "2026-11-30T11:34:54.325457+01:00",
-   "expires": "2026-12-26T22:59:00+01:00",
-   "applicationDue": "2026-12-26",
-   "applicationUrl": "https://kollegia.no/jobs/qd70vrffrhy1dpxe7k5qz0q4898k0x70?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/317ebb44-8e7a-4ac8-9ea5-ebf5f476d9a2",
-   "sourceurl": "https://kollegia.no/jobs/qd70vrffrhy1dpxe7k5qz0q4898k0x70?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "",
-   "occupations": [
-    "Bygg og anlegg / Maskin- og kranfører",
-    "Transport og lager / Truckfører"
-   ],
-   "description": "Liker du praktisk arbeid, store maskiner og en arbeidshverdag der du ser resultatet av jobben du gjør?\n\nVi søker nå en operatør til metallavdelingen vår på H40. Hos oss blir du en del av et operativt miljø hvor sikkerhet, samarbeid og effektiv drift står sentralt.\n\nArbeidshverdagen er praktisk og variert, og passer for deg som liker å være i aktivitet, ta ansvar og bidra der det trengs. Arbeidet foregår i hovedsak ute på anlegget, gjennom hele året.\n\nArbeidsoppgaver\n\nSom operatør vil du blant annet jobbe med:\n\n• mottak, sortering og håndtering av jern, metaller og andre fraksjoner\n• lasting, lossing og intern flytting av materialer\n• kjøring av truck og andre maskiner\n• kontroll av mottatte varer og håndtering av avvik\n• daglig kontroll, enklere vedlikehold og renhold av maskiner, utstyr og arbeidsområder\n• rapportering av avvik og nestenulykker\n• deltakelse på tavlemøter, vernerunder og andre aktiviteter knyttet til sikker og effektiv drift\n• andre produksjons- og driftsoppgaver ved behov\n\nFor riktig kandidat kan arbeid med biloppsamling også bli en del av stillingen. Dette kan blant annet innebære miljøsanering av kjøretøy i henhold til gjeldende lover, regelverk og bransjestandarder.\n\nNødvendig opplæring og kursing knyttet til disse arbeidsoppgavene vil bli gitt. Dette kan eksempelvis være F-gasskurs, kurs knyttet til farlig avfall ved bilsanering og sikker sanering av EV/HEV-kjøretøy.\n\nHvem ser vi etter?\n\nVi ser etter deg som:\n\n• har truckførerbevis T1–T4\n• er praktisk anlagt og trives med fysisk arbeid\n• jobber sikkert, strukturert og effektivt\n• er pålitelig og tar ansvar for egne arbeidsoppgaver\n• samarbeider godt med andre og bidrar positivt i arbeidsmiljøet\n• følger instrukser, prosedyrer og etablerte HMS-rutiner\n• behersker norsk muntlig og gjerne også skriftlig\n• kan bruke enkle digitale verktøy\n• trives med utendørs arbeid gjennom hele året\n\nDet er en fordel om du har:\n\n• maskinførerbevis M2 og/eller M4\n• erfaring fra gjenvinning, industri, produksjon, lager eller lignende arbeid\n• teknisk bakgrunn eller bilfaglig interesse, særlig dersom arbeid med biloppsamling er aktuelt\n\nFagbrev er ikke et krav, men du må være positiv til å ta relevant fagbrev dersom dette blir aktuelt.\n\nVi er først og fremst opptatt av å finne en person som tar sikkerhet på alvor, liker praktisk arbeid og bidrar godt sammen med resten av laget.\n\nVi tilbyr\n\n• en variert og praktisk arbeidshverdag i en fremtidsrettet bransje\n• et aktivt og inkluderende arbeidsmiljø med dyktige kolleger\n• god opplæring i arbeidsoppgavene\n• relevant kursing der dette er nødvendig for oppgavene du skal utføre\n• ordnede arbeidsforhold og konkurransedyktige betingelser\n• en arbeidsplass med høyt fokus på sikkerhet, kvalitet og samarbeid\n• en jobb hvor du bidrar til at verdifulle ressurser blir tatt vare på og brukt på nytt\n\nBli en del av laget\n\nHos oss får du en jobb hvor du ser resultatet av innsatsen din hver dag. Sammen sørger vi for at jern, metaller og andre ressurser blir håndtert på en sikker og effektiv måte og får nytt liv.\n\nHøres dette ut som noe for deg? Da vil vi gjerne høre fra deg.\n\n Vi ønsker at rekrutteringsprosessen vår skal være rettferdig og inkluderende. Derfor ber vi ikke søkere om å sende inn bilder eller lange søknadsbrev. I stedet bruker vi screeningsspørsmål for å sikre at informasjonen er sammenlignbar. Vi ber likevel om informasjon om kjønn for å kunne fremme en god kjønnsbalanse i vår rekrutteringsprosess."
   }
  ]
 }
