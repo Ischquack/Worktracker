@@ -1,12 +1,87 @@
 {
- "generatedAt": "2026-12-20T09:20:29+00:00",
+ "generatedAt": "2026-12-20T16:08:26+00:00",
  "tokenType": "public",
  "lookbackDays": 8,
  "municipalities": [
   "OSLO"
  ],
- "count": 580,
+ "count": 581,
  "ads": [
+  {
+   "id": "nav-225f4615-7d7b-482f-a53e-5f03c7314736",
+   "uuid": "225f4615-7d7b-482f-a53e-5f03c7314736",
+   "title": "Beredskapshjem",
+   "jobtitle": "Beredskapshjem barn og ungdom",
+   "employer": "Right Bemanning As",
+   "location": "OSLO, OSLO",
+   "postalCode": "0026",
+   "published": "2026-12-20T16:08:29+01:00",
+   "updated": "2026-12-20T16:09:05.049798+01:00",
+   "expires": "2027-01-31T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/225f4615-7d7b-482f-a53e-5f03c7314736",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Utdanning / Barnehage- og skolefritidsassistenter"
+   ],
+   "description": "Beredskapshjem: Vi ser etter deg som har et stort hjerte, god relasjonskompetanse og ønske om å gjøre en forskjell i et barns liv. Du er trygg, stabil og har overskudd til å gi omsorg over tid - også når hverdagen blir krevende. Som beredskapshjem må du ha god forståelse for sorg- og krisearbeid.\n\nHva vi ser etter\n\nVi ser etter deg som er trygg voksen. Om du har egne barn, må fosterbarnet være den yngste i familien.\n\nMå ha sertifikat på bil.\n\nOrdnet boforhold, og plass til et barn.\n\nHar normal helse, og plettfri vandel.\n\nMå kunne kommunisere på norsk.\n\nArbeidsoppgaver\n\n• \nDu blir en foreldre som barnet kan være trygg på, arbeidet er i ditt hjem\n\n• \nMatlaging\n\n• \nHuslige aktivitet\n\n• \nLekselesing\n\n• \nFritidsaktiviteter\n\n• \nSamtaler og lek\n\nVi tilbyr\n\n• \nLønn tilsvarende 100 % stilling\n\n• \nSkattefri utgiftsdekning\n\n• \nBakvakt som du kan kontakte hele døgnet\n\n• \nOppfølging og veiledning\n\n• \nHyggelige samlinger"
+  },
+  {
+   "id": "nav-0ee74e75-6413-411b-abda-19acb8adf297",
+   "uuid": "0ee74e75-6413-411b-abda-19acb8adf297",
+   "title": "Medarbeider studieadministrasjon 100% stilling ved Steinerhøyskolen (vikariat)",
+   "jobtitle": "Saksbehandler studieadministrasjon",
+   "employer": "Steinerhøyskolen",
+   "location": "OSLO, OSLO",
+   "postalCode": "0260",
+   "published": "2026-12-20T15:09:11+01:00",
+   "updated": "2026-12-20T15:09:49.055049+01:00",
+   "expires": "2027-01-17T00:00:00+01:00",
+   "applicationDue": "2027-01-17",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/0ee74e75-6413-411b-abda-19acb8adf297",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Vikariat",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "2027-03-01",
+   "occupations": [
+    "Kontor og økonomi / Personal, arbeidsmiljø og rekruttering"
+   ],
+   "description": "Steinerhøyskolen har behov for å styrke administrasjonen. Vi søker etter utadvendt og effektiv medarbeider med driv og sans for systematikk og kvalitet.\n\nHva vi ser etter\n\nKvalifikasjoner og kompetanse\n\n• \nErfaring fra administrativt arbeid innen Universitet- og høyskolesektoren.\n\n• \nErfaringer med (studie-)administrative systemer (bl.a. TimeEdit, Canvas, Studd, Notice of Attendance, Tripletex, M365).\n\n• \nGode IT-kunnskaper er en forutsetning.\n\n• \nGod lovforståelse.\n\n• \nSøker må beherske norsk, både skriftlig og muntlig.\n\n• \nInteresse for steinerpedagogikk er en fordel, men ingen betingelse.\n\nArbeidsoppgaver\n\nStillingenes ansvarsområder og oppgaver\n\n• \nstudieadministrative oppgaver\n\n• \nrapportering til myndigheter\n\n• \ndokumenthåndtering\n\n• \nkvalitetssikring\n\n• \noppfølging av studenter\n\n• \nit-støtte; software og hardware\n\n• \nresepsjon og sentralbord\n\n• \nenkle oppgaver innen økonomi og regnskap\n\n• \nmarkedsføring\n\nNye arbeidsoppgaver kan tilkomme i forbindelse med nye prosjekter og utvikling av organisasjonen. En fleksibel innstilling er derfor en forutsetning for å trives i jobben.\n\nVi tilbyr\n\nSteinerhøyskolen tilbyr\n\n• \nArbeid i et spennende miljø i utvikling\n\n• \nEn sentral rolle i en liten og effektiv administrasjon\n\n• \nGode muligheter for personlig utvikling\n\n• \nGode låne- og pensjonsbetingelser i Statens Pensjonskasse\n\n• \nGode forsikringsordninger\n\n• \nLønn etter Steinerhøyskolens lønnssystem\n\nStillingen er et engasjement for ett år med gode muligheter for forlengelse. Oppstart er satt til 1. mars, eller etter avtale."
+  },
+  {
+   "id": "nav-cfed1396-bbf1-4b1d-b454-20ca45702da0",
+   "uuid": "cfed1396-bbf1-4b1d-b454-20ca45702da0",
+   "title": "Servitør (Ringevikarer) søkes til El Barrio",
+   "jobtitle": "Servitør",
+   "employer": "Ssss As",
+   "location": "OSLO, OSLO",
+   "postalCode": "1153",
+   "published": "2026-12-20T11:29:40+01:00",
+   "updated": "2026-12-20T11:30:19.891355+01:00",
+   "expires": "2027-01-10T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cfed1396-bbf1-4b1d-b454-20ca45702da0",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Vikariat",
+   "extent": "Deltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Reiseliv og mat / Restaurant"
+   ],
+   "description": "Vil du bli en del av vårt hyggelige team på El Barrio?\n\nVi søker etter ringevikarer som er interessert å jobbe som servitør hos oss.\n\nArbeidsoppgaver\n\n• \nTa imot og betjene gjester\n\n• \nServering av mat og drikke\n\n• \nSørge for at gjestene får en god opplevelse\n\n• \nHolde restauranten ryddig og innbydende\n\n• \nSamarbeide tett med kjøkken og øvrige ansatte\n\nVi ser etter deg som:\n\n• \nEr positiv, blid og imøtekommende\n\n• \nTrives med å jobbe i høyt tempo\n\n• \nEr ansvarsbevisst og pålitelig\n\n• \nHar gode samarbeidsevner\n\n• \nErfaring fra restaurant- eller serveringsbransjen er en fordel, men ikke et krav\n\nVi tilbyr:\n\n• \nEt hyggelig og inkluderende arbeidsmiljø\n\n• \nMulighet for faglig utvikling\n\n• \nKonkurransedyktige betingelser\n\nStilling:\n\n• \nDeltid / Heltid (etter avtale)\n\n• \nOppstart snarest\n\n📍 Arbeidssted: El Barrio. Lambertsetersenter\n\nInteressert? Send søknad og CV til [e-postadresse] eller kom innom restauranten for en hyggelig prat.\n\nVi gleder oss til å høre fra deg!\n\nEl Barrio Team"
+  },
   {
    "id": "nav-9cf53a8d-c9a5-4bc5-abb8-2e8a30292ecc",
    "uuid": "9cf53a8d-c9a5-4bc5-abb8-2e8a30292ecc",
@@ -14523,56 +14598,6 @@
     "Salg og service / Salg, butikk- og varehandel"
    ],
    "description": "Vi søker en kommersielt sterk og handlekraftig Key Account Manager som vil videreutvikle vår posisjon innen storhusholdning. Du kjenner markedet, har konkurranseinstinkt og evner å drive salgsprosesser helt frem til avtale. \n\nDu får ansvar for egen kundeportefølje og en sentral rolle i å videreutvikle og profesjonalisere KAM-funksjonen. Du skaper struktur i kundeplaner, avtaler og oppfølging, og kombinerer strategisk overblikk med operativ salgskraft. Du er selvgående, analytisk og redelig, og samarbeider tett med salgsapparatet og våre matfaglige ressurser.\nAnsvarsområder og arbeidsoppgaver:\n• Utvikle egen kundeportefølje med fokus på lønnsom vekst\n\n• Etablere systematiske kundeplaner, tydelige mål og strukturert oppfølging av avtaler og salgsprosesser\n\n• Planlegge og gjennomføre forhandlinger og lande nye kommersielle avtaler\n\n• Realisere potensialet i eksisterende avtaler gjennom oppfølging av kjeder, underkjeder og medlemmer\n\n• Analysere salgstall, kalkyler, marginer og sortimentsmuligheter som grunnlag for prioriteringer\n\n• Videreutvikle relasjoner med kjeder, grossister og innkjøpssamarbeid\n\n• Bidra til tydelig ansvarsdeling, rapportering og samhandling med salgsapparatet\n\nVi tror du har:\n• Relevant erfaring fra KAM eller tilsvarende B2B-salg innen storhusholdning\n\n• God kjennskap til grossiststrukturen og kjedenes innkjøpsprosesser\n\n• Dokumenterte salgsresultater og erfaring med forhandlinger og avtaleinngåelse\n\n• God økonomisk og analytisk forståelse, inkludert kalkyler og lønnsomhet\n\n• Erfaring med strukturert kundeoppfølging og kommersielle analyser\n\nHvorfor velge Oluf Lorentzen?\n• En sentral kommersiell rolle i et veletablert selskap med en spennende produkt- og merkevareportefølje\n\n• Stor påvirkningsmulighet og eierskap til egen kundeportefølje\n\n• Muligheten til å påvirke og profesjonalisere KAM-arbeidet i storhusholdningsmarkedet\n\n• En variert arbeidshverdag med både strategiske og operative oppgaver\n\n• Tett samarbeid på tvers av fagområder og funksjoner\n\n• Konkurransedyktige betingelser og bonusordning\n\nOluf Lorentzen har hovedkontor i Vestby. Rollen innebærer kundemøter og oppfølging av samarbeidspartnere.\nVil du være med og forme neste kapittel i Oluf Lorentzen? Da ønsker vi å høre fra deg. Oluf Lorentzen har valgt The Assessment Company som partner i rekrutterings- og utvelgelsesprosessen. Har du spørsmål, kan du kontakte Sissel Brodtkorb på 412 20 913\nOm selskapet\nOluf Lorentzen AS er et norsk, familieeid selskap med røtter tilbake til 1869. Vi importerer, markedsfører og distribuerer mat- og drikkevarer til det norske dagligvare- og storhusholdningsmarkedet.\nMed over 2 000 varer fra mer enn 220 leverandører tilbyr vi et bredt sortiment av norske og internasjonale matspesialiteter. Vi har rundt 100 ansatte, hovedkontor og lager i Vestby, og omsatte for over 1 milliard kroner i 2025. Vi er stolt distributør av sterke merkevarer som Mutti, De Cecco, St. Agur, Granarolo, Caputo og Bertagni."
-  },
-  {
-   "id": "nav-e6d54c94-7b0a-447d-a510-f20a36781b36",
-   "uuid": "e6d54c94-7b0a-447d-a510-f20a36781b36",
-   "title": "Vi søker servitører fulltid / deltid ",
-   "jobtitle": "Servitør",
-   "employer": "Curry And Ketchup Indian Streetfood & Restaurant",
-   "location": "OSLO, OSLO",
-   "postalCode": "0368",
-   "published": "2026-12-12T12:41:11+01:00",
-   "updated": "2026-12-14T07:53:11.586155+01:00",
-   "expires": "2027-02-28T00:00:00+01:00",
-   "applicationDue": "2027-02-28",
-   "applicationUrl": "",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e6d54c94-7b0a-447d-a510-f20a36781b36",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Vikariat",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "Reiseliv og mat / Restaurant"
-   ],
-   "description": "Vi søker servitører fulltid og deltid til vår avdeling i Oslo, Majorstuen."
-  },
-  {
-   "id": "nav-379ac77f-b4e6-476d-bb68-0ab7e092cc9e",
-   "uuid": "379ac77f-b4e6-476d-bb68-0ab7e092cc9e",
-   "title": "🚛 Logistikk Partner AS søker lastebilsjåfører (klasse C) – dag- og nattkjøring!",
-   "jobtitle": "Lastebilsjåfør",
-   "employer": "Logistikk Partner As",
-   "location": "OSLO, OSLO",
-   "postalCode": "0596",
-   "published": "2026-12-12T12:02:25+01:00",
-   "updated": "2026-12-14T07:53:38.496535+01:00",
-   "expires": "2027-01-02T00:00:00+01:00",
-   "applicationDue": "Snarest",
-   "applicationUrl": "",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/379ac77f-b4e6-476d-bb68-0ab7e092cc9e",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "Transport og lager / Tog-, sporvogn- og vegtrafikk"
-   ],
-   "description": "🚛 Logistikk Partner AS søker lastebilsjåfører til dag- og nattkjøring!\n\nHva vi ser etter\n\nPersonlige egenskaper\n\n• \nPunktlig og pålitelig.\n\n• \nServiceinnstilt og positiv.\n\n• \nSelvstendig og løsningsorientert.\n\n• \nStrukturert og ansvarsbevisst.\n\n• \nBehersker Norsk eller Engelsk.\n\nArbeidsoppgaver\n\nArbeidsoppgaver\n\n• \nDistribusjonskjøring etter faste ruter.\n\n• \nLasting og lossing av varer.\n\n• \nLevering og henting hos kunder.\n\n• \nSikre korrekt håndtering av varer og leveranser.\n\n• \nDaglig kontroll og oppfølging av kjøretøy.\n\n• \nFølge trafikkregler og interne rutiner.\n\nKvalifikasjoner\n\n• \nFørerkort klasse C.\n\n• \nGyldig YSK.\n\n• \nGyldig sjåførkort.\n\n• \nErfaring med distribusjonskjøring er en fordel.\n\n• \nGode kommunikasjons- og samarbeidsevner.\n\n• \nBeherske norsk eller engelsk.\n\nVi ser frem til å høre fra deg!\n\nVi tilbyr\n\nFast ansettelse i en transportbedrift i vekst.\n\nFast månedslønn for sjåfører på dagtid.\n\nTimelønn for sjåfører på natt.\n\n40 % overtidstillegg i henhold til gjeldende avtaler og regler.\n\nMulighet til å velge mellom dag- og nattkjøring.\n\nEgen lastebil og faste distribusjonsruter.\n\nEt godt arbeidsmiljø med hyggelige og engasjerte kollegaer.\n\nEn stabil og variert arbeidshverdag.\n\nMuligheter for langsiktig samarbeid."
   }
  ]
 }
