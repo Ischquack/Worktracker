@@ -1,12 +1,87 @@
 {
- "generatedAt": "2026-12-26T16:50:56+00:00",
+ "generatedAt": "2026-12-26T20:52:24+00:00",
  "tokenType": "public",
  "lookbackDays": 8,
  "municipalities": [
   "OSLO"
  ],
- "count": 313,
+ "count": 316,
  "ads": [
+  {
+   "id": "nav-6a246c8c-5c08-4d7c-92e3-a0debb74b5fc",
+   "uuid": "6a246c8c-5c08-4d7c-92e3-a0debb74b5fc",
+   "title": "Senior Data Engineer",
+   "jobtitle": "Senior Data Engineer",
+   "employer": "Arktaria Oslo As",
+   "location": "OSLO, OSLO",
+   "postalCode": "0253",
+   "published": "2026-12-26T18:28:03+01:00",
+   "updated": "2026-12-26T19:24:00.382918+01:00",
+   "expires": "2027-01-31T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "https://karriere.arktaria.no/jobs/8910933-senior-data-engineer",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/6a246c8c-5c08-4d7c-92e3-a0debb74b5fc",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "IT / Drift, vedlikehold"
+   ],
+   "description": "Behovet for tilgjengelige, pålitelige og godt organiserte data blir stadig viktigere. Som Data Engineer samler du og foredler datagrunnlaget som gjør det mulig å utvikle dataplatformer og KI-løsninger som fungerer i praksis. Nå ser vi etter flere som vil gjøre nettopp dette sammen med oss i Arktaria.\n\nFra kundens problem til en løsning som fungerer\n\nDu setter deg inn i hva kunden prøver å løse, og ser hvor KI kan være nyttig. Du kan utfordre etablerte arbeidsmåter, prøve ut ideer og utvikle dem videre til verktøy folk får bruk for i arbeidshverdagen.\n\nDet kan handle om å gjøre informasjon lettere tilgjengelig, behandle dokumenter eller automatisere arbeidsprosesser. Du vurderer hva slags løsning som passer, og hva som skal til for å gå fra en lovende prototype til en løsning kunden kan stole på.\n\nUavhengige, nysgjerrige og aldri utlært\n\nEt sterkt fagmiljø er viktig for oss. Vi ser etter deg som er trygg i faget ditt og fortsatt har lyst til å lære. Som uavhengig fagmiljø står vi fritt til å velge den teknologien som passer best for kunden. Vi dyrker de faglige interessene våre og setter av tid og penger til konferanser og egenutvikling. Du jobber for det meste ute hos kunden, men har alltid gode kolleger i ryggen når du vil diskutere et faglig valg, trenger hjelp eller har noe å dele.\n\nHvem er du?\n\nTeknologien utvikler seg raskere enn noen gang, og vi ønsker oss en person som er nysgjerrig på mulighetene dette gir. Du liker å utforske ny teknologi, tør å utfordre etablerte måter å jobbe på og har lyst til å teste ut nye verktøy og løsninger. Du vet at ikke alt fungerer på første forsøk, og synes det er helt greit å prøve, feile og lære underveis.\n\nVi ser etter deg som har minst 8 års erfaring med å jobbe i smidige team med systemutvikling og data-platformer, og har en solid utdannelse i bunn. Vi tror det er erfaring og en god faglig ballast som gjør deg i stand til å ta kloke avgjørelser for kunden din i en verden som går stadig fortere.\n\nI tillegg tror vi at du kjenner deg igjen i flere av punktene under\n\n• \nErfaring med datamodellering og med å utvikle og vedlikeholde datapipelines som henter, bearbeider og sammenstiller data fra ulike kilder.\n\n• \nPraktisk erfaring med SQL, Python og andre relevante programmeringsspråk.\n\n• \nSolid erfaring med moderne dataplattformer, som Databricks, Snowflake eller tilsvarende.\n\n• \nErfaring med én eller flere skyplattformer, som Azure, AWS eller GCP.\n\n• \nForståelse for hvordan virksomheter samler, lagrer og organiserer data, slik at de kan brukes til analyse og KI\n\n• \nErfaring med å sikre datakvalitet og stabil drift gjennom testing, overvåking og feilhåndtering.\n\n• \nErfaring med agentisk KI, for koding eller annen automasjon, og kjennskap til verktøy som for eksempel Codex, Claude Code, eller opencode\n\n• \nSkriver og snakket norsk og engelsk tilsvarende nivå C1 (flytende)\n\nDet er en fordel om du også har erfaring med:\n\n• \nGit, automatisert testing og utrulling (CI/CD) og DevOps-praksis.\n\n• \nInfrastruktur som kode, for eksempel Terraform.\n\n• \nData governance og metadatahåndtering, som dokumentasjon, eierskap og sporbarhet i data.\n\n• \nDatavisualisering og BI-verktøy.\n\n• \nTilrettelegging av data for maskinlæring og KI.\n\nArktaria -- et nytt selskap med erfaring i ryggen\n\nGründerne har lang erfaring fra konsulentbransjen, et stort nettverk og etablerte kunderelasjoner. De står selv for salget. Du får være med tidlig og sette preg på selskapet, med erfarne kolleger med ulik bakgrunn rundt deg.\n\nVi tilbyr ordnede forhold med gode forsikringer og pensjonsordning. Du kan også velge mellom lønnsmodellene Trygg, Balansert og Offensiv, slik at du kan beholde kollegene dine selv om behovene dine endrer seg.\n\nVil du være med og forme Arktaria videre?\n\nSøk med CV, Linkedin profil eller skriv noen ord om hvem du er, så tar vi kontakt."
+  },
+  {
+   "id": "nav-76228d90-03ac-4fae-96a9-06a22cf24423",
+   "uuid": "76228d90-03ac-4fae-96a9-06a22cf24423",
+   "title": "Senior AI Engineer",
+   "jobtitle": "AI-utvikler",
+   "employer": "Arktaria Oslo As",
+   "location": "OSLO, OSLO",
+   "postalCode": "0253",
+   "published": "2026-12-26T18:24:47+01:00",
+   "updated": "2026-12-26T19:24:45.429571+01:00",
+   "expires": "2027-01-31T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "https://karriere.arktaria.no/jobs/8911755-senior-ai-engineer",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/76228d90-03ac-4fae-96a9-06a22cf24423",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "IT / Utvikling"
+   ],
+   "description": "Vi etter deg som kombinerer solid utviklererfaring med praktisk erfaring med KI, og som vil utforske mulighetene sammen med kundene våre.\n\nFra kundens problem til en løsning som fungerer\n\nDu setter deg inn i hva kunden prøver å løse, og ser hvor KI kan være nyttig. Du kan utfordre etablerte arbeidsmåter, prøve ut ideer og utvikle dem videre til verktøy folk får bruk for i arbeidshverdagen.\n\nDet kan handle om å gjøre informasjon lettere tilgjengelig, behandle dokumenter eller automatisere arbeidsprosesser. Du vurderer hva slags løsning som passer, og hva som skal til for å gå fra en lovende prototype til en løsning kunden kan stole på.\n\nUavhengige, nysgjerrige og aldri utlært\n\nEt sterkt fagmiljø er viktig for oss. Vi ser etter deg som er trygg i faget ditt og fortsatt har lyst til å lære. Som uavhengig fagmiljø står vi fritt til å velge den teknologien som passer best for kunden. Vi dyrker de faglige interessene våre og setter av tid og penger til konferanser og egenutvikling. Du jobber for det meste ute hos kunden, men har alltid gode kolleger i ryggen når du vil diskutere et faglig valg, trenger hjelp eller har noe å dele.\n\nErfaring i et fagfelt i rask utvikling\n\nTeknologien utvikler seg raskere enn noen gang, og vi ønsker oss en person som er nysgjerrig på mulighetene dette gir. Du liker å utforske ny teknologi, tør å utfordre etablerte måter å jobbe på og har lyst til å teste ut nye verktøy og løsninger. Du vet at ikke alt fungerer på første forsøk, og synes det er helt greit å prøve, feile og lære underveis.\n\nDu har minst åtte års relevant arbeidserfaring og en solid utdanning i bunn. Kanskje har du lang erfaring med systemutvikling, arkitektur, maskinlæring (ML) eller kunstig intelligens (AI), og de siste årene begynt å utforske og bygge løsninger basert på store språkmodeller (LLM-er) og agentisk KI. Vi er nysgjerrige på hva du har prøvd, hvordan du vurderte resultatet, og hva du lærte underveis.\n\nI tillegg tror vi at du kjenner deg igjen i flere av punktene under:\n\n• \nSolid erfaring med systemutvikling og med å integrere datakilder og eksisterende systemer gjennom API-er.\n\n• \nNoe praktisk erfaring med å utvikle løsninger basert på LLM-er.\n\n• \nKjennskap til AI-agenter, tool calling og MCP.\n\n• \nForståelse for identitets- og tilgangsstyring, slik at løsningen bare kan hente data og utføre handlinger brukeren har rettigheter til.\n\n• \nSkriver og snakket norsk og engelsk tilsvarende nivå C1 (flytende)\n\nDet er en fordel om du har erfaring med eller lyst til å lære mer om\n\n• \nProduksjonssetting og oppfølging av KI-løsninger som gir verdi i kundens arbeidshverdag.\n\n• \nÅ koble språkmodeller til virksomhetens egne data med RAG, for eksempel ved å bruke embeddings og vektordatabaser til semantisk søk.\n\n• \nDokumentforståelse, for eksempel å bygge løsninger som henter ut og tolker informasjon fra dokumenter.\n\n• \nAzure OpenAI eller tilsvarende skybaserte AI-plattformer.\n\n• \nÅ bygge et godt harness rundt modellen, med verktøy, instruksjoner og kontroller som gjør at den kan utføre oppgaver pålitelig.\n\n• \nNo-code-verktøy for prototyping og automatisering.\n\n• \nAutomatisert testing, utrulling og overvåking av KI-løsninger.\n\nArktaria -- et nytt selskap med erfaring i ryggen\n\nGründerne har lang erfaring fra konsulentbransjen, et stort nettverk og etablerte kunderelasjoner. Sammen er vi et effektivt salgsapparat og dyktige kolleger med ulik bakgrunn gir det oss et godt utgangspunkt for å bygge videre. Du får være med tidlig og sette preg på selskapet, med erfarne folk rundt deg.\n\nVi tilbyr ordnede forhold med gode forsikringer og pensjonsordning. Du kan også velge mellom lønnsmodellene Trygg, Balansert og Offensiv, slik at du kan beholde kollegene dine selv om behovene dine endrer seg.\n\nVil du være med og forme Arktaria videre?\n\nSøk med CV, Linkedin profil eller skriv noen ord om hvem du er, så tar vi kontakt."
+  },
+  {
+   "id": "nav-c763b0d8-0943-4949-8d36-29925d8b2d3d",
+   "uuid": "c763b0d8-0943-4949-8d36-29925d8b2d3d",
+   "title": "Senior Systemutvikler med agentisk AI erfaring",
+   "jobtitle": "Systemutvikler",
+   "employer": "Arktaria Oslo As",
+   "location": "OSLO, OSLO",
+   "postalCode": "0253",
+   "published": "2026-12-26T18:15:34+01:00",
+   "updated": "2026-12-26T19:25:15.257763+01:00",
+   "expires": "2027-01-31T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "https://karriere.arktaria.no/jobs/8911838-senior-systemutvikler",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c763b0d8-0943-4949-8d36-29925d8b2d3d",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "IT / Utvikling"
+   ],
+   "description": "Vi ser etter deg som liker å løse vanskelige problemer i team med andre og møter verden med nysgjerrighet.\n\nFra små til store prosjekter\n\nI Arktaria hjelper vi kunder i både offentlig og privat sektor med å løse små og store utfordringer i team med andre. Vi liker oss godt der vi er med på samfunnskritiske prosjekter. Du jobber sammen med andre og deltar i problemløsningen og tar ansvar i prosjektene. Du jobber like bra med agenter som du skriver egen kode og har et pragmatisk forhold til verktøyene du bruker.\n\nUavhengige, nysgjerrige og aldri utlært\n\nEt sterkt fagmiljø er viktig for oss. Vi ser etter deg som er trygg i faget ditt og fortsatt har lyst til å lære. Som uavhengig fagmiljø står vi fritt til å velge den teknologien som passer best for kunden. Vi dyrker de faglige interessene våre og setter av tid og penger til konferanser og egenutvikling. Du jobber for det meste ute hos kunden, men har alltid gode kolleger i ryggen når du vil diskutere et faglig valg, trenger hjelp eller har noe å dele.\n\nHvem er du?\n\nTeknologien utvikler seg raskere enn noen gang, og vi ønsker oss en person som er nysgjerrig på mulighetene dette gir. Du liker å utforske ny teknologi, tør å utfordre etablerte måter å jobbe på og har lyst til å teste ut nye verktøy og løsninger. Du vet at ikke alt fungerer på første forsøk, og synes det er helt greit å prøve, feile og lære underveis.\n\nI tillegg tror vi at du kjenner deg igjen i flere av punktene under\n\n• \nUtdanning på bachelor- eller masternivå innen informatikk, programvareutvikling eller tilsvarende fagområde\n\n• \nMinst 6 års erfaring som utvikler\n\n• \nMeget god kompetanse i Java og/eller C#/.NET, samt moderne frontend-teknologier (React, TypeScript eller tilsvarende)\n\n• \nEvne til å balansere teknisk kvalitet, leveranse og forretningsverdi\n\n• \nSvært gode norsk- og engelskkunnskaper, muntlig og skriftlig (C1)\n\n• \nErfaring med agentisk AI, for koding eller annen automasjon, og kjennskap til verktøy som for eksempel Codex, Claude Code, eller opencode\n\nVi forventer ikke at du kan alt, men vi tror du kjenner deg igjen i mye av dette:\n\n• \nErfaring med DevOps, CI/CD på containerbaserte plattformer og skyløsninger\n\n• \nErfaring med AI/LLMs i utviklingsprosessen og som komponenter i løsningene\n\n• \nErfaring med DDD, event storming, CQRS eller event sourcing\n\nArktaria - et nytt selskap med erfaring i ryggen\n\nGründerne har lang erfaring fra konsulentbransjen, et stort nettverk og etablerte kunderelasjoner. Du får være med tidlig og sette preg på selskapet, med erfarne kolleger med ulik bakgrunn rundt deg.\n\nVi tilbyr ordnede forhold med gode forsikringer og pensjonsordning. Du kan også velge mellom lønnsmodellene Trygg, Balansert og Offensiv, slik at du kan beholde kollegene dine selv om behovene dine endrer seg.\n\nVil du være med og forme Arktaria videre?\n\nSøk med CV, Linkedin profil eller skriv noen ord om hvem du er, så tar vi kontakt."
+  },
   {
    "id": "nav-db9fdaea-85b3-403c-9341-8db7d9b8b310",
    "uuid": "db9fdaea-85b3-403c-9341-8db7d9b8b310",
