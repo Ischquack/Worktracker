@@ -1,12 +1,110 @@
 {
- "generatedAt": "2026-12-27T10:14:38+00:00",
+ "generatedAt": "2026-12-27T17:22:37+00:00",
  "tokenType": "public",
  "lookbackDays": 8,
  "municipalities": [
   "OSLO"
  ],
- "count": 311,
+ "count": 317,
  "ads": [
+  {
+   "id": "nav-5b69c6fa-83ea-4920-ab2b-16a8d91c2d6b",
+   "uuid": "5b69c6fa-83ea-4920-ab2b-16a8d91c2d6b",
+   "title": "Er du vår neste veterinær?",
+   "jobtitle": "Veterinær",
+   "employer": "Ullevaalveterinærene As",
+   "location": "OSLO, OSLO",
+   "postalCode": "0855",
+   "published": "2026-12-27T18:04:44+01:00",
+   "updated": "2026-12-27T18:05:35.393771+01:00",
+   "expires": "2027-01-17T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5b69c6fa-83ea-4920-ab2b-16a8d91c2d6b",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Deltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Natur og miljø / Veterinærer og dyrepleiere"
+   ],
+   "description": "UllevaalVeterinærene søker veterinær\n\nHva vi ser etter\n\nVi ønsker oss en veterinær som:\n\n• \nHar klinisk erfaring og er komfortabel med selvstendig poliklinisk arbeid, eller har et\n\ngodt faglig grunnlag og motivasjon for å utvikle seg videre.\n\n• \nHar interesse for smådyrmedisin og god kommunikasjon med dyreeiere.\n\n• \nJobber strukturert og selvstendig, samtidig som man trives med å samarbeide tett med andre.\n\n• \nEr positiv, fleksibel og ønsker å bidra til et godt arbeidsmiljø.\n\n• \nHar erfaring med eller interesse for kirurgi.\n\nArbeidsoppgaver\n\nVil du jobbe i en klinikk hvor du får utvikle deg faglig og samtidig være med på å forme arbeidsplassen din?\n\nUllevaalVeterinærene søker en engasjert veterinær som har lyst til å bli en del av teamet vårt. Vi søker en som ønsker å jobbe 2-3 dager i uken fast, med fulle arbeidsuker i ferieperioder. Det er derfor en forutsetning at du har anledning til å jobbe fulltid i disse periodene.\n\nVi ser etter deg som trives med poliklinisk arbeid, liker en variert klinisk hverdag og ønsker å bidra til et godt faglig og sosialt arbeidsmiljø.\n\nUllevaalVeterinærene er en selvstendig smådyrklinikk sentralt plassert på Ullevaal Stadion i Oslo. Vi åpnet dørene i august 2026 og er allerede i sterk vekst. Vi har etablert klinikken med et ønske om å tilby god veterinærmedisin i et personlig klinikkmiljø, med høy faglig kvalitet og god tilgjengelighet.\n\nKlinikken er moderne og godt utstyrt, med internlaboratorium for blod- og diagnostiske analyser, digital røntgen, ultralyd, operasjonsrom, tannrom og oppstalling for hund og katt.\n\nVi har gode forutsetninger for å utføre et bredt spekter av diagnostikk, utredninger og behandlinger internt.\n\nVi er et lite team som jobber tett sammen, og som er opptatt av å skape en arbeidsplass hvor det er rom for både faglig utvikling og gode kollegiale relasjoner. Som selvstendig klinikk har vi korte beslutningsveier og stor mulighet til å påvirke hvordan vi jobber og utvikler oss videre.\n\nOm stillingen\n\nArbeidshverdagen vil primært bestå av poliklinikk, med konsultasjoner, utredninger, behandlinger og oppfølging av pasienter. Det vil også være deltagelse i anestesi i forbindelse med ulike prosedyrer og behandlinger. Har du erfaring med kirurgi, eller en interesse for å utvikle deg innen dette fagområdet, er det en fordel.\n\nVi er opptatt av å finne riktig kandidat og tilbyr god opplæring og tilrettelegging ut fra erfaring og kompetanse.\n\nVi tilbyr\n\nHva kan vi tilby?\n\n• \nEn fast 60 % stilling, med 100 % arbeid i ferieperioder.\n\n• \nEn variert klinisk arbeidshverdag med hovedvekt på poliklinikk.\n\n• \nArbeid i en moderne og velutstyrt klinikk med gode diagnostiske og\n\nbehandlingsmessige muligheter.\n\n• \nGod opplæring og individuell tilrettelegging.\n\n• \nMulighet for kurs og faglig videreutvikling.\n\n• \nEt lite team med tett samarbeid og korte beslutningsveier.\n\n• \nMulighet til å påvirke egen arbeidshverdag og klinikkens videre utvikling.\n\n• \nEn arbeidsplass i vekst hvor det er rom for initiativ, engasjement og nye ideer."
+  },
+  {
+   "id": "nav-865f29ff-11b9-45aa-820c-d9686d9890f3",
+   "uuid": "865f29ff-11b9-45aa-820c-d9686d9890f3",
+   "title": "Ønsker du en jobb der du kan utvikle deg, tjene godt og bygge karriere?",
+   "jobtitle": "Account Manager Business-to Business",
+   "employer": "Salent på vegne av samarbeidspartner",
+   "location": "OSLO, OSLO",
+   "postalCode": "0484",
+   "published": "2026-12-27T17:19:56+01:00",
+   "updated": "2026-12-27T17:20:33.277833+01:00",
+   "expires": "2027-01-08T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/865f29ff-11b9-45aa-820c-d9686d9890f3",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [],
+   "description": "Salgskonsulent -- B2B\n\nØnsker du en jobb hvor du kan tjene godt, utvikle deg og bygge en solid karriere?\n\nVi ser etter ambisiøse og sultne personer som vil bli en del av et profesjonelt salgsteam i Oslo. Enten du har et friår fra skolen, eller du har ambisjoner om en karriere innen salg og forretningsutvikling, gir denne jobben deg en unik mulighet til å skape resultater -- både for deg selv og for kundene dine.\n\nHos oss får du en variert og spennende hverdag hvor du jobber med Norges mest fremoverlente Telecom-løsninger for bedrifter. Du vil aktivt oppsøke nye kunder innen SMB og B2B-markedet, identifisere deres behov og tilby skreddersydde løsninger som gjør deres arbeidsdag mer effektiv.\n\nVi verdsetter drivkraft og innsatsvilje høyere enn erfaring -- derfor gir vi deg grundig opplæring, coaching og tett oppfølging for å sikre at du lykkes i rollen. Hvis du er motivert og sulten på suksess, vil du ikke bare tjene godt, men også ha store muligheter for intern karrierevekst.\n\nVi tror på frihet under ansvar, og vi ønsker at du tar eierskap over din egen suksess. Du vil jobbe i et sterkt fagmiljø med flinke kollegaer og en ledelse som støtter og motiverer deg til å prestere på ditt beste.\n\nHva vi tilbyr deg:\n\n• \nVeldig god lønn basert på provisjons- og bonusordning uten tak for inntjeningen, med mulighet for garantilønn over tid. Hvis du leverer enligt budsjett, kan du forvente å tjene 50.000kr/mnd eller mer -- våre toppselgere tjener 100.000kr/mnd og oppover.\n\n• \nSalg av en sterk merkevare og en tjeneste alle bedrifter trenger, med et godt omdømme og høy etterspørsel.\n\n• \nTett oppfølging, opplæring og coaching fra noen av bransjens beste salgsledere. Vi gir deg verktøyene du trenger for å lykkes.\n\n• \nVarme leads og en strukturert salgsprosess som hjelper deg med å få en god start i jobben.\n\n• \nEn fantastisk arbeidskultur med hyggelige kollegaer, morsomme konkurranser og bonuser for å gi deg ekstra motivasjon.\n\n• \nMuligheter for rask karrierevekst, både internt i selskapet og i salgsbransjen generelt.\n\n• \nModerne kontorlokaler i Oslo, med fasiliteter som gir deg en komfortabel arbeidsdag.\n\nArbeidstid og arbeidsplass:\n\nMandag -- fredag fra kl 09:00 -- 16:00 på kontoret i Nydalsveien 36 B, 0484 Oslo.\n\nHøres dette ut som noe for deg?\n\nKult! Send din CV/søknad i dag, så finner vi ut om dette er en god match!\n\nVi behandler alle henvendelser konfidensielt og fortløpende.\n\nFor ytterligere informasjon eller spørsmål:\n\nTa kontakt med: Rasmus Johansson\n\nEpost: rj@salent.no\n\nMobil: +47 46 30 54 32"
+  },
+  {
+   "id": "nav-3bfe3398-353f-4c07-bb2d-9c663fef40da",
+   "uuid": "3bfe3398-353f-4c07-bb2d-9c663fef40da",
+   "title": "Ønsker du å jobbe med Norges mest innovative Telecom-løsninger?",
+   "jobtitle": "Markedskonsulent/Møtebooker B2B",
+   "employer": "Salent på vegne av samarbeidspartner",
+   "location": "OSLO, OSLO",
+   "postalCode": "0483",
+   "published": "2026-12-27T17:19:29+01:00",
+   "updated": "2026-12-27T17:20:18.502173+01:00",
+   "expires": "2027-01-08T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/3bfe3398-353f-4c07-bb2d-9c663fef40da",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Salg og service / Salg, butikk- og varehandel"
+   ],
+   "description": "Vil du kickstarte din karriere innen salg og bli en del av et ledende Telecom-selskap i Norge?\n\nVi søker nå etter en ambisiøs og dyktig møtebooker som ønsker å bli en del av vårt salgsteam i Oslo. Du vil jobbe med å booke møter for våre erfarne selgere, og dermed spille en viktig rolle i salgsprosessen.\n\nSom møtebooker vil du få mulighet til å utvikle deg og tjene godt i et pulserende marked med stort potensial. Du vil være en del av salgsteamet som selger fremoverlente Telecom-løsninger, og ha spennende og varierte arbeidsdager hvor du selv avtaler kundemøter og har full kontroll over bookingen.\n\nTidligere salgserfaring kan være en fordel for deg, men er absolutt ikke et krav fra vår side. Vi tror sterkt på å gi folk en sjanse til å lykkes, uavhengig av tidligere erfaring. Du vil få grundig opplæring, coaching og salgstrening, og støtte fra våre erfarne salgsledere for å gjøre deg trygg og sikker i rollen.\n\nSom en del av vårt team vil du få muligheten til å bygge en lønnsom karriere, både internt og eksternt. Det finnes også muligheter for å vokse inn i en rolle som senior bedriftsselger på sikt.\n\nVi legger stor vekt på å skape et trivelig arbeidsmiljø og et hyggelig team, slik at du vil glede deg til å komme på jobb hver dag.\n\nVi tilbyr deg en unik mulighet til å utvikle deg, tjene godt og jobbe i et veldig godt firma og miljø. Du vil få lære av noen av bransjens beste salgsledere og bli en viktig del av salgsteamet vårt.\n\nEr du klar for å utvikle deg, tjene godt og jobbe i et veldig godt firma og miljø, mens du samtidig blir en del av salgsteamet som selger Norges mest fremoverlente Telecom-løsninge?\n\nVi tilbyr deg:\n\n• \nVeldig god lønn basert på provisjons og bonusordning, med stabil grunnlønn i bunn.\n\n• \nMye konkurranser og premier - for at du skal få en ekstra gulerot og bonus når du gjør det bra\n\n• \nJobb med Norges mest fremvoerlente Telecom-løsninger, en bransje som alle \"har et forhold til\" og vil være mulige kunder av,\n\n• \nEt høyst motiverende, hyggelig og dedikert arbeidsmiljø\n\n• \nHyggelige kollegaer du vil like å \"gå i krigen\", drikke kaffe, eller ta en fortjent fredagspils - sammen med\n\n• \nEn flat organisasjon med raske besluttninger og kommandolinjer\n\n• \nGrunnermentalitet i alle kriker og kroker\n\n• \nDelikate og moderne kontorfasiliteter, inklusive treningsstudio i bottenplan\n\n• \nProfesjonell salgsopplæring, coaching og oppfølging - fra salgsledere som vet hva som skal til for å lykkes i bransjen\n\n• \nKarrieremuligheter internt, våre ledere har startet presis som deg og bygd seg oppover\n\n• \nKarrieremuligheter eksternt, hvis du bemestrer denne jobben vil du bli en stjerne videre i karrieren og i de fleste bransjer/jobber fremover\n\n• \nArbeidstid er mandag til fredag kl 08.00-16.00, med en filosofi om \"frihet under ansvar\" når du er godt i gang.\n\nHøres dette ut som noe for deg?\n\nKult, du kan ta kontakt eller sende CV/søknad så finner vi ut hvis dette er en god match.\n\nFor ytterligere informasjon eller spørsmål:\n\nTa kontakt med meg, så hjelper jeg til.\n\nKontaktinformasjon\n\nEpost: rj@salent.no, eller mobil: +47 46 30 54 32"
+  },
+  {
+   "id": "nav-5081d574-f361-44d6-b5c2-2236c1e4d1c4",
+   "uuid": "5081d574-f361-44d6-b5c2-2236c1e4d1c4",
+   "title": "Har du lyst å bygge karriere, og tjene veldig godt samtidig?",
+   "jobtitle": "Salgskonsulent",
+   "employer": "ABMARKETING AS",
+   "location": "OSLO, OSLO",
+   "postalCode": "0663",
+   "published": "2026-12-27T00:00:01+01:00",
+   "updated": "2026-12-27T17:22:00.721883+01:00",
+   "expires": "2027-01-08T23:59:59+01:00",
+   "applicationDue": "2027-01-08",
+   "applicationUrl": "https://apply.recman.page/job_post.php?id=497058&path=nav&sub_id=916",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5081d574-f361-44d6-b5c2-2236c1e4d1c4",
+   "sourceurl": "",
+   "source": "IMPORTAPI",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "",
+   "occupations": [
+    "Salg og service / Salg, butikk- og varehandel"
+   ],
+   "description": "Salgskonsulent\nHar du lyst å tjene veldig godt og er sulten på suksess?\nLiker du å snakke med mennesker og elsker følelsen av å vinne?\n\nGodt å høre, for nå ser vi etter selgere til å styrke laget. Vi er en god gjeng som jobber på ulike team, noen team er på stand/felt og andre på dør, noen jobber med klassisk tjenstesalg andre med fundraising/veldedighet, så her har du mulighet å velge det som passer deg best.\n\nVi legger vekt på at du skal bli en del av teamet og at vi skal ha en bra arbeidsmiljø, slik at du trives godt, har det gøy og får prestert på ditt beste. Uansett om du har lang fartstid i salgsbransjen eller er helt fersk, vil vi ta godt vare på deg, sørge for at du utvikler deg videre, og leverer skikkelig gode resultater.\n\nDu får tilgang til vårt helt eget salgsakademi, grundig personlig opplæring og coaching, og vi har en kultur hvor vi sørger for å lære og utvikle oss sammen, slik at vi blir de beste menneskene og selgerne vi kan. Ved å mestre salg ansikt til ansikt vil du bygge en ekstremt god erfaring som du kan bruke videre i karrieren uansett hvor du ender, i relasjoner, nettverking, presentasjoner, taler osv.\n\nDet skal sies at de fleste av våre ansatte fikk høre om oss fra en venn som allerede jobber her, mange har valgt å bytte fra andre salgsbyråer til oss, og vi har fått sertifisering fra \"Great Place To Work\" - så det virker som vi er en veldig god plass å være på.\n\nHos oss har du muligheten å tjene veldig godt og ha gøy, samtidig som du utvikler deg og bygger karriere. Så lenge du har en lyst å få det til, så hjelper vi deg å komme dit.\n\nVi tilbyr deg:\n• Attraktiv lønn og belønninger: Vi tilbyr en svært konkurransedyktig provisjonsmodell med mulighet for garantilønn i starten. Vi skal ha de beste modellene i bransjen, ettersom det gjør at våre selgere er førnøyde og blir, win-win. Våre selgere, enten de jobber full- eller deltids, har en gjennomsnittslønn på 42.000 kr/mnd, 60.000 kr/mnd for heltidsansatte. Våre beste selgere tjener fort over 100.000 kr hver måned. Vi arrangerer også konkurranser med premier som kinobilletter, reiser og vår årlige Rolex-konkurranse.\n• Verdifulle produkter: Jobb med produkter og tjenester som gir verdi til kundene og som du kan være stolt av å selge. Vi samarbeider med noen av Norges største merkevarer inkludert Fortum og anerkjente veldedighet via norske veldedighetsorganisasjoner. \n• Utviklingsmuligheter: Få faglig og personlig utvikling gjennom vårt eget salgsakademi. Du vil også ha tett oppfølging og coaching fra erfarne salgsledere som vet hva som skal til for å lykkes i bransjen..\n• Inspirerende arbeidsmiljø: Vi vet hvor viktig et godt arbeidsmiljø er for at vi alle skal lykkes med salget. Mye sosial og levende bedrift, alt ifra bordtennis og billiard på kontoret, til folk som trener sammen, samt middager og afterwork, her tar vi vare på hverandre og sørger for at vi har det bra. Vi lever etter prinsippet \"frihet under ansvar\", vi har selgere som jobber full- og deltid, stand teamet jobber ca 10-18, dørteamet 14-21, det er også mulig å jobbe helger etter eget ønske.\n• Karrieremuligheter: Se for deg en karrierevei som starter her og fører til spennende muligheter. Våre teamledere og salgssjefer har steget opp fra egne rekker, og våre gründere begynte som selgere akkurat som deg. Karrieremuligheter over tid - noen av de vi jobbet sammen med gjennom årene har blitt Salgssjefer, Rekrutteringsrådgivere, Finansmeglere, Account Manager innenfor IT og HR, startet egne bedrifter osv.\n• Lokasjon: Vi har hovedkontoret sentralt ved Helsfyr i Oslo, med avdelinger sentralt i Bergen og Stavanger. For de som ønsker er det også mulighet å reise rundt i Norge på salgsreiser.\n\nKrav:\n• Flytende muntlig norsk/skandinavisk: Siden våre kunder er Norske privatpersoner\n• Erfaring: Tidligere salgserfaring er meritterende, men langt ifra påkrevd, vi er vant til å lære opp folk fra grunn og opp\n• Et \"Hvorfor\": Vi er interessert i å vite hva som driver og motiverer deg. Det kan være karriereambisjoner, personlig utvikling, salgserfaring, inntjening eller andre mål, slik at du er motivert til jobben, og vi kan hjelpe deg på veien.\n\nHøres dette ut som noe for deg?\nKult, du kan ta kontakt eller sende CV/søknad så finner vi ut hvis dette er en god match. Vi ansetter fortløpende, og har mulighet å vente på deg med riktige evner.\n\nFor ytterligere informasjon eller spørsmål:\nTa kontakt med meg, så hjelper jeg til. Du kan også besøke vår hjemmeside: https://www.abmarketing.no/\n\nKontaktinformasjon\nEpost: rasmus@abmarketing.no, mobil: +47 46 30 54 32\nLinkedIn: https://www.linkedin.com/in/perrasmusjohansson/\nSøknad og CV kan også sendes via vår rekrutteringsportal:\nhttps://abmarketing.recman.no/register.php\n\nGleder meg til å høre fra deg! :)"
+  },
   {
    "id": "nav-35149c54-bdab-4c43-bc8d-7ff39d836da2",
    "uuid": "35149c54-bdab-4c43-bc8d-7ff39d836da2",
@@ -1316,6 +1414,31 @@
    "description": "About Spoor \nSpoor helps renewable energy and wildlife co-exist. We use cameras and AI to detect, track and identify birds and bats around wind farms, giving developers, operators and regulators the data they need to understand and reduce the impact on nature. Our technology is used on onshore and offshore wind projects globally, by companies such as RWE, Vattenfall and Equinor.\nWe’re a venture capital-backed scale-up based in Oslo, with a team of 12 nationalities working across AI, hardware, ecology and commercial roles. We’re growing fast, and if you want to help renewable energy scale, we’d love to hear from you.\n\nAbout the role \nAs a Partnerships Manager, you’ll help build and grow Spoor’s global partner ecosystem. You’ll work directly with partners, find the right partners and projects, keep our partner pipeline and data in order, and make sure every partner conversation is backed by strong research and insight.\nThis role reports to the Head of Partnerships and is a great opportunity to be part of building a partnerships function, working closely with environmental consultancies, hardware and installation partners and research institutions across Europe, North America, Asia and Australia.\nTarget start date: March 1st 2027 | Location: In-office in Oslo (Bjørvika)\n\nWhat you’ll do\nPartner Engagement\n• Find and reach out to new partners, and build relationships from the first conversation through to a working partnership\n\n• Be the main contact for a set of partners, getting to know their business and growing the relationship so they bring Spoor into more bids and projects\n\n• Handle inbound partner requests and qualify new partner opportunities\n\n• Join partner meetings and joint project discussions, and coordinate with our technical and commercial teams to support partners on bids and projects\n\nPartner Enablement\n• Create and develop partner materials, such as decks, one-pagers, case studies and content for the partner portal\n\n• Plan and run partner onboarding, events and knowledge-sharing sessions, and represent Spoor at conferences\n\nPartner and Market Intelligence\n• Research and map potential partners by market, including environmental consultancies, installation partners and research institutions, and identify the right people to engage\n\n• Track upcoming wind projects, tenders and permitting processes, and match them to the partners best placed to work on them with us\n\n• Follow regulatory developments in key markets that create demand for bird and bat monitoring\n\n• Share what you learn from partners and markets with our product and commercial teams\n\nAI Adoption\n• Be genuinely curious about AI and confident using it in your day-to-day work, from research and market mapping to pipeline analysis and reporting, while applying critical thinking to what it produces\n\n• Look for new ways to apply AI tools, so the team can spend more time on what people do best: building relationships, understanding partners and making good decisions\n\nWhat we’re looking for \nYou’ll thrive in this role if you bring:\n• A bachelor’s degree in a relevant field, such as business, economics, engineering or environmental science\n\n• Experience in an analytical, commercial, business development or consulting role\n\n• Confidence engaging with external stakeholders, and a natural ability to build good relationships\n\n• Genuine curiosity: you ask why until something makes sense, and you enjoy getting to grips with complex topics in a field where technology, regulation and markets keep changing\n\n• A drive to understand what a partner or client really needs and to find a practical way for Spoor to help\n\n• Excellent written and verbal communication in English\n\n• A proactive, organised way of working, and the ability to manage several priorities at once\n\n• Energy for the pace of a scale-up, where no two days look the same, plans can change quickly, and you’re happy to roll up your sleeves wherever you’re needed\n\n• Our customers and partners are spread across time zones, so some calls will be at inconvenient times, sometimes late in the evening. You're happy to be flexible when that's needed\n\n• Flexibility to travel to conferences, partner meetings and project sites, sometimes at short notice\n\nBonus points if you have\n• Experience from an environmental consultancy, or a good understanding of how consultancies work with developers and regulators\n\n• Experience with environmental policy or regulation\n\n• German, written and spoken\n\nWhat success looks like in year one \nYou’ve become the go-to contact for a group of our partners, and they’re actively bringing Spoor into their bids and projects. You know the key players and upcoming projects in our priority markets, you’ve helped bring new partners on board, and the materials and sessions you’ve created are helping partners sell Spoor with confidence.\n\nWhy join Spoor? \n🌍 Mission that matters: help renewable energy and wildlife coexist at scale\n🚀 Build something new: help shape Spoor’s partnerships function from an early stage\n📈 Learn fast: work directly with partners across markets and projects, with real impact on Spoor’s growth\n🤖 Work with cutting-edge AI: use AI-first ways of working every day\n✨ Diverse, inclusive team: 12 nationalities and a culture where different perspectives thrive\nPlease submit your CV and application in English.\n\nNote: Only candidates invited for an interview will receive a response.\nDepartment: Commercial\nLocation: Oslo"
   },
   {
+   "id": "nav-6d58150d-d275-4d62-a890-29e711484149",
+   "uuid": "6d58150d-d275-4d62-a890-29e711484149",
+   "title": "Produktleder for KI-eksperimentering",
+   "jobtitle": "Produktleder for KI-eksperimentering",
+   "employer": "Entur",
+   "location": "OSLO, OSLO",
+   "postalCode": "0151",
+   "published": "2026-12-23T00:00:00+01:00",
+   "updated": "2026-12-27T13:18:30.932057+01:00",
+   "expires": "2027-01-11T00:00:00+01:00",
+   "applicationDue": "11-01-2027",
+   "applicationUrl": "https://emp.jobylon.com/applications/jobs/406140/create/?utm_source=nav&utm_medium=promotionserializer",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/6d58150d-d275-4d62-a890-29e711484149",
+   "sourceurl": "https://emp.jobylon.com/jobs/406140-entur-produktleder-for-ki-eksperimentering/?utm_source=nav&utm_medium=promotionserializer",
+   "source": "IMPORTAPI",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "",
+   "starttime": "",
+   "occupations": [
+    "Utdanning / Forskningsarbeid"
+   ],
+   "description": "Hva kan vi tilby reisende og samarbeidspartnere i dag, som ikke var mulig for bare noen år siden?\nEntur samler kollektivtilbudet i hele Norge og gjør det enklere å planlegge reiser og kjøpe billetter på tvers av selskaper. Kunstig intelligens åpner for nye måter å løse både eksisterende og nye utfordringer på. Men hvor ligger de største mulighetene, og hva skal til for å realisere dem?\nKIx er Enturs team for KI-eksperimentering. Vi utfordrer etablerte løsninger og utforsker hvordan KI kan gi bedre reiseopplevelser, skape verdi for partnerne våre og gi Entur nye muligheter.\nNå søker vi en produktleder som kombinerer god forretningsforståelse med et blikk for brukerbehov og en sterk nysgjerrighet på teknologi.\nOm rollen\nDette er en produktlederrolle med større vekt på utforskning enn på langsiktig produktforvaltning. Din viktigste oppgave er å finne ut hva Entur bør satse på, hvorfor og hvordan.\nSammen med teamlederen og resten av teamet prioriterer og gjennomfører du eksperimenter som gir oss svar på spørsmål vi ennå ikke har løst. Du beveger deg mellom strategiske problemstillinger, konkrete brukerbehov og praktisk utprøving av teknologi.\nNoen eksperimenter legger grunnlaget for nye tjenester som andre team i Entur tar videre. Andre avsluttes fordi hypotesen ikke holdt, timingen ikke var riktig eller vi har lært det vi trengte. Begge deler er verdifulle.\nEn viktig del av rollen er å omsette det vi lærer til kunnskap, beslutningsgrunnlag og arbeidsmetoder som resten av organisasjonen kan dra nytte av.\nDine arbeidsoppgaver\n• Identifisere og prioritere muligheter der KI kan skape verdi for reisende, partnere og Entur.\n• Utforske brukerbehov og teste nye ideer med reisende, gjerne gjennom prototyper du selv har utviklet.\n• Samarbeide på tvers av fagmiljøer, team og samarbeidspartnere for å forankre og realisere gode initiativer.\n• Avklare rammebetingelser tidlig, finne gjennomførbare løsninger og dokumentere innsikt og anbefalinger som gir organisasjonen et godt beslutningsgrunnlag.\n• Bidra til å utvikle hvordan Entur jobber med KI-drevet produktutvikling og innovasjon.\nKvalifikasjoner\n• Solid erfaring med produktutvikling og god forretningsforståelse.\n• Erfaring med å drive utviklingsarbeid i organisasjoner med ulike fagmiljøer, behov og interessenter.\n• God forståelse for hvordan brukerinnsikt, teknologi og forretningsbehov kan omsettes til verdifulle tjenester.\n• Praktisk erfaring med KI-verktøy og en genuin interesse for hvordan teknologien endrer produkter, tjenester og arbeidsmåter.\n• Gode muntlige og skriftlige kommunikasjonsevner.\nErfaring med innovasjonsarbeid, eksperimentering eller utvikling av nye tjenester er en fordel.\nHvem er du?\nDu er nysgjerrig, initiativrik og trives med problemstillinger der verken løsningen eller veien dit er gitt på forhånd. Du evner å skape struktur i det uavklarte og kombinerer høy gjennomføringsevne med faglig pondus.\nDu liker å utfordre det etablerte, men er like opptatt av å lytte som av å utfordre. Du har god organisatorisk forståelse og motiveres av å få til endring sammen med andre.\nDu er villig til å legge bort dine egne ideer når ny innsikt tilsier det, og opptatt av at det du og teamet lærer, skal ha verdi også utover det enkelte eksperimentet.\nVi tilbyr\n• Tid og rom til å utforske, utfordre og teste ideer som det ofte er vanskelig å prioritere i den ordinære produkthverdagen.\n• Muligheten til å forme hvordan KI-drevet produktutvikling kan se ut i praksis.\n• Et tverrfaglig miljø der du får stor påvirkning på både faglig retning, prioriteringer og arbeidsmetoder.\n• En unik mulighet til å påvirke fremtidens reiseopplevelser og kollektivsektoren i Norge.\n• Et miljø der gode spørsmål, grundig utprøving og læring verdsettes, også når svaret er at vi ikke bør gå videre med en idé.\nDersom du ønsker å reservere deg fra oppføring på offentlig søkerliste må dette begrunnes. Du vil bli varslet om reservasjon ikke tas til følge."
+  },
+  {
    "id": "nav-3e799c98-9056-4a7d-9c9c-6ae2d5c560a1",
    "uuid": "3e799c98-9056-4a7d-9c9c-6ae2d5c560a1",
    "title": "Postdoktor innen farmakoepidemiologi",
@@ -2226,7 +2349,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0560",
    "published": "2026-12-22T20:24:15+01:00",
-   "updated": "2026-12-23T08:24:02.867169+01:00",
+   "updated": "2026-12-27T15:19:30.337545+01:00",
    "expires": "2027-01-12T00:00:00+01:00",
    "applicationDue": "Snarest",
    "applicationUrl": "",
@@ -2240,7 +2363,7 @@
    "occupations": [
     "Salg og service / Frisør og velvære"
    ],
-   "description": "Er du frisør og glad i å møte mennesker? Vi søker to frisører til salongen vår på Trondheimsveien i Oslo. Her får du bruke håndverket ditt og bidra til gode kundeopplevelser. Oppstart snarest mulig.\n\nHva vi ser etter\n\nVi ser etter en frisør som liker faget og møter kundene med respekt og god service. Du jobber nøyaktig og ønsker å gi hver kunde en god opplevelse.\n\nArbeidsoppgaver\n\nDu tar imot kunder, lytter til deres ønsker og utfører klipp og frisørarbeid. Gjennom god service bidrar du til at kundene føler seg velkommen og får en god opplevelse. Sammen holder vi salongen ryddig.\n\nVi tilbyr\n\nVi tilbyr fast ansettelse med 50 % provisjon av inntekten. Vi ønsker primært heltid, men deltid på 50--70 % er også mulig. Deltid er tre dager i uken. Salongens åpningstid er kl. 10--20."
+   "description": "Er du frisør og glad i å møte mennesker? Vi søker to frisører til salongen vår på Trondheimsveien i Oslo. Her får du bruke håndverket ditt og bidra til gode kundeopplevelser. Oppstart snarest mulig.\n\nHva vi ser etter\n\nVi ser etter en frisør som liker faget og møter kundene med respekt og god service. Du jobber nøyaktig og ønsker å gi hver kunde en god opplevelse.\n\nFor denne stillingen må du allerede være bosatt i Oslo kommune, slik at du kan møte på jobb til avtalte tider. Vi ser frem til å høre fra deg!\n\nArbeidsoppgaver\n\nDu tar imot kunder, lytter til deres ønsker og utfører klipp og frisørarbeid. Gjennom god service bidrar du til at kundene føler seg velkommen og får en god opplevelse. Sammen holder vi salongen ryddig.\n\nVi tilbyr\n\nVi tilbyr fast ansettelse med 50 % provisjon av inntekten. Vi ønsker primært heltid, men deltid på 50--70 % er også mulig. Deltid er tre dager i uken. Salongens åpningstid er kl. 10--20."
   },
   {
    "id": "nav-14aa4065-0efc-4bff-bdf3-8c1372bd0bba",
@@ -5219,6 +5342,29 @@
     "Kontor og økonomi / Kontor, forvaltning og saksbehandling"
    ],
    "description": "Vi søker en kontormedarbeider til en stot aktør innen industri og bygg og anlegg. \n\nSøknadsfrist: Snarest. Oppstart i løpet av januar\nArbeidstid: Mandag - fredag, 08-16\nVarighet: Engasjement, med mulighet for forlengelse\nProsess: Grunnet ferieavvikling vil prosess og screening foregå på nyåret. Men søk gjerne snarest- da vi vil sortere og planlegge i romjulen.\n\nArbeidsoppgaver:\n• Sentralbord\n• Enkel fakturahåndtering\n• Posthåndtering \n• Norske standarder – bestillinger (legge inn Standarder i abonnement og utskrifter) og registreringer i StartBank\n• Bistand HR ifm kurs \n• Bestilling av visittkort og rekvisita\n• Kontaktpunkt for post- og varemottak når det kommer leveringer\n• Yte løpende service overfor forretningsenhetene ved behov\n\nMye av arbeidsdagen er administrativ ved bruk av PC og telefon. Vi ønsker at du som søker har:\n• Erfaring innen kundeservice og gjerne med et sentralbord\n• Har noe erfaring med enkel fakturahåndtering\n• Gode kommunikasjonsevner, skriftlig og muntlig norsk\n• Gode referanser fra tidligere arbeidsgivere\n• Maks to ukers oppsigelsestid\nSystemer:\nTalkdesk (sentralbord), Unit4/Agresso og Microsoft Office 365\nErfaring kreves ikke med disse systemene- men gjerne andre lignende systemer.\n\nSom person er du effektiv, utadvendt og trives med mye å gjøre. Du lar deg ikke vippe av pinnen i hektiske perioder og er villig til å strekke deg for at kundene blir fornøyde. Du trives med å arbeide selvstendig, men bruker de rundt deg til å høste kunnskap og dele erfaringer med. \n\nCV og søknad sendes til Christiania Personell ved at du følger linken «Søk på stillingen» og deretter velger om du vil søke via LinkedIn, Jobreg.no eller ved å laset opp egen CV. \n\nSpørsmål rundt stillingen besvares f.o.m januar\n\nMerk gjerne søknad med potensiell oppstartsdato i ny jobb."
+  },
+  {
+   "id": "nav-000e817a-4dab-4e5d-9036-c4c457d40425",
+   "uuid": "000e817a-4dab-4e5d-9036-c4c457d40425",
+   "title": "Juniorutvikler",
+   "jobtitle": "Juniorutvikler",
+   "employer": "Entur",
+   "location": "OSLO, OSLO",
+   "postalCode": "0151",
+   "published": "2026-12-21T00:00:00+01:00",
+   "updated": "2026-12-27T13:27:59.827777+01:00",
+   "expires": "2027-01-17T00:00:00+01:00",
+   "applicationDue": "17-01-2027",
+   "applicationUrl": "https://emp.jobylon.com/applications/jobs/405576/create/?utm_source=nav&utm_medium=promotionserializer",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/000e817a-4dab-4e5d-9036-c4c457d40425",
+   "sourceurl": "https://emp.jobylon.com/jobs/405576-entur-juniorutvikler/?utm_source=nav&utm_medium=promotionserializer",
+   "source": "IMPORTAPI",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "",
+   "starttime": "",
+   "occupations": [],
+   "description": "Vil du være med å forme fremtidens digitale reiseopplevelser? Entur søker en engasjert og nysgjerrig juniorutvikler som vil bidra til å styrke kvaliteten i våre digitale tjenester. Du blir en del av Team Kvalitet – et tverrfaglig team som jobber for å foredle og berike Enturs leveranseprosess og produksjonsoppfølging med verktøy og standarder hvor developer experience står sentralt. Entur består av nesten 30 produktutviklingsteam som jobber med å lage nye løsninger for alle som reiser med kollektivtransport i Norge, med mål om å gjøre det enklere for flere å reise kollektivt.\nSom juniorutvikler vil du bidra til å utvikle og forbedre interne verktøy og tjenester som støtter kvalitetssikring, monitorering, innsikt og kritisk hendelseshåndtering. Du vil utvikle løsninger i Java, Go og Python i tillegg til at du vil jobbe mot Google Cloud Plattform med både Kubernetes og andre skybaserte teknologier.\nHvem ser vi etter?\nVi ser etter deg som har utdanning innen programmering og systemutvikling, og som har lyst til å lære mer om hvordan man bygger robuste og brukervennlige løsninger. Du bør ha kjennskap til moderne utviklingsverktøy og skybaserte utvikling, i tillegg til at du kan programmere i Java og/eller Go. I hverdagen vil du komme i kontakt med mange verktøy. Enturs tjenester kjører primært i Google Cloud Plattform hvor vi bruker Docker, Kubernetes, Firebase mm. I leveransekjedene finner du primært GitHub Actions, Helm og Terraform. Vi bruker Sonar, CodeQL og GitHub Security Plattform for å analysere leveransene i tillegg til at vi har en monitoreringsstack basert på Grafana, Prometheus, Google Cloud Monitoring og Open Telemetry. Kjennskap til en eller flere av disse teknologiene er en fordel.\nPersonlige egenskaper\nDu må være komfortabel med å jobbe i team og i samarbeid med andre. Det vil være mye teknologi å lære, så du bør ha gode rutiner for egenlæring.\nNorsk er arbeidsspråket i Entur og hos våre partnere, så det er viktig at du er flytende både skriftlig og muntlig.\nVi tilbyr \nHer i Entur får du lønn på nivå med tilsvarende IT-virksomheter, og en skikkelig god pensjonsordning. Du får stor frihet i valg av utstyr, slik som operativsystem, mobiltelefon og tilleggsutstyr. I tillegg reiser du nesten gratis med tog i Norge og store deler av Europa.\nDen gode balansen mellom jobb og fritid er viktig for oss. Derfor tilbyr vi fleksitid, og muligheten for å ta hjemmekontor eller hyttekontor. Samtidig er vi opptatt av kultur og det gode arbeidsmiljøet på kontoret. Hver dag møtes vi til kviss, vi har forskjellige faggrupper og guilds man kan engasjere seg i for kontinuerlig faglig utvikling og en klubb for det meste man kan ønske seg – blant annet brettspill, løping, bøker, kino og yoga. I tillegg til interne arrangementer oppfordrer vi våre ansatte til å delta på konferanser og kurs.\nDersom du ønsker å reservere deg fra oppføring på offentlig søkerliste må dette begrunnes. Du vil bli varslet om reservasjon ikke tas til følge."
   },
   {
    "id": "nav-a6fd34b7-e3e8-435e-8ca6-c2f08d2bab1f",
