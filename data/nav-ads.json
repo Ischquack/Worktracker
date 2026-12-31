@@ -1,12 +1,37 @@
 {
- "generatedAt": "2026-12-31T10:51:41+00:00",
+ "generatedAt": "2026-12-31T18:43:31+00:00",
  "tokenType": "public",
  "lookbackDays": 8,
  "municipalities": [
   "OSLO"
  ],
- "count": 161,
+ "count": 151,
  "ads": [
+  {
+   "id": "nav-b3b456af-1e7b-400d-934f-4682520c7cd5",
+   "uuid": "b3b456af-1e7b-400d-934f-4682520c7cd5",
+   "title": "Jettz Burger Majorstuen søker medarbeider",
+   "jobtitle": "Restaurantmedarbeider",
+   "employer": "Jettz Burger Majorstuen",
+   "location": "OSLO, OSLO",
+   "postalCode": "0368",
+   "published": "2026-12-31T17:35:07+01:00",
+   "updated": "2026-12-31T17:35:52.324863+01:00",
+   "expires": "2027-01-18T00:00:00+01:00",
+   "applicationDue": "2027-01-18",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b3b456af-1e7b-400d-934f-4682520c7cd5",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "2027-01-11",
+   "occupations": [
+    "Salg og service / Salg, butikk- og varehandel"
+   ],
+   "description": "Jettz Burger Majorstuen søker restaurantmedarbeider!\n\nEr du glad i god mat, høyt tempo og å gi gjestene den beste opplevelsen? Da vil vi gjerne høre fra deg!\n\nSend inn søknad og CV i dag – kanskje er det akkurat deg vi ser etter!\n\n📍 Sted: Jettz Burger, Majorstuen\n📄 Søk med CV\n\nHva vi ser etter\n\nVi ser etter deg som trives i et hektisk miljø og klarer å ha flere baller i luften samtidig!\n\nDu er serviceinnstilt, setter alltid kunden først og ønsker å gi dem den beste opplevelsen -- hver gang\n\nRenhold er en viktig del av jobben vår, og vi verdsetter orden, renslighet og ansvar høyt.\n\nArbeidsoppgaver\n\nArbeidsoppgaver\n\n• \nTilberedning av burgere, sides og bites\n\n• \nKundeservice med et smil\n\n• \nRenhold og vedlikehold av arbeidsområdet\n\n• \nÅpning og stenging av restauranten\n\n• \nOppfølging av IK-Mat og rutiner for mattrygghet\n\n• \nKassehåndtering og betaling\n\n• \nServering av mat og drikke\n\n• \nGenerell tilrettelegging i kjøkken og serviceområde\n\nVi tilbyr\n\nHos oss blir du en del av et varmt og inkluderende team , hvor alle føler seg hjemme -- uansett bakgrunn eller erfaring."
+  },
   {
    "id": "nav-c973f1c3-e80f-462d-a80c-74e040479183",
    "uuid": "c973f1c3-e80f-462d-a80c-74e040479183",
@@ -66,7 +91,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0150",
    "published": "2026-12-31T06:26:03+01:00",
-   "updated": "2026-12-31T06:26:50.760261+01:00",
+   "updated": "2026-12-31T12:01:53.222926+01:00",
    "expires": "2027-01-10T00:00:00+01:00",
    "applicationDue": "Snarest",
    "applicationUrl": "",
@@ -108,6 +133,31 @@
    "description": "Taxi Sjåfører søkes\n\nHva vi ser etter\n\nVi søker pålitelige,punktlige viljestyrke personer.\n\nDu serviceinnstilt,liker å jobbe med mennesker,sosial og positiv blid.\n\nArbeidsoppgaver\n\n• \nTransport av passasjerer -- hente og kjøre kunder til ønsket bestemmelsessted.\n\n• \nKundeservice -- møte passasjerer på en hyggelig og profesjonell måte.\n\n• \nSikker kjøring -- følge trafikkreglene og sørge for trygg transport.\n\n• \nPlanlegging av ruter -- bruke GPS og velge effektive kjøreruter.\n\n• \nBetaling -- ta imot betaling og håndtere kort- og kontantbetaling.\n\n• \nVedlikehold av bilen -- sørge for at bilen er ren, ryddig og i god teknisk stand.\n\n• \nKontroll av kjøretøyet -- kontrollere dekk, lys, drivstoff og annet nødvendig utstyr.\n\n• \nHåndtering av bagasje -- hjelpe passasjerer med bagasje ved behov.\n\n• \nKommunikasjon -- ta imot bestillinger og holde kontakt med taxisentralen.\n\n• \nAnsvar og punktlighet -- møte presis og behandle alle passasjerer med respekt.\n\nVi tilbyr\n\nVi tilbyr provisjons jobb 50%.\n\nEn spennende jobb mulighet for de som liker å være egen sjef og som er glad i å kjøre bil.\n\nDu skal få bestemme din arbeidstid.En jobb som er fleksibelt og spennende.\n\nIngen dag er lik.Nødvendig opplæring vil bli gitt."
   },
   {
+   "id": "nav-c671fcf6-71a0-41fd-8f3f-461ead0277d4",
+   "uuid": "c671fcf6-71a0-41fd-8f3f-461ead0277d4",
+   "title": "Onkologisk spesialsykepleier (Sørlandet)",
+   "jobtitle": "Drømmer du om en sommer med faglig utvikling og skjærgårdsidyll på Sørlandet?",
+   "employer": "Randstad Care AS",
+   "location": "OSLO, OSLO",
+   "postalCode": "0164",
+   "published": "2026-12-31T00:00:01+01:00",
+   "updated": "2026-12-31T16:10:21.461916+01:00",
+   "expires": "2027-02-11T23:59:59+01:00",
+   "applicationDue": "Fortløpende",
+   "applicationUrl": "https://apply.recman.page/job_post.php?id=497292&path=nav&sub_id=617",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c671fcf6-71a0-41fd-8f3f-461ead0277d4",
+   "sourceurl": "",
+   "source": "IMPORTAPI",
+   "engagementtype": "Vikariat",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "",
+   "occupations": [
+    "Helse og sosial / Rådgivere innen sosiale fagfelt"
+   ],
+   "description": "Randstad Care søker spesialsykepleier innen onkologi til et spennende sommeroppdrag i 100 % stilling!\n\nØnsker du å kombinere meningsfylte og faglig utfordrende oppgaver innen kreftomsorg med ekte norsk sommerstemning? Vi søker nå en trygg og engasjert sykepleier med videreutdanning innen onkologi til et oppdrag i perioden 28.06.27 – 06.08.27.\n\nOm jobben Du blir en viktig del av et erfarent og godt sammensveiset fagmiljø innen pleie og poliklinikk. Avdelingen har lang og svært god erfaring med å bruke vikarer fra byrå, så du vil bli tatt godt imot og få en trygg oppstart. Avdelingen benytter elektronisk rekvirering av cytostatika i Cytodose. For å sikre best mulig kontinuitet for pasientene og en god opplæring, er det ønskelig at du kan ta oppdrag over flere sammenhengende uker (mer enn én uke av gangen).\n\nOm lokasjonen Oppdraget er lagt til en typisk sørlandsby med en flott skjærgård, hyggelige gater, utsikt mot havet og et rikt kulturliv. Når du ikke er på vakt, kan du nyte lange sommerkvelder ved sjøen, dra på øyhopping mellom holmer og skjær, eller oppleve sommerens mange konserter og festivaler på Sørlandet.\n\nNærmere om oppdraget\n• Sted: Avdeling for pleie og poliklinikk på Sørlandet (ta kontakt for mer informasjon om eksakt arbeidssted).\n• Periode: 28.06.27 – 06.08.27.\n• Varighet: Det er behov for 1 sykepleier per uke i hele perioden. Vi ser primært etter deg som kan jobbe mer enn 1 uke av gangen for å ivareta kontinuitet og opplæring.\n• Stillingsprosent: 100 %.\n• Systemer/verktøy: Elektronisk rekvirering av cytostatika i Cytodose.\nKvalifikasjoner vi ser etter\n• Norsk autorisasjon som sykepleier.\n• Videreutdanning innen onkologi (spesialsykepleier).\n• Erfaring fra onkologisk pleie og/eller poliklinikk.\n• Kjennskap til eller erfaring med Cytodose er en fordel.\n• Gode norskkunnskaper, både muntlig og skriftlig.\n• Du er faglig trygg, selvstendig og trives med å bidra inn i nye arbeidsmiljøer.\nHva innebærer det å jobbe for Randstad Care? Som ansatt hos oss blir du en del av Norges ledende bemanningsbyrå for helsepersonell. Vi tar oss av alt det praktiske rundt reise og bolig, slik at du kan fokusere fullt ut på pasientene og nyte fritiden din.\n\nVi tilbyr:\n• Attraktive betingelser: Konkurransedyktig lønn (over tariff) og 12 % feriepenger.\n• Dekket reise og bolig: Vi ordner reise og bolig av god standard i nærheten av arbeidsstedet.\n• Personlig oppfølging: Du får din egen dedikerte rådgiver med lang erfaring i helsesektoren, som støtter deg gjennom hele oppdraget.\n• Trygge rammer: Ryddige arbeidsforhold, pensjonsavtale og gode forsikringsordninger.\n• Ekstra fordeler: Treningsavtale hos SATS og EVO.\nØnsker du å vite mer?\nVi tar gjerne en uforpliktende samtale om hvilke muligheter som finnes for sommeren 2027 eller oppdrag tidligere på året.\n• Søknad og registrering: Registrer din profil og CV direkte i vårt rekrutteringssystem via søknadsknappen/registreringslenken. Søknader vurderes fortløpende!\n• Kontakt oss: Har du spørsmål om stillingen, lokasjonene eller vilkårene? Ta gjerne kontakt med oss på telefon eller send oss en e-post på care@randstad.no."
+  },
+  {
    "id": "nav-a8ed3ab2-ef7c-4b81-a14a-928aaf73f98d",
    "uuid": "a8ed3ab2-ef7c-4b81-a14a-928aaf73f98d",
    "title": "Erfaren rørleggerbas / prosjektleder søkes til Oslo!",
@@ -134,6 +184,31 @@
    "description": "🔧 Erfaren rørleggerbas / prosjektleder søkes til Oslo!\n\nVi søker en dyktig og erfaren rørlegger med gode lederegenskaper til å lede og koordinere rørleggerteam på byggeprosjekter i Oslo og omegn.\n\n📍 Arbeidssted: Oslo og omegn\n📅 Oppstart: 2027\n💰 Lønn: Konkurransedyktige betingelser\n⏰ Arbeidstid: Minimum 50 timer per uke, 10 timer per dag\n🔄 Rotasjon: 6 uker på / 2 uker av\n\n🔹 Arbeidsoppgaver:\nPlanlegge og fordele daglige arbeidsoppgaver.\nLede og koordinere installasjonsarbeidet samt følge opp fremdriften.\nSikre at sjekklister og nødvendig dokumentasjon blir fulgt opp.\nPlanlegge materialbehov, bestille materiell og koordinere leveranser.\n\n🔹 Kvalifikasjoner:\n\nErfaring som rørleggerbas, arbeidsleder eller prosjektleder.\nSolid fagkompetanse innen rørleggerarbeid.\nGode organisatoriske evn\nGyldig førerkort\nMå snakke skandivavisk\n\n🔹 Praktisk informasjon:\n\n✅ Kost og losji dekkes av kunden.\n❗ Reise til Norge (Oslo) dekkes ikke.\n\n📩 Interessert eller tilgjengelig for nye utfordringer?\nSend din CV til jensal@nh-aps.com\nDel gjerne innlegget med noen som kan være aktuelle!"
   },
   {
+   "id": "nav-4df7933a-d370-42f2-9107-7b36603dab1c",
+   "uuid": "4df7933a-d370-42f2-9107-7b36603dab1c",
+   "title": "Jordmor på Grünerløkka",
+   "jobtitle": "Jordmor",
+   "employer": "Svangerskapsomsorgen, Oslo kommune, Bydel Grünerløkka",
+   "location": "OSLO, OSLO",
+   "postalCode": "0569",
+   "published": "2026-12-31T00:00:00+01:00",
+   "updated": "2026-12-31T11:54:28.337614+01:00",
+   "expires": "2027-01-17T00:00:00+01:00",
+   "applicationDue": "2027-01-17T00:00:00",
+   "applicationUrl": "https://candidate.webcruiter.com/cv?advertid=5226778540&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4df7933a-d370-42f2-9107-7b36603dab1c",
+   "sourceurl": "",
+   "source": "IMPORTAPI",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Offentlig",
+   "starttime": "",
+   "occupations": [
+    "Helse og sosial / Sykepleier"
+   ],
+   "description": "Har du lyst til å jobbe i Oslos største og mest spennende bydel, med jordmorfaglig ledelse? Da har du nå muligheten!\nVi har én ledig 100 % fast stilling som jordmor i vår svangerskapsomsorg, med ønsket tiltredelse 01.04.2027.\nAktuelle kandidater vil bli kontaktet for intervju etter søknadsfristens utløp.\nAvdelingen har i dag 12,5 årsverk, fordelt på 1,5 sekretærstilling og 11 jordmorårsverk. Alle gravide i bydelen får komme til jordmor og vi tilbyr også prevensjonsveiledning og celleprøver. Vi tilstreber å tilby alle barselkvinner hjemmebesøk etter hjemkomst fra sykehuset. Vi har som mål å være mer tilgjengelige for ungdom og familier gjennom samarbeid med ungdomsklubber, åpen barnehage og andre tjenester i seksjon og bydelen for øvrig. Svangerskapsomsorgen følger om lag 1300 gravide i bydelen og ca. 90 % av de gravide har en eller flere konsultasjoner hos jordmor. Avdelingen har ansvar for bedriftshelsetjeneste rettet mot gravide arbeidstakere i bydelen. En jordmor jobber også 10 % på helsestasjon for ungdom. \nForebyggende barne- og ungdomstjenester er en seksjon med mange faggrupper og kompetente medarbeidere i et politisk satsingsområde, hvor en skal medvirke til at bydelens gravide, barn, ungdom og deres familier mestrer egen hverdag. Seksjonen består av dyktige og engasjerte sekretærer, jordmødre, helsesykepleiere, leger og fysioterapeuter. I tillegg er det psykologer, familieterapeuter og flere avdelinger som jobber med mer direkte ut mot ungdom og ungdomsklubber.\nForebyggende barne- og ungdomstjenester har et stort tverrfaglig miljø med høy kompetanse, lang erfaring, og et godt arbeidsmiljø. Vi driver kontinuerlig utviklingsarbeid og legger vekt på at alle skal holde seg faglig oppdaterte. Hele seksjonen er opptatt av både fysisk og psykisk helse, tidlig intervensjon og samarbeid på tvers. \nSvangerskapsomsorgen har nylig flyttet inn i nye lokaler i Sofies Minde på Carl Bernes Plass. \n\nArbeidsoppgaver\n• Svangerskap- og barselomsorg, etter gjeldende retningslinjer, med ansvar for kontinuitet og forsvarlig oppfølging av brukere\n• Informere, veilede og støtte den gravide og hennes partner ut fra individuelle behov\n• Aktiv deltakelse i tverrfaglig samarbeid med øvrige avdelinger og samarbeidspartnere\n• Veiledning innenfor familieplanlegging og prevensjon, inkl. celleprøver og innsetting av LARC\n• Bidra aktivt i fagutvikling, kvalitetsarbeid og utvikling av tjenesten\n• Andre oppgaver kan tillegges stillingen ved behov\nKvalifikasjoner\n• Offentlig godkjent jordmor (HPR-nummer oppgis i søknaden)\n• Erfaring fra svangerskapsomsorg i kommune \n• Erfaring fra føde- og barselomsorgen \n• Rekvisisjonsrett og erfaring med LARC er ønskelig \n• God digital kompetanse og erfaring med elektronisk journal, gjerne CGM\n• Evne til å arbeide selvstendig og samtidig bidra aktivt i teamarbeid \nPersonlige egenskaper\n• Engasjement for fagfeltet og motivasjon for å bidra til videreutvikling i tjenesten\n• Evne til å håndtere en arbeidshverdag med varierende tempo og arbeidsbelastning \n• Evne til å arbeide strukturert, selvstendig og sikre god fremdrift i arbeidsoppgaver\n• Gode samarbeids- og kommunikasjonsevner, samt aktiv deltakelse i team og faglige møteplasser\n• Bidrar til et positivt og inkluderende arbeidsmiljø\n• Personlig egnethet og evne til stabil rolleutøvelse vil bli vektlagt \nVi tilbyr\n• Jordmorstilling med varierte arbeidsoppgaver i en spennende og fargerik bydel, som også er en av Oslos største\n• Anledning til å bidra i utviklingen av en bydel i vekst og positiv endring\n• Et godt psykososialt arbeidsmiljø\n• Fokus på faglig kvalitet og utvikling av tjenesten\n• Gode kollegaer og arbeid tett på tverrfaglige samarbeidspartnere i seksjon \n• Veiledning og kompetanseutvikling \n• En IA-bedrift \n• Gode pensjonsvilkår\n• Lønnstrinn 37-51 (kr 666 400 – kr 859 400), etter ansiennitet.\n\nKontaktinformasjon\nKjersti Kellner, Avdelingsleder, 21802180, kjersti.kellner@bga.oslo.kommune.no\n\nArbeidssted\nJørgen Løvlands gate 1c\n\n0569 OSLO\n\nNøkkelinformasjon:\nArbeidsgiver: Oslo kommune\n\nReferansenr.: 5226778540\n\nStillingsprosent: 100%\n\nFast\n\nSøknadsfrist: 17.01.2027"
+  },
+  {
    "id": "nav-61f4e101-d623-4e54-a972-120f4e99e51d",
    "uuid": "61f4e101-d623-4e54-a972-120f4e99e51d",
    "title": "Helsefagarbeider/barnepleier",
@@ -158,31 +233,6 @@
     "Helse og sosial / Sykepleier"
    ],
    "description": "Til Seksjon helsefag søker vi etter deg som er helsefagarbeider eller helsefaglig utdannet på videregående nivå og videreutdanning i barnepleier med autorisasjon. \n\nVi har 2 ledige vikariat. \nVed enheten arbeider det jordmødre, sykepleiere, barnepleiere og helsefagarbeidere. Flere av våre medarbeidere jobber på flere områder på kvinneklinikken, både ved føden, barsel, svangerskap poliklinikk, observasjonspost for gravide og mottak. Ansatte jobber pt. i tredelt turnus med arbeid hver tredje helg. \nHos oss finner du et godt og utviklende fagmiljø hvor vi har fokus på å bevare og utvikle et inkluderende arbeidsmiljø. \nOslo universitetssykehus er en arbeidsplass med stort mangfold. Vi mener dette er avgjørende for å løse våre oppgaver på best mulig måte. Vi ønsker at dette mangfoldet skal gjenspeiles blant søkerne til våre stillinger, og oppfordrer alle kvalifiserte kandidater, uavhengig bakgrunn, til å søke!\n\nArbeidsoppgaver\nHvordan ser en arbeidshverdag ut? \n• Assisterer jordmor i forbindelse med fødsel\n• Samarbeid med jordmor/sykepleier i oppfølgingen av barselkvinner og nyfødte\n• Ammeveiledning\n• Forefallende arbeid på føde og barsel/barselhotellet\nKvalifikasjoner\nFor å trives med arbeidsoppgaver hos oss, ser vi etter deg som har følgende kvalifikasjoner:\n• Norskautorisert helsefagarbeider eller barnepleier\n• Videreutdanning i spebarn- og barselpleie er en fordel.\n• Har du en annen helsefaglig utdanning på videregående nivå med autorisasjon, er det et krav med videreutdanning i spebarn-og barselpleie.\n• Relevant erfaring\n• Du har gode samarbeidsevner og kan jobbe både selvstendig og i team. \n• Behersker norsk både muntlig og skriftlig.\n• Er fleksibel og kan jobbe på flere områder på fødeavdelingen\n\nVi ber om at relevant dokumentasjon legges ved søknaden. \nPersonlige egenskaper\n• Du er opptatt av medarbeiderskapet og kommunikasjon for å bygge gode relasjoner og nettverk i sykehuset.\n• Du er en lagspiller og har evnen til å samarbeide på tvers av ulike fagmiljøer.\n• Du er bruker- og pasientorientert for å sikre god pasientflyt og arbeidsprosesser.\n• Du er utviklingsorientert og endringsvillig i en tid hvor vi bygger nye sykehus.\n• Du er initiativrik og trives med endringer i en stor og kompleks organisasjon.\n• Du er faglig og personlig trygg, og arbeider selvstendig, strukturert og ansvarsbevisst.\n• Du har et ønske om faglig utvikling, og tar initiativ til din egen opplæring og utvikling.\nVi tilbyr\nOslo universitetssykehus har et viktig samfunnsoppdrag i det å tilby gode og likeverdige helsetjenester til befolkningen. Som medarbeider ved sykehuset vil du ha en rolle i å innfri dette. Du har betydning for pasientsikkerhet, trivsel på arbeidsplassen og utvikling av en trygg, åpen og inkluderende kultur. \n\nVi er opptatt av at du skal trives og utvikle deg, les under hva vi kan tilby deg:\n\n• Du blir en del av en faglig sterk arbeidsplass og stolte fagpersoner. \n• Du blir en del av et viktig samfunnsoppdrag, hvor du er tett på pasienter og pårørende.\n• Du får en utfordrende, variert og spennende hverdag i en kompleks organisasjon som er i kontinuerlig utvikling.\n• Du blir en del av et tverrfaglig arbeidsmiljø med høy kompetanse, og et utstrakt samarbeid med dedikerte kolleger som er ledende innenfor sine fagområder.\n• Du blir gitt gode muligheter for faglig og personlig utvikling. Du får god opplæring og det vil være mulighet for interne kurs og årlige seminarer, samt faglig påfyll underveis.\n• Vi tar vare på våre nye medarbeidere og støtter deg gjennom oppstartsfasen med vårt sentrale nyansattprogram, les mer: https://www.oslo-universitetssykehus.no/om-oss/jobb-og-utdanning/arbeidsplassen-var/velkommen-med-pa-laget/\n\n• Vi har velferdstilbud for våre medarbeidere, f. eks. teaterbilletter, bedriftskor, bedriftsidrettslag m.m.\nI Oslo universitetssykehus driver vi med avansert pasientbehandling, forskning, utprøvende behandling, undervisning og innovasjon på et høyt internasjonalt nivå. Vi er derfor hele Norges bakvakt! Vi trenger deg med på laget.\n\nHøres dette ut som en stilling for deg? Vi gleder oss til å lese din søknad. \n\nVil du vite mer om oss? \nLes om arbeidsplassen vår her: https://www.oslo-universitetssykehus.no/om-oss/jobb-og-utdanning/arbeidsplassen-var\nKontaktinformasjon\nKathrine Tuen Aase, Enhetsleder, +4740228108\n\nArbeidssted\nKirkeveien 166\n\n0450 Oslo\n\nNøkkelinformasjon:\nArbeidsgiver: Oslo universitetssykehus HF\n\nReferansenr.: 5229835627\n\nStillingsprosent: 100%\n\nVikariat\n\nStartdato: 01.02.2027\n\nSluttdato: 31.05.2027\n\nSøknadsfrist: 15.01.2027"
-  },
-  {
-   "id": "nav-4df7933a-d370-42f2-9107-7b36603dab1c",
-   "uuid": "4df7933a-d370-42f2-9107-7b36603dab1c",
-   "title": "Jordmor på Grünerløkka",
-   "jobtitle": "Jordmor",
-   "employer": "Svangerskapsomsorgen, Oslo kommune, Bydel Grünerløkka",
-   "location": "OSLO, OSLO",
-   "postalCode": "0569",
-   "published": "2026-12-31T00:00:00+01:00",
-   "updated": "2026-12-31T11:10:50.704252+01:00",
-   "expires": "2027-01-17T00:00:00+01:00",
-   "applicationDue": "2027-01-17T00:00:00",
-   "applicationUrl": "https://candidate.webcruiter.com/cv?advertid=5226778540&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4df7933a-d370-42f2-9107-7b36603dab1c",
-   "sourceurl": "",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "",
-   "starttime": "",
-   "occupations": [
-    "Helse og sosial / Sykepleier"
-   ],
-   "description": "Har du lyst til å jobbe i Oslos største og mest spennende bydel, med jordmorfaglig ledelse? Da har du nå muligheten!\nVi har én ledig 100 % fast stilling som jordmor i vår svangerskapsomsorg, med ønsket tiltredelse 01.04.2027.\nAktuelle kandidater vil bli kontaktet for intervju etter søknadsfristens utløp.\nAvdelingen har i dag 12,5 årsverk, fordelt på 1,5 sekretærstilling og 11 jordmorårsverk. Alle gravide i bydelen får komme til jordmor og vi tilbyr også prevensjonsveiledning og celleprøver. Vi tilstreber å tilby alle barselkvinner hjemmebesøk etter hjemkomst fra sykehuset. Vi har som mål å være mer tilgjengelige for ungdom og familier gjennom samarbeid med ungdomsklubber, åpen barnehage og andre tjenester i seksjon og bydelen for øvrig. Svangerskapsomsorgen følger om lag 1300 gravide i bydelen og ca. 90 % av de gravide har en eller flere konsultasjoner hos jordmor. Avdelingen har ansvar for bedriftshelsetjeneste rettet mot gravide arbeidstakere i bydelen. En jordmor jobber også 10 % på helsestasjon for ungdom. \nForebyggende barne- og ungdomstjenester er en seksjon med mange faggrupper og kompetente medarbeidere i et politisk satsingsområde, hvor en skal medvirke til at bydelens gravide, barn, ungdom og deres familier mestrer egen hverdag. Seksjonen består av dyktige og engasjerte sekretærer, jordmødre, helsesykepleiere, leger og fysioterapeuter. I tillegg er det psykologer, familieterapeuter og flere avdelinger som jobber med mer direkte ut mot ungdom og ungdomsklubber.\nForebyggende barne- og ungdomstjenester har et stort tverrfaglig miljø med høy kompetanse, lang erfaring, og et godt arbeidsmiljø. Vi driver kontinuerlig utviklingsarbeid og legger vekt på at alle skal holde seg faglig oppdaterte. Hele seksjonen er opptatt av både fysisk og psykisk helse, tidlig intervensjon og samarbeid på tvers. \nSvangerskapsomsorgen har nylig flyttet inn i nye lokaler i Sofies Minde på Carl Bernes Plass. \n\nArbeidsoppgaver\n• Svangerskap- og barselomsorg, etter gjeldende retningslinjer, med ansvar for kontinuitet og forsvarlig oppfølging av brukere\n• Informere, veilede og støtte den gravide og hennes partner ut fra individuelle behov\n• Aktiv deltakelse i tverrfaglig samarbeid med øvrige avdelinger og samarbeidspartnere\n• Veiledning innenfor familieplanlegging og prevensjon, inkl. celleprøver og innsetting av LARC\n• Bidra aktivt i fagutvikling, kvalitetsarbeid og utvikling av tjenesten\n• Andre oppgaver kan tillegges stillingen ved behov\nKvalifikasjoner\n• Offentlig godkjent jordmor (HPR-nummer oppgis i søknaden)\n• Erfaring fra svangerskapsomsorg i kommune \n• Erfaring fra føde- og barselomsorgen \n• Rekvisisjonsrett og erfaring med LARC er ønskelig \n• God digital kompetanse og erfaring med elektronisk journal, gjerne CGM\n• Evne til å arbeide selvstendig og samtidig bidra aktivt i teamarbeid \nPersonlige egenskaper\n• Engasjement for fagfeltet og motivasjon for å bidra til videreutvikling i tjenesten\n• Evne til å håndtere en arbeidshverdag med varierende tempo og arbeidsbelastning \n• Evne til å arbeide strukturert, selvstendig og sikre god fremdrift i arbeidsoppgaver\n• Gode samarbeids- og kommunikasjonsevner, samt aktiv deltakelse i team og faglige møteplasser\n• Bidrar til et positivt og inkluderende arbeidsmiljø\n• Personlig egnethet og evne til stabil rolleutøvelse vil bli vektlagt \nVi tilbyr\n• Jordmorstilling med varierte arbeidsoppgaver i en spennende og fargerik bydel, som også er en av Oslos største\n• Anledning til å bidra i utviklingen av en bydel i vekst og positiv endring\n• Et godt psykososialt arbeidsmiljø\n• Fokus på faglig kvalitet og utvikling av tjenesten\n• Gode kollegaer og arbeid tett på tverrfaglige samarbeidspartnere i seksjon \n• Veiledning og kompetanseutvikling \n• En IA-bedrift \n• Gode pensjonsvilkår\n• Lønnstrinn 37-51 (kr 666 400 – kr 859 400), etter ansiennitet.\n\nKontaktinformasjon\nKjersti Kellner, Avdelingsleder, 21802180, kjersti.kellner@bga.oslo.kommune.no\n\nArbeidssted\nJørgen Løvlands gate 1c\n\n0569 OSLO\n\nNøkkelinformasjon:\nArbeidsgiver: Oslo kommune\n\nReferansenr.: 5226778540\n\nStillingsprosent: 100%\n\nFast\n\nSøknadsfrist: 17.01.2027"
   },
   {
    "id": "nav-568c477b-643b-41a6-9da2-573878af0a94",
@@ -218,7 +268,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0582",
    "published": "2026-12-30T18:50:27+01:00",
-   "updated": "2026-12-30T18:51:03.701923+01:00",
+   "updated": "2026-12-31T11:57:31.225322+01:00",
    "expires": "2027-01-20T00:00:00+01:00",
    "applicationDue": "Snarest",
    "applicationUrl": "",
@@ -243,7 +293,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0196",
    "published": "2026-12-30T17:14:57+01:00",
-   "updated": "2026-12-30T17:15:32.594434+01:00",
+   "updated": "2026-12-31T11:57:57.023815+01:00",
    "expires": "2027-01-25T00:00:00+01:00",
    "applicationDue": "2027-01-25",
    "applicationUrl": "",
@@ -268,7 +318,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0283",
    "published": "2026-12-30T14:34:03+01:00",
-   "updated": "2026-12-30T14:34:50.341076+01:00",
+   "updated": "2026-12-31T11:56:23.900635+01:00",
    "expires": "2027-01-20T00:00:00+01:00",
    "applicationDue": "2027-01-20",
    "applicationUrl": "",
@@ -283,31 +333,6 @@
     "Helse og sosial / Tannhelse/-pleie"
    ],
    "description": "Er du glad i faget ditt og liker å utfordre etablerte sannheter? Hos oss er det rom for faglige diskusjoner, uenighet og en god latter. Vi verdsetter nysgjerrighet, kunnskapsdeling og etisk refleksjon, og tror de beste diskusjonene oppstår når det ikke finnes et fasitsvar.\n\nHva vi ser etter\n\nVi ønsker oss en tannpleier som\n\n• \nHar norsk autorisasjon som tannpleier.\n\n• \nEr faglig engasjert, nysgjerrig og lærevillig.\n\n• \nEr serviceinnstilt og genuint interessert i mennesker.\n\n• \nTrives med høyt tempo og en variert arbeidshverdag.\n\n• \nEr selvstendig, ansvarsbevisst og tar initiativ.\n\n• \nEr en lagspiller som ser både pasientene og kollegene sine.\n\n• \nLiker faglige diskusjoner og er åpen for ulike perspektiver.\n\n• \nHar gode kommunikasjonsevner og evne til å skape trygghet hos pasientene.\n\n• \nBidrar til et godt arbeidsmiljø med humor, raushet og godt humør.\n\nArbeidsoppgaver\n\n• \nUndersøkelser og diagnostikk innenfor eget kompetanseområde.\n\n• \nForebyggende og helsefremmende arbeid.\n\n• \nPeriodontal behandling og systematisk oppfølging av pasienter.\n\n• \nIndividuell veiledning og motivasjonsarbeid.\n\n• \nTett samarbeid med klinikkens tannleger og spesialister.\n\nVi tilbyr\n\n• \nEt lite, inkluderende og sammensveiset arbeidsmiljø.\n\n• \nEt tverrfaglig fagmiljø med allmenntannleger og spesialister innen periodonti, oral kirurgi og kjeveortopedi.\n\n• \nGode muligheter for faglig og personlig utvikling.\n\n• \nEn selvstendig arbeidshverdag med mulighet til å påvirke og forme egen rolle.\n\n• \nEn åpen kultur der dine meninger og faglige vurderinger blir verdsatt.\n\n• \nVarierte arbeidsoppgaver og en voksende pasientportefølje.\n\nVi er mer opptatt av hvem du er, hvordan du tenker og hva du ønsker å lære, enn hvor mange år du har vært i yrket. Nyutdannede er derfor også velkomne til å søke."
-  },
-  {
-   "id": "nav-b9a39432-c30b-4d05-8cc3-a330d74c9c2a",
-   "uuid": "b9a39432-c30b-4d05-8cc3-a330d74c9c2a",
-   "title": "Butikkselger 80%",
-   "jobtitle": "Butikkselger",
-   "employer": "Euro Sko Storo As Avd Eurosko",
-   "location": "OSLO, OSLO",
-   "postalCode": "0485",
-   "published": "2026-12-30T13:13:46+01:00",
-   "updated": "2026-12-30T13:14:33.658011+01:00",
-   "expires": "2027-01-10T00:00:00+01:00",
-   "applicationDue": "2027-01-10",
-   "applicationUrl": "",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b9a39432-c30b-4d05-8cc3-a330d74c9c2a",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Deltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "Salg og service / Salg, butikk- og varehandel"
-   ],
-   "description": "Eurosko Storo søker utadvendt og engasjert butikkselger i 80% stilling\n\nHva vi ser etter\n\n• \nDu er 20 år eller eldre\n\n• \nDu er serviceinnstilt og pliktoppfyllende\n\n• \nErfaring innen salg, fortrinnsvis sko/mote, er en fordel\n\n• \nDu er positiv og blid, og har interesse for sko og mote\n\nArbeidsoppgaver\n\n• \nSalg og kundeservice\n\n• \nHolde orden på lager og butikk\n\n• \nOpp og nedpakking av varer dvs. mottak av varer, prising, finne lokasjon etc. (fysisk arbeid).\n\n• \nForefallende butikkarbeid som rydding og renhold\n\nVi tilbyr\n\n• \nEn hyggelig arbeidsplass med hyggelige kollegaer\n\n• \nSpennende jobb med kvalitetsprodukter i et dynamisk selskap\n\n• \nGod opplæring\n\n• \nEt inspirerende arbeidsmiljø, med store muligheter for ansvar og utfordringer\n\n• \nLønn etter tariff"
   },
   {
    "id": "nav-0677ae23-aa1c-4067-9ce3-047695e8615d",
@@ -393,7 +418,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0378",
    "published": "2026-12-30T11:51:12+01:00",
-   "updated": "2026-12-30T11:51:48.421113+01:00",
+   "updated": "2026-12-31T11:53:16.443927+01:00",
    "expires": "2027-01-25T00:00:00+01:00",
    "applicationDue": "Snarest",
    "applicationUrl": "",
@@ -443,7 +468,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0164",
    "published": "2026-12-30T00:00:01+01:00",
-   "updated": "2026-12-31T11:51:07.740061+01:00",
+   "updated": "2026-12-31T11:54:31.83477+01:00",
    "expires": "2027-02-08T23:59:59+01:00",
    "applicationDue": "Fortløpende",
    "applicationUrl": "https://apply.recman.page/job_post.php?id=497271&path=nav&sub_id=617",
@@ -455,7 +480,7 @@
    "sector": "Privat",
    "starttime": "",
    "occupations": [
-    "Industri og produksjon / Olje, gass og bergverk"
+    "Helse og sosial / Sykepleier"
    ],
    "description": "Kombiner meningsfullt arbeid med en sommeropplevelse i en av Norges vakreste kystregioner! Dette oppdraget er lagt til en by kjent for sin unike jugendarkitektur og fantastiske beliggenhet der dype fjorder møter det åpne havet. Her kan du bruke fridagene dine på spektakulære fjellturer med utsikt over skjærgården, båtliv eller utforske byens rike kulturtilbud.\n\nOm oppdraget\nRandstad Care søker dedikerte sykepleiere til sommeroppdrag i 2027. Dette passer for deg som er faglig trygg, liker varierte arbeidsdager og ønsker å bidra til god pasientomsorg samtidig som du opplever det beste av Nordvestlandet. Oppdragsgiver har god erfaring med vikarer og sikrer deg en trygg oppstart med god opplæring.\n\nNærmere om oppdraget\n• Sted: Vakker kystby på Nordvestlandet (ta kontakt for mer informasjon).\n• Periode: Sommeren 2027 (mulighet for hele eller deler av sommerperioden).\n• Stillingsprosent: 100 % eller etter avtale.\n• Arbeidstid: Tredelt eller todelt turnus, inkludert helgearbeid.\n• Opplæring: Grundig opplæringsvakt med omvisning og innføring i teknisk utstyr og rutiner.\nKvalifikasjoner vi ser etter\n• Norsk autorisasjon som sykepleier.\n• Erfaring fra sykehjem, hjemmetjeneste eller sykehus er en fordel.\n• Flytende norsk, både muntlig og skriftlig (minimum B2).\n• Du er fleksibel, løsningsorientert og trives med å samarbeide med nye kollegaer.\nRandstad Care tilbyr\n• Konkurransedyktig lønn: Gode vilkår (over tariff) og 12 % feriepenger.\n• Dekket reise og bolig: Vi ordner reise og en trivelig bolig i nærheten av arbeidsstedet.\n• Ryddige forhold: Fast ansettelse, pensjonsavtale og gode forsikringsordninger.\n• Personlig oppfølging: Egen rådgiver med lang erfaring fra helsesektoren som støtter deg gjennom hele oppdraget.\n• Treningsavtale: Tilgang til treningsavtale hos SATS og EVO.\nKlar for sommeren 2027? \nTa kontakt med oss på e-post (care@randstad.no) for en uforpliktende prat, eller registrer deg direkte i vårt system her: https://randstadcare.recman.no/register.php."
   },
@@ -1168,7 +1193,7 @@
    "location": "OSLO, OSLO",
    "postalCode": "0663",
    "published": "2026-12-29T12:43:54+01:00",
-   "updated": "2026-12-31T11:01:54.940258+01:00",
+   "updated": "2026-12-31T13:11:18.754728+01:00",
    "expires": "2027-02-01T00:00:00+01:00",
    "applicationDue": "01.02.2027",
    "applicationUrl": "https://jobb.medvindassistanse.no/125/sok?source=arbeidsplassen",
@@ -1182,7 +1207,7 @@
    "occupations": [
     "Helse og sosial / Hjemmehjelper og personlig assistent"
    ],
-   "description": "Jeg ser etter fast assistent til vakter mandag 07.30-16.00/16.15 og tirsdag 07.00-16.00 fra og med mars 2027 og flere tilkallingsassistenter.\nKort om meg: Jeg er arbeidsnarkoman, jobber med samfunn og politikk for funksjonshemmedes rettigheter og har en foreløpig udokumentert oppfatning av at jeg kunne gjort det bra som standupkomiker.\nJeg bruker elektrisk rullestol og har BPA. For meg handler assistanse først og fremst om frihet og likestilling. Assistentene mine gjør det mulig for meg å bruke tiden på det jeg selv vil, enten det er jobb, politikk, venner, reiser eller en kveld hjemme.\nFor meg er det viktig at mine assistenter har god rolleforståelse.\nEn dag kan du bli med meg på jobb og skrive mens jeg dikterer. En annen dag kjører du bil, lager mat eller er med på reise. Noen ganger trenger jeg deg tett på, andre ganger holder det at du er i nærheten når jeg trenger assistanse.\nJeg liker høyt tempo og har ofte flere baller i lufta enn det som strengt tatt er nødvendig.\nDu vil blant annet:\n• skrive på PC og mobil mens jeg dikterer\n• kjøre bil\n• bistå på jobb, møter, arrangementer og reiser\n• lage mat og ordne praktiske ting\n• bistå med personlig hygiene\n• finne løsninger når verden ikke akkurat er designet med rullestolbrukere i tankene\nHva må du kunne?\nJeg har ingen lang liste med adjektiver du må kjenne deg igjen i. Du trenger heller ikke ha jobbet som BPA før.\nMen jeg trenger at:\n• du har førerkort klasse B.\n• du kan skrive greit og forholdsvis raskt på tastatur. Du trenger ikke sette norgesrekord. Jeg dikterer, du skriver.\n• du snakker og forstår norsk godt nok til at vi kommuniserer enkelt med hverandre.\n• du er villig til å lære hvordan jeg ønsker assistansen.\n• du klarer å omstille deg når plan A plutselig blir plan C.\nResten finner vi i stor grad ut av sammen.\nOgså må vi ha god kjemi. Dette er tross alt en jobb der vi kommer til å tilbringe ganske mye tid sammen.\nHva får du igjen?\nForhåpentligvis mer enn gratis tilgang til standupmateriale av varierende kvalitet.\nDu får:\n• fast deltidsstilling/stilling som tilkallingsassistent\n• lønn etter tariff\n• pensjons- og forsikringsordninger\n• god opplæring\n• en variert arbeidshverdag\n• mulighet til å bli med på møter, arrangementer og reiser\n• en jobb der du bidrar til likestilling i praksis\n• en arbeidsleder som er tydelig på hva jeg trenger og hvordan jeg vil ha ting\n• et assistentteam der jeg er opptatt av åpen dialog og at folk skal ha det bra på jobb\nFortsatt interessert?\nDa er det et ganske godt tegn.\nJeg ser etter folk som både har personlighet og forstår rollen sin. Du trenger ikke ligne på meg eller være enig med meg. Faktisk synes jeg det er ganske fint å ha mennesker rundt meg som er forskjellige.\nMen jeg trenger at du respekterer at dette er mitt liv. Din jobb er ikke å forme det etter hvordan du mener det bør leves. Din jobb er å assistere meg med å få gjennomført det jeg selv har bestemt meg for.\nHvis du kan være deg selv samtidig som du gir meg rom til å være meg, tror jeg vi kan passe ganske godt sammen.\nDa håper jeg du søker. Det er fint om du i søknaden oppgir hvilken stilling du søker på.\nIntervjuer gjennomføres fortløpende.\nFør eventuell ansettelse må det fremlegges politiattest, jf. helse- og omsorgstjenesteloven § 5-4. Attesten skal ikke være eldre enn tre måneder.\nMedvind Assistanse AS er et norskeid selskap som leverer likestillingsverktøyet BPA for mennesker med funksjonsvariasjon. For funksjonsvarierte skal BPA bidra til å gi mulighet til å leve et aktivt og selvstendig liv med fokus på selvrealisering og samfunnsdeltakelse. BPA handler like mye om friheten til å kunne velge hvilket liv man vil leve, og hvem man vil være. Med BPA skal man i størst mulig grad kunne ivareta plikter, interesser, behov og ønsker som alle andre samfunnsborgere. Medvind Assistanse AS ble stiftet i 2020 og har lokale kontorer i store deler av landet."
+   "description": "Jeg ser etter fast assistent til vakter mandag 07.30-16.00/16.15 og tirsdag 07.00-16.00 fra og med mars 2027 og flere tilkallingsassistenter.\nKort om meg: Jeg er arbeidsnarkoman, jobber med samfunn og politikk for funksjonshemmedes rettigheter og har en foreløpig udokumentert oppfatning av at jeg kunne gjort det bra som standupkomiker.\nJeg bruker elektrisk rullestol og har BPA. For meg handler assistanse først og fremst om frihet og likestilling. Assistentene mine gjør det mulig for meg å bruke tiden på det jeg selv vil, enten det er jobb, politikk, venner, reiser eller en kveld hjemme.\nFor meg er det viktig at mine assistenter har god rolleforståelse.\nEn dag kan du bli med meg på jobb og skrive mens jeg dikterer. En annen dag kjører du bil, lager mat eller er med på reise. Noen ganger trenger jeg deg tett på, andre ganger holder det at du er i nærheten når jeg trenger assistanse.\nJeg liker høyt tempo og har ofte flere baller i lufta enn det som strengt tatt er nødvendig.\nDu vil blant annet:\n• skrive på PC og mobil mens jeg dikterer\n• kjøre bil\n• bistå på jobb, møter, arrangementer og reiser\n• lage mat og ordne praktiske ting\n• bistå med personlig hygiene\n• finne løsninger når verden ikke akkurat er designet med rullestolbrukere i tankene\nHva må du kunne?\nJeg har ingen lang liste med adjektiver du må kjenne deg igjen i. Du trenger heller ikke ha jobbet som BPA før.\nMen jeg trenger at:\n• du har førerkort klasse B.\n• du kan skrive greit og forholdsvis raskt på tastatur. Du trenger ikke sette norgesrekord. Jeg dikterer, du skriver.\n• du snakker og forstår norsk godt nok til at vi kommuniserer enkelt med hverandre.\n• du er villig til å lære hvordan jeg ønsker assistansen.\n• du klarer å omstille deg når plan A plutselig blir plan C.\n• du identifiserer deg som kvinne.\nResten finner vi i stor grad ut av sammen.\nOgså må vi ha god kjemi. Dette er tross alt en jobb der vi kommer til å tilbringe ganske mye tid sammen.\nHva får du igjen?\nForhåpentligvis mer enn gratis tilgang til standupmateriale av varierende kvalitet.\nDu får:\n• fast deltidsstilling/stilling som tilkallingsassistent\n• lønn etter tariff\n• pensjons- og forsikringsordninger\n• god opplæring\n• en variert arbeidshverdag\n• mulighet til å bli med på møter, arrangementer og reiser\n• en jobb der du bidrar til likestilling i praksis\n• en arbeidsleder som er tydelig på hva jeg trenger og hvordan jeg vil ha ting\n• et assistentteam der jeg er opptatt av åpen dialog og at folk skal ha det bra på jobb\nFortsatt interessert?\nDa er det et ganske godt tegn.\nJeg ser etter folk som både har personlighet og forstår rollen sin. Du trenger ikke ligne på meg eller være enig med meg. Faktisk synes jeg det er ganske fint å ha mennesker rundt meg som er forskjellige.\nMen jeg trenger at du respekterer at dette er mitt liv. Din jobb er ikke å forme det etter hvordan du mener det bør leves. Din jobb er å assistere meg med å få gjennomført det jeg selv har bestemt meg for.\nHvis du kan være deg selv samtidig som du gir meg rom til å være meg, tror jeg vi kan passe ganske godt sammen.\nDa håper jeg du søker. Det er fint om du i søknaden oppgir hvilken stilling du søker på.\nIntervjuer gjennomføres fortløpende.\nFør eventuell ansettelse må det fremlegges politiattest, jf. helse- og omsorgstjenesteloven § 5-4. Attesten skal ikke være eldre enn tre måneder.\nMedvind Assistanse AS er et norskeid selskap som leverer likestillingsverktøyet BPA for mennesker med funksjonsvariasjon. For funksjonsvarierte skal BPA bidra til å gi mulighet til å leve et aktivt og selvstendig liv med fokus på selvrealisering og samfunnsdeltakelse. BPA handler like mye om friheten til å kunne velge hvilket liv man vil leve, og hvem man vil være. Med BPA skal man i størst mulig grad kunne ivareta plikter, interesser, behov og ønsker som alle andre samfunnsborgere. Medvind Assistanse AS ble stiftet i 2020 og har lokale kontorer i store deler av landet."
   },
   {
    "id": "nav-8b59689d-fc33-40fb-8c4e-fca9989a1737",
@@ -3782,281 +3807,6 @@
     "Salg og service / Frisør og velvære"
    ],
    "description": "Vi søker hudpleier – Magic Touch Beauty\n\nHva vi ser etter\n\nVi søker en engasjert, positiv og serviceinnstilt hudpleier som har erfaring med hudpleie behandlinger. Du bør være selvstendig, nøyaktig og opptatt av å gi kundene gode resultater og en profesjonell opplevelse.\n\nArbeidsoppgaver\n\n• \nUtføre laser hårfjerning.\n\n• \nUtføre Hydrafacial-behandlinger.\n\n• \nUtføre Dermapen-behandlinger.\n\n• \nUtføre ulike ansiktsbehandlinger og hudpleie.\n\n• \nVeilede kunder og anbefale riktige behandlinger.\n\n• \nGi profesjonell oppfølging og kundeservice.\n\n• \nSørge for god hygiene og rutiner på klinikken.\n\nVi tilbyr\n\n• \nFast stilling på 50 %.\n\n• \nEt hyggelig og profesjonelt arbeidsmiljø.\n\n• \nMulighet for faglig utvikling og opplæring.\n\n• \nMulighet for økt stillingsprosent over tid."
-  },
-  {
-   "id": "nav-4dbf9b45-f1ba-4126-af69-01190fe536fe",
-   "uuid": "4dbf9b45-f1ba-4126-af69-01190fe536fe",
-   "title": "Bli gruppeunderviser i matte på Skøyen",
-   "jobtitle": "Privatlærer",
-   "employer": "Gimle Privatundervisning AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0276",
-   "published": "2026-12-23T16:39:49+01:00",
-   "updated": "2026-12-24T09:22:43.041103+01:00",
-   "expires": "2027-01-06T00:00:00+01:00",
-   "applicationDue": "2027-01-06",
-   "applicationUrl": "https://gimleprivatundervisning.no/bli-underviser",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4dbf9b45-f1ba-4126-af69-01190fe536fe",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Engasjement",
-   "extent": "Deltid",
-   "sector": "Privat",
-   "starttime": "2027-01-26",
-   "occupations": [
-    "Utdanning / Grunnskole"
-   ],
-   "description": "Bli gruppeunderviser hos Gimle Privatundervisning og tjen opp mot 360 kr i timen.\n\nHva vi ser etter\n\nDu har fått 6 i matte, eller du studerer matte, realfag eller lærerutdanning. Du forklarer enkelt, gjerne på flere måter, og er trygg sammen med barn og ungdom.\n\nHar du undervist før, er det en fordel.\n\nArbeidsoppgaver\n\nDu underviser matte for grupper på opptil seks elever i Nedre Skøyen vei 11. Hver økt varer i 90 minutter.\n\nKurset går fra 26. januar til 18. mars 2027. Øktene er på tirsdager eller onsdager mellom kl. 16.00 og 19.15, med én ekstra torsdag i mars. Etter hver time skriver du en kort logg.\n\nVi tilbyr\n\nDu får opp mot 360 kr i timen.\n\nDu jobber faste ettermiddager og får erfaring med å lede en gruppe. Etter kurset får du attest."
-  },
-  {
-   "id": "nav-085f8717-b69d-4ee0-8a5d-aa3b98a6bd6a",
-   "uuid": "085f8717-b69d-4ee0-8a5d-aa3b98a6bd6a",
-   "title": "Vi søker rådgivere til to vikariater",
-   "jobtitle": "Rådgiver (interesseorganisasjon)",
-   "employer": "Unge funksjonshemmede",
-   "location": "OSLO, OSLO",
-   "postalCode": "0183",
-   "published": "2026-12-23T14:12:04+01:00",
-   "updated": "2026-12-24T09:16:24.165984+01:00",
-   "expires": "2027-01-10T00:00:00+01:00",
-   "applicationDue": "2027-01-10",
-   "applicationUrl": "",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/085f8717-b69d-4ee0-8a5d-aa3b98a6bd6a",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Vikariat",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "Kontor og økonomi / Personal, arbeidsmiljø og rekruttering"
-   ],
-   "description": "Vi har to ledige 100 % vikariater i ett år med oppstart 1. april, og søker deg som ønsker å bidra til å fremme unge med funksjonsnedsettelser og kronisk sykdom sine rettigheter.\n\nMerk i søknaden hvilken av rådgiverstillingene du søker på (helse eller arbeid og utdanning).\n\nHva vi ser etter\n\nØnskede kvalifikasjoner:\n\n• \nRelevant utdanning på høgskole-/universitetsnivå innenfor områder som samfunnsvitenskap, rettsvitenskap, pedagogikk, spesialpedagogikk, helsefag eller lignende.\n\n• \nInteresse for og erfaring fra interessepolitisk arbeid.\n\n• \nErfaring med prosjektledelse og evnen til å organisere og følge opp prosjekter.\n\n• \nKjennskap til politiske prosesser eller offentlig påvirkningsarbeid, og innsikt i relevante lover og regelverk som påvirker unge med funksjonsnedsettelser og kronisk sykdom er en fordel.\n\n• \nErfaring fra vår målgruppe eller våre medlemsorganisasjoner er en fordel.\n\nPersonlige egenskaper:\n\n• \nEngasjert og løsningsorientert\n\n• \nVilje og evne til å jobbe i et dynamisk og til tider hektisk arbeidsmiljø\n\n• \nGode kommunikasjonsevner, både muntlig og skriftlig\n\n• \nEvne til å arbeide selvstendig, samt samarbeide godt med kolleger, medlemmer og eksterne aktører\n\nArbeidsoppgaver\n\nRådgiver for arbeid og utdanning\n\nArbeidsoppgaver:\n\n• \nInteressepolitisk arbeid: Arbeide aktivt med interessepolitisk påvirkning for å fremme målgruppens rettigheter og Unge funksjonshemmedes sak. Dette inkluderer blant annet å bidra til og delta i høringer og andre relevante politiske fora, utarbeide høringsuttalelser, innspill og andre politiske dokumenter, spesielt innen områdene arbeid, utdanning og tilgjengelighet.\n\n• \nProsjektledelse: Lede, følge opp og koordinere våre prosjekter innen arbeid og utdanning.\n\n• \nSamarbeid med eksterne aktører: Bygge og opprettholde samarbeid med relevante aktører innen offentlig sektor, utdanningsinstitusjoner, arbeidsgivere, NAV og andre organisasjoner som jobber med inkludering og likestilling i arbeid og utdanning for vår målgruppe. Det kan også forventes noe deltakelse i nasjonale brukerråd eller andre arenaer for brukermedvirkning.\n\nRådgiver for helse\n\nArbeidsoppgaver:\n\n• \nInteressepolitisk arbeid: Arbeide aktivt med interessepolitisk påvirkning for å fremme målgruppens rettigheter og Unge funksjonshemmedes sak. Dette inkluderer blant annet å bidra til og delta i høringer og andre relevante politiske fora, utarbeide høringsuttalelser, innspill og andre politiske dokumenter innenfor helsefeltet.\n\n• \nProsjektledelse: Lede, følge opp og koordinere våre prosjekter innen helsefeltet. Dette er blant annet prosjekter om seksualitet og funksjonshemming, folkehelse og ungdomshelse.\n\n• \nSamarbeid med eksterne aktører: Bygge og opprettholde samarbeid med relevante aktører innen offentlig sektor, helseforetak, utdanningsinstitusjoner og andre organisasjoner som jobber med inkludering og likestilling på helsefeltet for vår målgruppe. Det kan også forventes noe deltakelse i nasjonale brukerråd eller andre arenaer for brukermedvirkning.\n\nVi tilbyr\n\nVi tilbyr:\n\n• \nEn meningsfull jobb hvor du kan gjøre en forskjell\n\n• \nEt godt arbeidsmiljø med gode kolleger\n\n• \nGode muligheter for faglig og personlig utvikling\n\n• \nDyktige og engasjerte medarbeidere\n\n• \nArbeidslokaler i Oslo sentrum, og mulighet for noe hjemmekontor\n\n• \nFleksibel arbeidstid, trening i arbeidstida og opptjeningsfri avspasering i påske- og juleukene\n\n• \nIndividuell tilrettelegging på arbeidsplassen\n\n• \nGode pensjons- og forsikringsordninger"
-  },
-  {
-   "id": "nav-686ae6e5-d720-4327-b632-fbd016d1b5df",
-   "uuid": "686ae6e5-d720-4327-b632-fbd016d1b5df",
-   "title": "Vil du sette teknologisk retning i Gramo? Vi ser etter vår neste Teknologisjef / Head of Technology (Søk uten CV og søknadsbrev)",
-   "jobtitle": "Chief Technology Officer",
-   "employer": "Ansettr AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0153",
-   "published": "2026-12-23T12:50:41+01:00",
-   "updated": "2026-12-24T09:25:15.546129+01:00",
-   "expires": "2027-01-13T00:00:00+01:00",
-   "applicationDue": "2027-01-13",
-   "applicationUrl": "https://gramo.ansettr.no/ledige-stillinger/oslo-sentrum/teknologisjef/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/686ae6e5-d720-4327-b632-fbd016d1b5df",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "Industri og produksjon / Arbeidsleder, industri"
-   ],
-   "description": "Hver gang en låt spilles på radio eller TV, eller brukes i det offentlige rom, må Gramo kunne identifisere innspillingen, hvem som har medvirket og hvordan vederlaget skal fordeles. Det krever at data, systemer og prosesser fungerer sammen. Nå ser vi etter en teknologisjef som vil ta det helhetlige faglige ansvaret for teknologi og digitalisering i Gramo.\n\nDe siste årene har Gramo gjennomført et omfattende teknologiløft. Nytt rettighetsforvaltningssystem er i drift, store deler av applikasjonsporteføljen er fornyet, og vi har lagt et solid teknologisk grunnlag for videre automatisering, digitalisering og effektivisering.\n\nNå går vi inn i neste fase der teknologien i enda større grad skal bidra til at vi når våre mål. Derfor styrker vi området med en ny og bredere rolle som teknologisjef, som skal eie helheten og bidra til at teknologi og data skaper merverdi i hele organisasjonen.\n\nOm Gramo\n\nSom kollektiv forvaltningsorganisasjon er Gramo en sentral aktør i norsk musikkliv. I mer enn 35 år har vi sørget for at artister, musikere og produsenter får vederlaget de har rett på når innspilt musikk brukes i radio, på TV og i det offentlige rom.\n\nVi er organisert som en ideell medlemsforening, med 55 000 medlemmer, mer enn 16 000 avtaler med musikkbrukere og 18 ansatte i Oslo sentrum.\n\nHos Gramo blir du en del av et faglig sterkt, uformelt og inkluderende miljø med korte beslutningsveier. Vi er en liten og flat organisasjon som arbeider i skjæringspunktet mellom musikk, teknologi, juss og økonomi.\n\nRollen\n\nSom teknologisjef vil du sette retning, men også være tett nok på systemene og virksomheten til å få ting til å skje. Du skal gjøre gode teknologivalg, stille tydelige krav og vite når vi trenger ekstern spisskompetanse.\n\nMye er allerede på plass. Rettighetsforvaltningssystemet ble satt i drift nå i høst, og teknologiplattformen er hybrid: Azure/M365, AWS, egen infrastruktur og en bred SaaS-portefølje. Neste steg er å sikre en helhetlig arkitektur som er robust, kostnadseffektiv og enkel å forvalte.\n\nRollen er tverrgående og uten personalansvar. Du følger opp driftspartner og øvrige leverandører, og jobber tett med ledelsen, interne systemeiere og fagressurser. Stillingen rapporterer til daglig leder.\n\nArbeidsoppgaver\n\n• \nEie helheten i den hybride teknologiplattformen og applikasjonsporteføljen, inkludert arkitektur, integrasjoner og dataflyt\n\n• \nSikre stabil drift, forvaltning og videreutvikling av nytt rettighetsforvaltningssystem, sammen med leverandør og intern systemeier\n\n• \nSikre at IT-drift og brukerstøtte fungerer godt, gjennom driftspartner og øvrige leverandører\n\n• \nLede arbeidet med digitalisering, automatisering og forsvarlig bruk av KI\n\n• \nHa et overordnet teknologiansvar for informasjonssikkerhet, tilgangsstyring, risikohåndtering og personvern\n\n• \nFølge opp leverandører, avtaler, servicenivå og kostnader\n\n• \nIvareta Gramos teknologiske interesser i internasjonale fora for felles datastandarder og -systemer\n\nHvem vi ser etter\n\n• \nRelevant høyere utdanning innen IT eller teknologi, eller tilsvarende realkompetanse\n\n• \nTeknologisk generalist med god forretningsforståelse og solid erfaring med systemeierskap eller faglig ansvar for en sammensatt applikasjons- og SaaS-portefølje\n\n• \nErfaring med hybride miljøer der skyplattformer og egen infrastruktur eksisterer side om side\n\n• \nGod kjennskap til Microsoft-økosystemet (Azure, M365, Windows Server/SQL) og erfaring med minst én annen skyplattform, gjerne AWS\n\n• \nErfaring fra digitalisering, prosessforbedring og teknologisk endring\n\n• \nDokumentert erfaring med styring av eksterne leverandører, avtaler og servicenivåer\n\n• \nGod forståelse for informasjonssikkerhet, risikostyring og personvern på styringsnivå\n\n• \nEvne til raskt å sette deg inn i et spesialisert forretningsdomene og arbeide strategisk, taktisk og operativt\n\n• \nSelvstendig, strukturert og gjennomføringssterk, med god muntlig og skriftlig fremstillingsevne på norsk og engelsk\n\nVi tilbyr\n\n• \nAnsvar for hele teknologiområdet, med reell mulighet til å forme både rollen og teknologiretningen i Gramo.\n\n• \nEt fagfelt der teknologi henger sammen med juss, økonomi, marked, data og bransjekunnskap.\n\n• \nKontor midt i norsk musikkliv i Kongens gate 12 i Kvadraturen, med åpne kontorlandskap, musikkstudioer, felles kantine og takterrasse.\n\n• \nFleksibel arbeidstid og mulighet for hjemmekontor.\n\n• \nFri med lønn mellom jul og nyttår og i hele påskeuken.\n\n• \nGode pensjons- og forsikringsordninger.\n\nOg du? Selv om du ikke kan alt fra før, vil vi gjerne høre fra deg hvis du har relevant erfaring. Trykk på Søk her for å søke uten CV og søknadsbrev."
-  },
-  {
-   "id": "nav-f930c279-3ae3-445d-9ff6-e162e16f055c",
-   "uuid": "f930c279-3ae3-445d-9ff6-e162e16f055c",
-   "title": "Data & Analytics Engineer til Amedia - Norges største utgiver av redaktørstyrte medier! (Søk uten CV og søknadsbrev)",
-   "jobtitle": "Dataarkitekt",
-   "employer": "Ansettr AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0191",
-   "published": "2026-12-23T12:50:23+01:00",
-   "updated": "2026-12-24T09:16:00.365018+01:00",
-   "expires": "2027-01-13T00:00:00+01:00",
-   "applicationDue": "2027-01-13",
-   "applicationUrl": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/data-analytics-engineer/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f930c279-3ae3-445d-9ff6-e162e16f055c",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "IT / Drift, vedlikehold"
-   ],
-   "description": "Amedia er inne i en spennende utviklingsfase, der vi skal bli enda bedre på å benytte oss av egne data til forbedre kundereisen, brukeropplevelse og markedsføring. I den anledning ser vi nå etter deg som som vil være med å videreutvikle datainfrastrukturen som gjør dette mulig i rollen som Data & Analytics Engineer.\n\nAmedia er Norges største utgiver av redaktørstyrte medier, med over 2 millioner lesere hver dag. Produkt & Teknologi-området, som holder til i fantastiske Tollgården rett ved Oslo S, teller i dag 138 personer fordelt på team på 5 til 15 personer.\n\nHos oss vil du jobbe med komplekse backendutfordringer, utvikle nye tjenester og integrasjoner og bidra til løsninger som er robuste, skalerbare og enkle å videreutvikle. Du får muligheten til å påvirke hvordan en sentral del av Amedias teknologiplattform skal se ut fremover.\n\nSom Data & Analytics Engineer blir du en viktig del av arbeidet med å modernisere hvordan vi samler inn, bearbeider og bruker data i Amedia. Du vil jobbe med data fra abonnementssystemene våre, vår sentrale dataplattform og verktøyene som brukes til markedsføring, analyse og rapportering.\n\nDette er en rolle hvor du får se resultatene av arbeidet ditt i bruk. Dataene du gjør tilgjengelige skal blant annet brukes til å forstå abonnentene våre bedre, gjøre kommunikasjonen mer relevant, teste nye tiltak og gi virksomheten bedre beslutningsgrunnlag.\n\nSentrale arbeidsoppgaver:\n\n• \nBygge og forvalte dataflyt mellom markedsautomatiseringsplattformen vår og dataplattformen, slik at vi kan bruke data til mer målrettet kommunikasjon med abonnentene.\n\n• \nHente data fra våre egenutviklede abonnementssystemer og gjøre den tilgjengelig i Google BigQuery.\n\n• \nUtvikle og vedlikeholde datamodeller og transformasjoner i dbt.\n\n• \nBygge dataflyt for tilbuds- og produktanbefalinger i samarbeid med data scientists.\n\n• \nLage dataprodukter som brukes til rapportering og analyse av abonnementsvirksomheten.\n\n• \nBygge dataflyter som gjør det mulig å måle og evaluere A/B-tester og andre eksperimenter.\n\n• \nSørge for at data fra dataplattformen kan brukes av andre systemer og verktøy gjennom API-er og andre integrasjoner.\n\n• \nBidra til å fase ut eldre løsninger for rapportering og prognoser.\n\nVi ser etter deg som:\n\n• \nHar solid erfaring med SQL og datamodellering.\n\n• \nHar erfaring med moderne skydatavarehus, gjerne BigQuery, Snowflake, Redshift eller tilsvarende.\n\n• \nHar erfaring med dbt eller tilsvarende verktøy for transformasjon og forvaltning av dataflyter.\n\n• \nHar erfaring med å integrere data mellom ulike systemer, gjerne gjennom API-er.\n\n• \nForstår hvordan man bygger robuste, testbare og dokumenterte dataflyter.\n\n• \nHar erfaring med Python eller et annet programmeringsspråk for datahåndtering og automatisering.\n\n• \nKan jobbe selvstendig og omsette forretningsbehov til konkrete tekniske løsninger.\n\n• \nKommuniserer godt og trives med å samarbeide med både tekniske og ikke-tekniske fagmiljøer.\n\nDet er en fordel om du også har erfaring med markedsautomatiseringsplattformer eller CDP-er, kjennskap til betalings- og abonnementssystemer, erfaring med orkestreringsverktøy som Airflow eller Dagster, erfaring med versjonskontroll som Git, samt forståelse for personvern og GDPR ved håndtering av abonnent- og kundedata.\n\nVi tilbyr:\n\n• \nEn arbeidsplass med engasjement, tillit og korte beslutningsveier.\n\n• \nEn kultur der vi kontinuerlig utvikler oss gjennom deling av kunnskap og læring.\n\n• \nFantastiske kontorer i splitter nye lokaler med kort vei til kollektivtransport.\n\n• \nDeilig varm lunsj i personalrestauranten.\n\n• \nGode utviklingsmuligheter med sterkt kompetansemiljø, konferanser og relevante eventer.\n\n• \nKonkurransedyktige betingelser, helseforsikring og høy pensjon.\n\n• \nSosiale happenings som sommerfest, kick-off, julebord og firmatur.\n\nOg du? Vi vet at ingen kan alt. Så lenge du kjenner deg igjen i mye av dette og har lyst til å bidra hos oss håper vi at du melder din interesse!"
-  },
-  {
-   "id": "nav-cf8a8b73-14da-434a-b3a1-8126a8f8a9e3",
-   "uuid": "cf8a8b73-14da-434a-b3a1-8126a8f8a9e3",
-   "title": "Vil du lede utviklingen av en av energisektorens viktigste plattformer?  Oliasoft søker Product Owner (Søk uten CV og søknadsbrev)",
-   "jobtitle": "Produkteier",
-   "employer": "Ansettr AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0275",
-   "published": "2026-12-23T12:50:06+01:00",
-   "updated": "2026-12-24T09:10:16.208731+01:00",
-   "expires": "2027-01-13T00:00:00+01:00",
-   "applicationDue": "2027-01-13",
-   "applicationUrl": "https://oliasoft.ansettr.no/ledige-stillinger/skoyen/product-owner/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cf8a8b73-14da-434a-b3a1-8126a8f8a9e3",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "IT / Ledere av IKT-enheter"
-   ],
-   "description": "Oliasoft lager teknologi som endrer måten flere av verdens største energiselskaper jobber på. Nå søker vi en Product Owner med sterk teknisk bakgrunn til produktteamet på Skøyen.\n\nOliasoft utvikler WellDesign, en skybasert plattform for brønnteknikk. Bare i år har blant andre ORLEN Upstream Norway, Neptune Energy og Ping Petroleum tatt plattformen i bruk.\n\nStillingen\n\nSom Product Owner får du ansvaret for nye produkter og ny funksjonalitet i WellDesign. Du gjør behovene til brønningeniørene om til konkrete oppgaver for utviklerne, og følger arbeidet fra planlegging og sprinter til testing og lansering. Produktavdelingen har seks til sju produkteiere og tre data scientists. Rollen innebærer også noen reiser til kunder og workshops.\n\nArbeidsoppgaver\n\n• \nLede utviklingen av nye produkter og ny funksjonalitet i WellDesign\n\n• \nVidereutvikle modulene som allerede finnes i WellDesign\n\n• \nPlanlegge og følge opp sprinter sammen med utviklerne\n\n• \nBruke brønnfaglig kunnskap til å avklare krav og prioritere\n\n• \nTeste ny funksjonalitet og verifisere beregningene, noen ganger sammen med kundene\n\n• \nGi teknisk støtte til kundeoppfølging, markedsføring og salg\n\nVi ser etter deg som:\n\n• \nHar minst 5 års relevant erfaring og et solid teknisk grunnlag\n\n• \nHar teknisk utdanning, gjerne en master innen petroleum, boring, maskin eller lignende. Lang praktisk erfaring fra boring og brønn kan veie opp for formell utdanning\n\n• \nHar erfaring fra boring og brønn, gjerne med brønnplanlegging eller brønnoperasjoner hos et operatørselskap\n\n• \nGjerne har vært produkteier eller jobbet med smidig programvareutvikling\n\n• \nKjenner programvare for brønnplanlegging godt\n\n• \nSamarbeider godt på tvers av fag og holder hodet kaldt under press\n\n• \nSnakker og skriver godt engelsk, gjerne også norsk\n\n• \nHar arbeidstillatelse i Norge\n\nVi tilbyr\n\n• \nTeknologi som brukes av noen av verdens største energiselskaper, med kunder fra Nordsjøen til Malaysia\n\n• \nFleksibel arbeidsdag med mulighet for hjemmekontor\n\n• \nLyse lokaler rett ved toget på Skøyen\n\n• \nGod lønn og pensjon\n\n• \nTreningsrom på kontoret, to kantiner og snacks hele dagen\n\n• \nMac eller PC, du bestemmer\n\nOg du? Vi vet at ingen kan alt, og du trenger ikke å oppfylle alle punktene for å søke. Synes du rollen høres spennende ut, vil vi gjerne høre fra deg! Søk uten CV og søknadsbrev ved å klikke på \"Gå til søknad\"."
-  },
-  {
-   "id": "nav-555190e6-60cd-4347-bad3-58d8ec5fcabe",
-   "uuid": "555190e6-60cd-4347-bad3-58d8ec5fcabe",
-   "title": "Want to shape how a global platform with 4 million users builds with AI? Spond is hiring Backend Engineer (apply without a CV or cover letter)",
-   "jobtitle": "Senior Backendutvikler",
-   "employer": "Ansettr AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0158",
-   "published": "2026-12-23T12:49:56+01:00",
-   "updated": "2026-12-24T09:21:13.026129+01:00",
-   "expires": "2027-01-13T00:00:00+01:00",
-   "applicationDue": "2027-01-13",
-   "applicationUrl": "https://spond.ansettr.no/ledige-stillinger/sentrum/software-engineer?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/555190e6-60cd-4347-bad3-58d8ec5fcabe",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "IT / Utvikling"
-   ],
-   "description": "Want to shape how a global platform with over 4 million monthly active users builds with AI? We are looking for someone to help us build and scale our AI agent platform.\n\nSpond is a product-driven tech company that simplifies life for sports teams, clubs, and volunteers. By streamlining administration, payments and communication, our platform takes the heavy lifting out of grassroots sports.\n\nToday we support over 4 million monthly active users globally and are driving strong traction in markets such as the UK, France, Norway, and Germany. We consistently rank at the top of the App Store's sports category and are highly valued by our community, with a Net Promoter Score of 76, outperforming services like Netflix, Airbnb and Uber.\n\nThe position\n\nWe're looking for a Backend Engineer to join the AI & Platform Engineering team, to build and maintain the platform behind our AI agents. You'll build internal products for engineers such as tooling, APIs, SDKs, integrations, and developer workflows. You'll take them from design through to production and scaling, improving developer experience and driving real adoption across Spond's engineering teams.\n\nThis role sits in our Platform Engineering & AI team, which owns Spond's infrastructure and developer platform. You don't need to be an infrastructure expert for this role. We care most about strong software engineering fundamentals and genuine motivation to build in the AI space and to work in a platform team. We collaborate closely inside the team, so you'll naturally pick up our platform stack (Kubernetes on AWS, IaC, CI/CD) and pitch in where it helps, while your main focus stays on the AI agent platform and related tooling.\n\nWhat you'll be working on:\n\n• \nBuilding and maintaining the Go services, libraries, and tooling that let engineers across the company build with AI safely and consistently.\n\n• \nDeveloping agent-based tooling and workflows that drive AI adoption internally, for example cloud agents in developer workflows and automated root cause analysis.\n\n• \nDesigning robust APIs and integrations between our agent platform, internal/external services, and model providers.\n\n• \nEnsuring the software you ship is observable, reliable, and well-tested, and taking it end-to-end from design to operation.\n\n• \nContributing to the broader platform where it helps the team.\n\n• \nCollaborating with engineering teams to understand their needs, remove friction, and pave golden paths for how AI is used at Spond.\n\n• \nAdvocating for good practice through clear documentation and knowledge sharing, so adoption sticks.\n\nWhat can we offer?\n\n• \nA passionate and dedicated team with a high level of professional expertise.\n\n• \nThe opportunity to work on a product used by millions of people.\n\n• \nFlexible working hours and the possibility to work from home.\n\n• \nAccess to a company cabin for you and your family.\n\n• \nCompetitive salary, professional development budget, strong insurance coverage, pension plan, and occupational health services.\n\n• \nNewly renovated offices with a cafeteria, gym, and pleasant social areas.\n\nWhat we look for:\n\n• \nBackend expertise; at least 3 years of development experience is a useful reference, but we care more about how you've grown and how clearly you think than exact tenure.\n\n• \nComfortable in at least one backend language and keen to work in Go, which we use for platform and agent tooling.\n\n• \nA solid grasp of how modern software is built and shipped: testing, code review, CI/CD, and the wider development lifecycle. This is what you'll encode into agents and tooling.\n\n• \nA strong appetite to build in the AI and agent space. Experience with AI-powered tooling or building agents is a plus, but motivation and curiosity matter most.\n\n• \nFamiliarity with AI guardrails and secure, responsible use of AI is a strong plus.\n\n• \nKeen to work in a platform team and upskill on our stack: Kubernetes, AWS, and infrastructure as code\n\n• \nOwns problems end-to-end and pushes them over the line without close oversight.\n\n• \nClear communicator who enjoys documentation, advocacy, and knowledge sharing.\n\n• \nFluency in English is essential (understanding Norwegian is a plus but not mandatory).\n\nApply without CV or cover letter!"
-  },
-  {
-   "id": "nav-c7b17965-a605-4bc5-9d40-4d7598574b07",
-   "uuid": "c7b17965-a605-4bc5-9d40-4d7598574b07",
-   "title": "Statsautorisert Regnskapsfører til ledende rolle i Holdingservice (Søk uten CV og søknadsbrev)",
-   "jobtitle": "Regnskapsfører",
-   "employer": "Ansettr AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0160",
-   "published": "2026-12-23T12:49:48+01:00",
-   "updated": "2026-12-24T09:07:00.434284+01:00",
-   "expires": "2027-01-13T00:00:00+01:00",
-   "applicationDue": "2027-01-13",
-   "applicationUrl": "https://holdingservice.ansettr.no/ledige-stillinger/oslo-sentrum/statsautorisert-regnskapsforer/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c7b17965-a605-4bc5-9d40-4d7598574b07",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "Kontor og økonomi / Økonomi, statistikk og regnskap"
-   ],
-   "description": "Holdingservice er inne i en ny fase og satser på vekst for å ta en tydelig posisjon i markedet. Vi har bygget en løsning for regnskap til holdingselskaper, der teknologien håndterer rutinearbeidet og regnskapsførerne får mer tid til vurderinger som krever skjønn. Nå ser vi etter deg som vil inn i en ledende rolle og være med på reisen videre.\n\nHoldingservice ble etablert i Oslo i 2021 av siviløkonom Øivind Dahl og statsautorisert regnskapsfører Axel Dammann. Vi jobber spesielt med regnskap for holding- og investeringsselskaper, og fører regnskap for investorer, gründere, aksjehandlere og ansatte som eier aksjer i selskapet de jobber i.\n\nVed å kombinere et egenutviklet regnskapssystem med fagkompetanse fra statsautoriserte regnskapsførere, gjør vi det enklere å eie og forvalte denne typen selskaper. Nå vokser vi videre, og derfor trenger vi en erfaren regnskapsfører med ledelsesambisjoner.\n\nI rollen som statsautorisert regnskapsfører får du oppdragsansvar for egne kunder, gjennomfører årsoppgjør og er kundens rådgiver i spørsmål om utbytte, kapitalforhøyelse og lån. Rollen er både operativ og ledende, og etter hvert som vi vokser, vil du få en sentral plass i å lede regnskapsavdelingen og videreutvikle prosessene våre.\n\nArbeidsoppgaver\n\n• \nHa oppdragsansvar for egne kunder og gjennomføre årsoppgjør\n\n• \nRegnskapsføre investeringsporteføljer, aksjer og andre verdipapirer\n\n• \nGi kundene råd om utbytte, kapitalforhøyelse, lån og skatt\n\n• \nTa imot nye kunder og kontrollere tidligere regnskap\n\n• \nVidereutvikle prosessene og teknologien sammen med eierne\n\n• \nBygge og lede regnskapsavdelingen etter hvert som vi vokser\n\nHvem vi ser etter\n\n• \nEn statsautorisert regnskapsfører med solid faglig tyngde\n\n• \nDeg som har erfaring med regnskap og årsoppgjør, gjerne fra en sentral rolle i et større regnskapsbyrå\n\n• \nDeg som gjerne har erfaring fra en periode med kraftig vekst\n\n• \nEn løsningsorientert person som finner fram til riktige svar når noe er nytt eller komplekst\n\n• \nDeg som har interesse for teknologi og lyst til å forbedre prosesser og systemer\n\n• \nEn lærevillig og nysgjerrig person som er åpen for nye måter å jobbe på\n\n• \nDeg som ønsker en ledende rolle og lederansvar etter hvert\n\n• \nEn fremoverlent og utadvendt person som er trygg i dialogen med kunder\n\n• \nDeg som har gode norskkunnskaper, både skriftlig og muntlig\n\nVi tilbyr\n\n• \nMulighet til å bygge regnskapsavdelingen tidlig i en vekstfase\n\n• \nEt jevnt arbeidsår med årsoppgjøret fordelt over hele året\n\n• \nMulighet til å ta fri når det passer, uten at arbeid hoper seg opp\n\n• \nMulighet til å bli spesialist på eierselskaper og jobbe med spennende kunder på tvers av bransjer\n\n• \nFlotte kontorer på Mesh ved Nationaltheatret, med kafé, arrangementer og et miljø av gründere og investorer\n\n• \nGode betingelser for riktig person, i tråd med ansvaret i rollen\n\nOg du? Vi vet at ingen kan alt. Har du erfaring fra tilsvarende roller og genuin interesse for Holdingservice, vil vi gjerne høre fra deg. Trykk på Søk her for å melde din interesse. Du trenger verken CV eller søknadsbrev."
-  },
-  {
-   "id": "nav-a1b44cc7-e00b-47d3-a568-77c78ebedd8c",
-   "uuid": "a1b44cc7-e00b-47d3-a568-77c78ebedd8c",
-   "title": "Vil du bli Head of Development i en av Europas ledende leverandører av datainnsamling? Norstat søker Head of Development (Søk uten CV og søknadsbrev)",
-   "jobtitle": "Chief Technology Officer",
-   "employer": "Ansettr",
-   "location": "OSLO, OSLO",
-   "postalCode": "0160",
-   "published": "2026-12-23T12:48:45+01:00",
-   "updated": "2026-12-24T09:05:58.919039+01:00",
-   "expires": "2027-01-13T00:00:00+01:00",
-   "applicationDue": "Snarest",
-   "applicationUrl": "https://ansettr.no/stilling/norstat-head-of-development/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a1b44cc7-e00b-47d3-a568-77c78ebedd8c",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "IT / Ledere av IKT-enheter"
-   ],
-   "description": "I Norstat er teknologien selve kjernen i produktene og tjenestene vi leverer. Alle svar og data samles inn og bearbeides i våre egenutviklede løsninger. Det er en avgjørende del av konkurransefortrinnet vårt, og nå tar vi neste steg. Vi skal styrke kjernetjenestene våre og samtidig fornye måten vi jobber på. Derfor ser vi etter vår neste Head of Development.\n\nNorstat hjelper analysebyråer, merkevarer og organisasjoner å forstå hva mennesker mener og gjør. Vi startet på Lillehammer i 1997, og i dag har vi kontorer i over 20 land, fra Norden og resten av Europa til Sør-Amerika.\n\nMed veksten og endringene i markedet kommer nye behov. AI tar plass i hele bransjen, og hvert oppkjøp bringer nye markeder, kunder og systemer som skal inn i den samme plattformen. Vi har høye ambisjoner, og teknologien er avgjørende for å nå dem. Nå skal kjernetjenestene moderniseres, og utviklingsmiljøet skal samles om felles praksis på tvers av land og team. Det krever en operativ leder som går foran i arbeidet.\n\nStillingen\n\nDu leder teamet som utvikler Norstats kjernetjenester, altså systemene for paneler, intervjuer og datainnsamling som resten av selskapet bygger på. Teamet har elleve medarbeidere, og du får personalansvar for fire av dem: to seniorutviklere i Norge, en arkitekt i København og en utviklingsleder i Skopje.\n\nLøsningene skal bli mer modulære og flyttes fra eget datasenter til skyen, hovedsakelig Azure. Du får stort handlingsrom til å forme både teknologien og måten teamet jobber på.\n\nTeknologiene er blant annet C#/.NET, PHP/Laravel, Python, TypeScript, Vue/Nuxt, MySQL, PostgreSQL, RabbitMQ, Docker, Azure og AWS. Arbeidsspråket i teamet er engelsk, og du må regne med noe reising, mest i Europa. Arbeidsstedet er fortrinnsvis Oslo, men kan også være Larvik.\n\nArbeidsoppgaver\n\n• \nLede og utvikle teamet, og skrive kode selv\n\n• \nLage prototyper og rette de vanskeligste feilene sammen med teamet\n\n• \nSette standarden for kodekvalitet, testing, CI/CD og sikkerhet\n\n• \nTa i bruk AI-verktøy som Claude Code i utviklingsarbeidet\n\n• \nPrioritere forespørsler til teamet og finne balansen mellom drift og planlagt utvikling\n\n• \nLede overgangen til skybaserte og hendelsesdrevne tjenester\n\n• \nSamarbeide med de andre utviklingsteamene og forretningssiden i Norstat\n\nVi ser etter deg som:\n\n• \nHar minst fem års erfaring som utvikler, og gjerne erfaring som teamleder, engineering manager eller tech lead\n\n• \nHar utviklet og vedlikeholdt et produkt over tid\n\n• \nLiker å kode og har bred teknisk bakgrunn, gjerne fra C#/.NET\n\n• \nHar solid erfaring med testing og CI/CD, og tenker på sikkerhet helt fra starten\n\n• \nHar praktisk erfaring med AI-assistert utvikling\n\n• \nGjerne har erfaring med Azure eller AWS, hendelsesdrevet arkitektur og modernisering av eldre kode\n\n• \nEr selvgående og samarbeider godt med forretningssiden\n\n• \nSnakker både engelsk og norsk (eller et annet skandinavisk språk) flytende\n\nVi tilbyr\n\n• \nEn nøkkelrolle med fagansvar for all utvikling i Norstat\n\n• \nMuligheten til å bygge AI-løsninger på et unikt datagrunnlag\n\n• \nEt internasjonalt utviklingsmiljø med kolleger i blant annet Oslo, Larvik, København, Tallinn, Skopje og Belo Horizonte\n\n• \nEn åpen kultur med korte beslutningsveier, stor tillit og eierskap til det du bygger\n\nOg du? Vi vet at ingen kan alt, og du trenger ikke å oppfylle alle punktene for å søke. Synes du rollen høres spennende ut, vil vi gjerne høre fra deg! Søk uten CV og søknadsbrev ved å klikke på \"Gå til søknad\"."
-  },
-  {
-   "id": "nav-e604cfd2-5800-4d21-a3ae-5fdd48314ca0",
-   "uuid": "e604cfd2-5800-4d21-a3ae-5fdd48314ca0",
-   "title": "Bygg AI-produkter som når millioner av lesere! Amedia søker Senior AI-produktutvikler (Søk uten CV og søknadsbrev)",
-   "jobtitle": "Programvareutvikler",
-   "employer": "Ansettr AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0191",
-   "published": "2026-12-23T12:48:39+01:00",
-   "updated": "2026-12-24T08:59:44.887226+01:00",
-   "expires": "2027-01-13T00:00:00+01:00",
-   "applicationDue": "2027-01-13",
-   "applicationUrl": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/senior-ai-produktutvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e604cfd2-5800-4d21-a3ae-5fdd48314ca0",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "IT / Utvikling"
-   ],
-   "description": "Amedia har startet et nytt innovasjonsteam som skal lage AI-produkter for lokalavisenes lesere. Vi søker en erfaren utvikler som vil ta ideene fra prototype til produkter som tåler ekte trafikk.\n\nAmedia er Norges største utgiver av redaktørstyrte medier, med over 180 mediehus i Norge og Danmark og millioner av lesere hver dag.\n\nI Amedia Produkt og Teknologi jobber rundt 200 medarbeidere med felles digitale løsninger for avisene. Miljøet er direkte og uformelt, med lav terskel for å dele ideer, utfordre hverandre og be om hjelp.\n\nStillingen\n\nDu jobber i to spor. Omtrent halve tiden lager du raske prototyper for å teste nye ideer, og resten av tiden gjør du de beste ideene om til første versjoner som møter ekte lesere. Trygg AI er kjernen i jobben: evaluering, testing og beskyttelse mot oppdiktede fakta er med fra første dag. Teamet består av fire utviklere, en produktleder og en delivery manager, og bygger på Google Cloud og Amedias egen AI-plattform.\n\nArbeidsoppgaver\n\n• \nLage raske prototyper og teste nye AI-produkter på lokalavisenes lesere\n\n• \nGjøre de beste ideene om til første versjoner som tåler ekte trafikk\n\n• \nBygge løsninger med RAG, agenter og prompt-design oppå avisenes egne artikler og data\n\n• \nSette opp evaluering, testing og overvåking, slik at det leserne får, stemmer\n\n• \nVurdere sammen med produktlederen hvilke ideer som er verdt å bygge videre på\n\nVi ser etter deg som:\n\n• \nhar minst 5 års erfaring som utvikler, gjerne i et produktmiljø\n\n• \nhar bygget og driftet AI-applikasjoner i produksjon med ekte brukere\n\n• \nhar praktisk erfaring med RAG, agenter, prompt-design og evaluering av språkmodeller\n\n• \nskriver solid Python og/eller TypeScript og er komfortabel med skytjenester\n\n• \nliker å teste raskt og ser på evaluering som en naturlig del av utviklingen\n\n• \njobber godt på norsk\n\nVi tilbyr\n\n• \nMuligheten til å lage helt nye AI-produkter som brukes av millioner av lesere i over 100 medier\n\n• \nEt lite og nytt team med korte beslutningsveier\n\n• \nTre faguker i året og budsjett til konferanser\n\n• \nEn arbeidsplass sertifisert som Great Place To Work\n\n• \nFlotte kontorer i Tollgaarden rett ved Oslo S\n\n• \nKonkurransedyktig lønn og gode forsikringsordninger\n\nOg du? Vi vet at ingen kan alt, og du trenger ikke å oppfylle alle punktene for å søke. Synes du rollen høres spennende ut, vil vi gjerne høre fra deg! Søk uten CV og søknadsbrev ved å klikke på \"Gå til søknad\"."
-  },
-  {
-   "id": "nav-1da3f0ef-4763-495e-b065-fcaad949f35e",
-   "uuid": "1da3f0ef-4763-495e-b065-fcaad949f35e",
-   "title": "Vil du modernisere dataplattformen i en voksende nordisk bank? Lea Bank søker Senior Data Engineer (Søk uten CV og søknadsbrev)",
-   "jobtitle": "Senior Data Engineer",
-   "employer": "Ansettr",
-   "location": "OSLO, OSLO",
-   "postalCode": "0166",
-   "published": "2026-12-23T12:45:25+01:00",
-   "updated": "2026-12-24T08:48:26.094872+01:00",
-   "expires": "2027-01-13T00:00:00+01:00",
-   "applicationDue": "2027-01-13",
-   "applicationUrl": "https://ansettr.no/stilling/lea-bank-senior-data-engineer/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/1da3f0ef-4763-495e-b065-fcaad949f35e",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "Etter avtale",
-   "occupations": [
-    "IT / Drift, vedlikehold"
-   ],
-   "description": "Lea Bank vokser i fire europeiske markeder og moderniserer nå dataplattformen hele banken styrer etter. Vi søker en erfaren Senior Data Engineer som vil eie plattformen og forme veien videre.\n\nLea Bank er en digital nisjebank med 70 medarbeidere og nesten 11 milliarder SEK i utlån. Banken har virksomhet i Norge, Sverige, Finland og Spania, og utlånene vokste med 20 prosent det siste året.\n\nHer får du tryggheten i en solid bank, kombinert med startup-mentalitet, flat struktur og kort vei fra idé til kode.\n\nStillingen\n\nDatavarehuset er grunnlaget for rapportering, beslutninger og styring av kredittrisiko i banken. Som Senior Data Engineer får du ansvaret for plattformen, som i dag består av flere servere og datavarehus med mye forbedringspotensial. Du blir en del av IT-teamet på 13 og jobber tett med analytikerne som følger opp bankens utlånsportefølje. Teknologien er Microsoft Azure, Databricks, SQL og Azure DevOps.\n\nArbeidsoppgaver\n\n• \nUtvikle, forvalte og drifte bankens databaser og datavarehusplattform\n\n• \nVidereutvikle dataarkitekturen og forbedre dataflyten mellom systemene\n\n• \nHa ansvar for ETL og datahåndtering\n\n• \nLage løsninger ut fra bankens forretningsbehov og regulatoriske krav\n\n• \nHa systemansvar, gi support og følge opp leverandører\n\n• \nSamarbeide med Tech Lead og fagavdelinger som Analytics og Commercial\n\n• \nBruke ny teknologi og KI til å løse krevende problemstillinger\n\nVi ser etter deg som:\n\n• \nHar teknisk utdannelse innen IT\n\n• \nHar erfaring med datavarehusutvikling, gjerne fra bank og finans\n\n• \nEr sterk i SQL og har erfaring med Azure, datamodellering, Git og ETL\n\n• \nGjerne har erfaring med Databricks eller Fabric\n\n• \nBruker KI aktivt i utviklingsarbeidet\n\n• \nEr strukturert, initiativrik og serviceinnstilt\n\n• \nLiker å samarbeide og motiveres av komplekse problemstillinger\n\nVi tilbyr\n\n• \nEierskap til dataplattformen hele banken tar beslutninger på\n\n• \nEn solid arbeidsplass med god økonomi og startup-mentalitet\n\n• \nKort vei til mer ansvar og gode muligheter for intern utvikling\n\n• \nKurs, konferanser og faglig utvikling\n\n• \nKonkurransedyktig lønn, gode bank- og forsikringsordninger og god pensjon\n\n• \nKontorer på Holbergs plass, tett på tog, T-bane, trikk og buss\n\nOg du? Vi vet at ingen kan alt, og du trenger ikke å oppfylle alle punktene for å søke. Synes du rollen høres spennende ut, vil vi gjerne høre fra deg! Søk uten CV og søknadsbrev ved å klikke på \"Gå til søknad\"."
-  },
-  {
-   "id": "nav-58b8748c-3f28-4603-8675-2ec602be6642",
-   "uuid": "58b8748c-3f28-4603-8675-2ec602be6642",
-   "title": "Driftskoordinator hos Christian Radich – oppstart snarest",
-   "jobtitle": "Kontormedarbeider",
-   "employer": "Stiftelsen Christian Radich",
-   "location": "OSLO, OSLO",
-   "postalCode": "0150",
-   "published": "2026-12-23T12:35:23+01:00",
-   "updated": "2026-12-24T09:09:48.727765+01:00",
-   "expires": "2027-01-04T00:00:00+01:00",
-   "applicationDue": "Snarest",
-   "applicationUrl": "https://app.superoffice.com/Cust29845/CS/scripts/customer.fcgi?action=formFrame&formId=F-xrOMpPOw",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/58b8748c-3f28-4603-8675-2ec602be6642",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Engasjement",
-   "extent": "Deltid",
-   "sector": "Privat",
-   "starttime": "2027-01-11",
-   "occupations": [
-    "Kontor og økonomi / Kontor, forvaltning og saksbehandling"
-   ],
-   "description": "Arbeidsgiver: Christian Radich drift AS\n\nArbeidssted: Oslo\n\nAnsettelsesform: Midlertidig, inntil seks måneder\n\nStillingsomfang: Avtales med aktuell kandidat\n\nSøknadsfrist: 4. januar 2027\n\nVil du bidra til driften av Christian Radich? Vi søker en driftskoordinator som kan begynne så snart som mulig.\n\nVi står foran et skifte i driftsledelsen. Du vil avlaste dagens driftssjef, følge opp løpende oppgaver og være et bindeledd frem til ny driftssjef er på plass. Oppgavene og opplæringen tilpasses erfaringen din.\n\nDette kan du jobbe med\n\n• \nKoordinere mannskapsreiser, bemanning og praktiske forhold rundt besetningen.\n\n• \nFølge opp frister, dokumentasjon, sertifikater og opplæring.\n\n• \nBistå med rekruttering, møter og andre administrative oppgaver.\n\n• \nBistå med oppfølging av kvalitets- og vedlikeholdssystemene våre.\n\n• \nHa kontakt med agenter og følge opp bestillinger.\n\n• \nHolde oversikt over pågående saker, dokumentere rutiner og bidra til en god overlevering til ny driftssjef.\n\n• \nBistå med og videreutvikle IT systemer (Office 365, trainingportal, superoffice, Mellora HSEQ, TM master, CCOM).\n\n• \nRekruttere og følge opp frivillige.\n\nHar du maritim erfaring, kan du få flere oppgaver knyttet til skipsdrift. Erfaring fra kontorarbeid, administrasjon eller koordinering er også relevant.\n\nHvem ser vi etter?\n\nDu skaper oversikt, følger opp det du har ansvar for og samarbeider godt med ulike mennesker. Du er komfortabel med digitale verktøy og lærer deg nye systemer. Du må kunne begynne raskt og ha erfaring med minst én av oppgavene som er beskrevet over.\n\nHva får du hos oss?\n\nDette er en juniorstilling som passer godt for deg som er nyutdannet eller i starten av karrieren. Du får tett oppfølging, en bratt læringskurve og verdifull erfaring du kan ta med deg videre. Lønn på begynnernivå avtales ut fra relevant erfaring, stillingsomfang og oppgaver.\n\nVi kan tilrettelegge\n\nVi er åpne for å tilpasse stillingsomfang, oppgaver og opplæring for riktig kandidat. Er du mellom jobber eller får oppfølging fra Nav, er du velkommen til å søke. Lønnstilskudd ved ansettelse kan være aktuelt dersom Nav vurderer at ordningen passer. Vi kan også vurdere et eget opplegg for arbeidstrening i samarbeid med Nav.\n\nSom ideell stiftelse har vi moderate lønnsrammer. Lønn avtales ut fra relevant erfaring, stillingsomfang og hvilke oppgaver du får ansvar for.\n\nSend oss en kort søknad og CV. Fortell gjerne hvilke oppgaver du har erfaring med, hva du ønsker å jobbe med, og når du kan starte.\n\nKontaktperson: Daniel Ingebretsen, telefon 94 16 64 91. Tilgjengelig mandag og onsdag kl. 08--15."
   }
  ]
 }
