@@ -1,12 +1,112 @@
 {
- "generatedAt": "2027-01-01T18:51:33+00:00",
+ "generatedAt": "2027-01-02T00:41:46+00:00",
  "tokenType": "public",
  "lookbackDays": 8,
  "municipalities": [
   "OSLO"
  ],
- "count": 150,
+ "count": 152,
  "ads": [
+  {
+   "id": "nav-8ac186fb-04de-4612-b9b6-a8c8ad8c484f",
+   "uuid": "8ac186fb-04de-4612-b9b6-a8c8ad8c484f",
+   "title": "Sykepleier",
+   "jobtitle": "Sykepleier",
+   "employer": "Hjemmetjeneste Vinderen, Oslo kommune, Bydel Vestre Aker",
+   "location": "OSLO, OSLO",
+   "postalCode": "0370",
+   "published": "2027-01-02T00:00:00+01:00",
+   "updated": "2027-01-02T00:00:01.115985+01:00",
+   "expires": "2027-01-17T00:00:00+01:00",
+   "applicationDue": "2027-01-17T00:00:00",
+   "applicationUrl": "https://candidate.webcruiter.com/cv?advertid=5221268938&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/8ac186fb-04de-4612-b9b6-a8c8ad8c484f",
+   "sourceurl": "",
+   "source": "IMPORTAPI",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Offentlig",
+   "starttime": "",
+   "occupations": [
+    "Helse og sosial / Sykepleier"
+   ],
+   "description": "Er du vår nye kollega? Vi ser etter deg som er faglig dyktig og engasjert, og som synes det er spennende å jobbe i brukernes hjem hvor ingen dag er lik og brukernes behov er sammensatt og variert. Vi er på jakt etter sykepleiere som har et brennende ønske om å videreutvikle våre tjenester til beste for våre brukere. Du vil få god opplæring, oppfølging og en sykepleierkollega vil bli din fadder den første tiden. \nBydel vestre aker er en bydel med fokus på innovasjon, digitalisering, velferdsteknologi og hverdagsmestring. Hos oss vil du bli en del av et sterkt fagmiljø med egen fagsykepleier på teamet. I tillegg har vi fagutviklingssykepleier, kreftsykepleiere, ernæringsfysiolog, avansert klinisk sykepleier, farmasøyt, demens sykepleier og fulltidsansatte som jobber med velferdsteknologi i vår tjeneste. Flere av våre brukere får oppfølging og helsehjelp med digitale hjemmebesøk og digitale hjemmeoppfølging. Som sykepleier i hjemmetjenesten jobber du tverrfaglig med blant annet saksbehandler, fysioterapeut og ergoterapeut. \nVi tilstreber at bydelens innbyggere skal motta likeverdige tjenester og at de skal bo trygt i eget hjem lengst mulig.\nStillingen er 100% fast stilling - 2 delt turnus (dag/kveld) - med arbeid hver 3. helg eller 2. hver helg med høy sats. \nBydelens hjemmesykepleie er fordelt etter geografi og innehar 4 distrikt for hjemmesykepleie, et distrikt for Avklaring og rehabilitering, praktisk bistand og egen nattjeneste. \nVinderen distrikt holder til i flotte, lokaler i Borgenveien 1 - ca 5 minutter unna Majorstuen t-banestasjon\nTiltredelse krever godkjent politiattest\n\nArbeidsoppgaver\n• Utføre god og faglig tjeneste i henhold til gjeldende lovverk og kvalitetskrav\n• Dokumentere og rapportere i fagsystemene Gerica, Elise og EQS\n• Undervise, veilede og informere brukere, pårørende, kollegaer, studenter og samarbeidspartnere\n• Planlegge, vurdere og koordinere tjenester, samt iverksette tiltak og mål i samarbeid med brukere og pårørende\n• Ha ansvarsvakt på kveld, helg og helligdager\n• Du må holde deg oppdatert innen eget fagområde, delta aktivt for felles kompetanseheving og være en pådriver i utviklingsarbeidet vårt\n• Bruke og utvikle velferdsteknologi og digitalt verktøy\nKvalifikasjoner\n• Norsk autorisasjon som sykepleier - oppgi HPR nummer i søknaden\n• Erfaring fra hjemmesykepleien er ønskelig\n• Gode grunnleggende dataferdigheter og evne til å sette deg raskt inn i nye systemer.\n• Det er ønskelig at du har erfaring med relevante IKT verktøy (Gerica, Elise, GAT, Pasientnett og EQS)\n• Førerkort klasse B\n• God muntlig og skriftlig fremstillingsevne (minimum tilsvarende C1, både skriftlig og muntlig)\nPersonlige egenskaper\n• Du er en positiv, motivert og løsningsorientert/endringsvillig person som møter brukere, pårørende og kollegaer på en faglig og profesjonell måte\n• Du er engasjert, har pågangsmot og gode samarbeidsevner\n• Du er effektiv og trives med å jobbe både selvstendig og i team\n• Du er nysgjerrig på nye velferdsteknologiske løsninger\n• Personlig egnethet vektlegges\nVi tilbyr\n• Et trivelig og inkluderende arbeidsmiljø med sosiale sammenkomster\n• Et godt faglig miljø som gir deg mulighet for utvikling\n• Spennende, varierte og utfordrende arbeidsoppgaver\n• Gode forsikrings og pensjonsordninger, Oslo kommune betaler 2% til pensjonssparing\n• Lønn etter Oslo kommunes lønnsregulativ\nKontaktinformasjon\nAina Fjeldheim Jessen, tjenesteleder, 99483279\n\nArbeidssted\nBorgenveien 1\n\n0370 Oslo\n\nNøkkelinformasjon:\nArbeidsgiver: Oslo kommune\n\nReferansenr.: 5221268938\n\nStillingsprosent: 100%\n\nFast\n\nSøknadsfrist: 17.01.2027"
+  },
+  {
+   "id": "nav-dd91a12d-b0ec-4c3c-9cf3-442ee89628d9",
+   "uuid": "dd91a12d-b0ec-4c3c-9cf3-442ee89628d9",
+   "title": "Har du lyst å jobbe med gode ledere, tjene godt og ta karrieren din til neste nivå?",
+   "jobtitle": "Key Account Manager B2B",
+   "employer": "Salent på vegne av samarbeidspartner",
+   "location": "OSLO, OSLO",
+   "postalCode": "0483",
+   "published": "2027-01-01T21:30:53+01:00",
+   "updated": "2027-01-01T21:31:34.65281+01:00",
+   "expires": "2027-01-15T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/dd91a12d-b0ec-4c3c-9cf3-442ee89628d9",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Salg og service / Salg, butikk- og varehandel"
+   ],
+   "description": "Bedriftsrådgiver\n\nHei der! På vegne av en god samarbeidspartner, søker vi deg som vil bli en viktig del av salgsteamet i Oslo. Du vil få muligheten å jobbe i et utrolig spennende marked med stort potensial.\n\nSom bedriftsrådgiver vil du få en variert arbeidshverdag hvor du selv får avtale og gjennomføre kundemøter og ha full kontroll over hele salgsprosessen. Vi selger Norges mest fremoverlente Telecom-løsninger, og du vil ha store inntjeningsmuligheter og mulighet for personlig utvikling.\n\nVi gir deg en god og profesjonell opplæring for å gjøre deg trygg og sikker i rollen. Du vil også få fortløpende coaching og salgstrening og vi vil gjerne hjelpe deg og støtte deg i dine kundemøter underveis, slik at du kan tjene godt og samtidig lære og utvikle deg.\n\nDu vil ha en flott kontorplass i et hyggelig arbeidsmiljø og jobbe sammen med noen av bransjens beste salgsledere som vil bistå deg i din reise. Vi legger stor vekt på at du skal trives i teamet og at vi skal ha et godt arbeidsmiljø. Vi vil at du gleder deg til å komme på jobb og yte ditt beste.\n\nHos oss vil du bli en fullt utlært bedriftsrådgiver og få en følelse av mestring, selvtillit og en flott meritt for karrieren din både internt og eksternt - våre salgsledere har selv startet på samme måte som deg og bygd sine karrierer hos oss.\n\nHvis du vil jobbe i et fint firma og miljø, tjene godt og lære og utvikle deg gjennom noen av bransjens beste salgsledere - så tror vi at dette er en veldig god plass for deg.\n\nVi tilbyr deg:\n\n• Veldig god lønn basert på provisjons og bonusordning, uten tak for inntjeningen, med solid grunnlønn i bunn\n• Hvis du leverer enligt budsjett vil du tjene sa 50.000kr/mnd, med mange som tjener 100.000kr/mnd og oppover\n• Mye konkurranser og premier - for at du skal få en ekstra gulerot og bonus når du gjør det bra\n• Salg av Norges mest fremvoerlente Telecom-løsninger fra Unifon, en bransje som alle \"har et forhold til\" og vil være mulige kunder av,\n• Et høyst motiverende, hyggelig og dedikert arbeidsmiljø\n• Hyggelige kollegaer du vil like å \"gå i krigen\", drikke kaffe, eller ta en fortjent fredagspils - sammen med\n• En flat organisasjon med raske besluttninger og kommandolinjer\n• Grunnermentalitet i alle kriker og kroker\n• Delikate og moderne kontorfasiliteter, inklusive treningsstudio i bottenplan\n• Profesjonell salgsopplæring, coaching og oppfølging - fra salgsledere som vet hva som skal til for å lykkes i bransjen\n• Karrieremuligheter internt, våre ledere har startet presis som deg og bygd seg oppover\n• Karrieremuligheter eksternt, hvis du bemestrer denne jobben vil du bli en stjerne videre i karrieren og i de fleste bransjer/jobber fremover\n• Arbeidstid er mandag til fredag kl 08.00-16.00, med en filosofi om \"frihet under ansvar\" når du er godt i gang\n\nKrav:\n\n• Flytende norsk - siden våre kunder er norske bedrifter\n\nHøres dette ut som noe for deg?\n\nKult, du kan ta kontakt eller sende CV/søknad så finner vi ut hvis dette er en god match.\n\nFor ytterligere informasjon eller spørsmål:\n\nTa kontakt med meg, så hjelper jeg til.\n\nKontaktinformasjon\n\nEpost: rj@salent.no, eller mobil: +47 46 30 54 32"
+  },
+  {
+   "id": "nav-48214c54-bab2-4f91-b7e1-f51b965ff8ee",
+   "uuid": "48214c54-bab2-4f91-b7e1-f51b965ff8ee",
+   "title": "Vil du tjene godt og bygge karriere i Telecom-bransjen?",
+   "jobtitle": "Salgskonsulent, Business-to-Business",
+   "employer": "Salent på vegne av samarbeidspartner",
+   "location": "OSLO, OSLO",
+   "postalCode": "0484",
+   "published": "2027-01-01T21:30:31+01:00",
+   "updated": "2027-01-01T21:31:20.051207+01:00",
+   "expires": "2027-01-15T00:00:00+01:00",
+   "applicationDue": "Snarest",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/48214c54-bab2-4f91-b7e1-f51b965ff8ee",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Kontor og økonomi / Megling"
+   ],
+   "description": "Salgskonsulent - B2B\n\nVil du kickstarte karrieren din innen salg og bli en del av et ledende Telecom-selskap i Norge?\n\nVi søker nå etter ambisiøse og dyktige salgskonsulenter som ønsker å bli en del av vårt salgsteam i Oslo. Enten du har et friår fra skolen og ønsker å tjene penger, eller du er en naturlig relasjonsbygger med lidenskap for salg -- dette kan være den perfekte muligheten for deg!\n\nHva tilbyr vi deg?\n\n• \nVeldig god lønn basert på provisjons- og bonusordning uten tak for inntjeningen, med solid grunnlønn i bunn. Hvis du leverer enligt budsjett, vil du kunne tjene godt -- mange av våre ansatte tjener 50.000kr/mnd og oppover.\n\n• \nFelles jobbing med oppslag og varme leads, som gir deg et godt utgangspunkt for å lykkes.\n\n• \nSalg av Norges mest fremoverlente Telecom-løsninger fra Unifon -- en bransje som alle \"har et forhold til\" og vil være mulige kunder av.\n\n• \nProfesjonell opplæring, coaching og kontinuerlig oppfølging fra erfarne salgsledere som vet hva som skal til for å lykkes i bransjen.\n\n• \nKarrieremuligheter både internt og eksternt -- våre salgsledere har selv startet på samme måte som deg og bygd sine karrierer hos oss.\n\n• \nEt motiverende, hyggelig og dedikert arbeidsmiljø, med kollegaer du vil like å \"gå i krigen\" sammen med, og kanskje ta en fortjent fredagspils etter en god uke!\n\n• \nModerne kontorfasiliteter i Nydalsveien 36 B, 0484 Oslo, med delikate lokaler og et miljø som legger til rette for både trivsel og produktivitet.\n\nHva ser vi etter i deg?\n\n• \nDu har en positiv innstilling og er motivert til å ta fatt på nye utfordringer.\n\n• \nMotivert av å påvirke egen lønn gjennom provisjon, og er selvgående nok til å styre din egen hverdag.\n\n• \nDu er over 18 år og behersker norsk meget godt, både skriftlig og muntlig.\n\n• \nTidligere salgserfaring kan være en fordel, men er ikke et krav -- innsatsvilje og motivasjon veier tyngre enn erfaring!\n\nArbeidstid og arbeidsplass:\n\nMandag -- fredag fra kl 09:00 -- 16:00 på kontoret i Nydalsveien 36 B, 0484 Oslo.\n\nHøres dette ut som noe for deg?\n\nKult! Send din CV/søknad i dag, så finner vi ut om dette er en god match!\n\nVi behandler alle henvendelser konfidensielt og fortløpende.\n\nFor ytterligere informasjon eller spørsmål:\n\nTa kontakt med: Rasmus Johansson\n\nEpost: rj@salent.no\n\nMobil: +47 46 30 54 32"
+  },
+  {
+   "id": "nav-f7df7c46-0e55-4d42-8669-0a96d19f9c52",
+   "uuid": "f7df7c46-0e55-4d42-8669-0a96d19f9c52",
+   "title": "Kel Byggrehabilitering as søker tømrere, malere og murer/flislegger🔨🖌️",
+   "jobtitle": "Tømrer",
+   "employer": "Kel Byggrehabilitering As",
+   "location": "OSLO",
+   "postalCode": null,
+   "published": "2027-01-01T20:41:18+01:00",
+   "updated": "2027-01-01T20:42:03.529446+01:00",
+   "expires": "2027-01-22T00:00:00+01:00",
+   "applicationDue": "2027-01-22",
+   "applicationUrl": "",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f7df7c46-0e55-4d42-8669-0a96d19f9c52",
+   "sourceurl": "",
+   "source": "Stillingsregistrering",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "Etter avtale",
+   "occupations": [
+    "Håndverkere / Tømrer og snekker"
+   ],
+   "description": "Vil du bli en del av et erfarent team innen bygg og rehabilitering?\n\nKel Byggrehabilitering AS søker en dyktig og pålitelig håndverker til varierte oppdrag innen oppussing, rehabilitering og byggarbeid.\n\nHva vi ser etter\n\nVi søker en dyktig og pålitelig håndverker som ønsker å bli en del av Kel Byggrehabilitering AS.\n\nVi ser etter deg som:\n\n• \nHar erfaring fra bygg, oppussing eller rehabilitering\n\n• \nEr praktisk anlagt og løsningsorientert\n\n• \nKan arbeide selvstendig og ta ansvar for egne oppgaver\n\n• \nEr nøyaktig og opptatt av kvalitet\n\n• \nHar god arbeidsmoral og møter presis\n\n• \nTrives med varierte arbeidsoppgaver\n\n• \nKan samarbeide godt med kollegaer og kunder\n\n• \nHar førerkort klasse B er en fordel\n\nFagbrev som tømrer/snekker er en fordel, men relevant erfaring kan kompensere for manglende fagbrev.\n\nArbeidsoppgaver\n\nArbeidsoppgavene vil være varierte og kan blant annet omfatte:\n\n● Oppussing og rehabilitering av boliger og næringsbygg\n\n● Tømrer- og snekkerarbeid\n\n● Innvendig og utvendig arbeid\n\n● Montering av vegger, himlinger og gulv\n\n● Etterisolering og bygging av bindingsverk\n\n● Montering av dører og vinduer\n\n● Listing og annet ferdigstillingsarbeid\n\n● Riving og klargjøring før rehabilitering\n\n● Sikre god kvalitet og ryddighet på arbeidsplassen\n\n● Samarbeide med kunder, kollegaer og andre faggrupper\n\nArbeidet utføres både selvstendig og sammen med andre, avhengig av prosjekt og oppgave.\n\nVi tilbyr\n\nKel Byggrehabilitering AS er en etablert bedrift innen bygg og rehabilitering. Vi utfører ulike typer oppussings- og rehabiliteringsarbeid for private og næringskunder.\n\nHos oss får du:\n\n• \nVarierte og spennende arbeidsoppgaver innen bygg og rehabilitering\n\n• \nEt godt og inkluderende arbeidsmiljø\n\n• \nMulighet til å utvikle dine faglige ferdigheter\n\n• \nSelvstendige arbeidsoppgaver med ansvar\n\n• \nKonkurransedyktige lønns- og arbeidsvilkår\n\n• \nMulighet for fast ansettelse og langsiktig arbeid"
+  },
   {
    "id": "nav-38c93b9f-dba1-4fc5-931f-0ac05b0e6d3e",
    "uuid": "38c93b9f-dba1-4fc5-931f-0ac05b0e6d3e",
@@ -56,6 +156,56 @@
     "Salg og service / Salg, butikk- og varehandel"
    ],
    "description": "Er du en resultatorientert og motivert person som trigges av gode salgsresultater og muligheten til å skape trygghet for kunder? Vi ser etter en selger agent til vårt team, som vil være med på å selge faste avtaler og hjelpe både private, bedrifter, borettslag og sameier med å beskytte seg skadedyr.\n\nHva vi ser etter\n\nHvem ser vi etter?\n\nVi ser etter en ambisiøs og engasjert selger som trives med å jobbe selvstendig og er motivert av å skape resultater. Du har gode kommunikasjonsevner og evner å bygge tillit hos kunder.\n\nVi ser for oss at du:\n\n• \nHar erfaring fra salg, gjerne oppsøkende eller B2B-salg (men ikke et krav).\n\n• \nEr resultatorientert, strukturert og selvgående.\n\n• \nTrives med å jobbe med mennesker og skape gode relasjoner.\n\n• \nHar gode kommunikasjonsevner, både muntlig og skriftlig på norsk.\n\n• \nEr løsningsorientert og har en positiv innstilling.\n\nEr du en person som liker utfordringer og ønsker å utvikle deg innen salg? Da kan dette være jobben for deg!\n\nArbeidsoppgaver\n\nArbeidsoppgaver:\n\n• \nAktivt oppsøke nye kunder og presentere våre løsninger.\n\n• \nKartlegge kundens behov og tilby skreddersydde løsninger.\n\n• \nOppnå salgsbudsjett og målsetninger.\n\n• \nDelta på salgsaktiviteter, kampanjer og messer.\n\n• \nRapportere salgsaktiviteter og resultater til leder.\n\n• \nVi ønsker at du har et lite AS, et enkeltmannsforetak, eller en annen selskapsform. Har du ikke, må dette opprettes.\n\nVi tilbyr\n\nVi tilbyr:\n\n• \nKonkurransedyktige betingelser med attraktiv provisjonsordning og bonuser.\n\n• \nFull opplæring og kontinuerlig faglig utvikling innen salg og skadedyrkontroll.\n\n• \nFleksibel arbeidshverdag med mulighet for å styre egen arbeidsdag.\n\n• \nEt positivt og inkluderende arbeidsmiljø med støtte fra erfarne kolleger.\n\n• \nSpennende karrieremuligheter i et voksende selskap.\n\n• \nTilgang til nødvendige arbeidsverktøy som mobil, PC og firmabil ved behov.\n\n• \nMuligheten til å jobbe med produkter og tjenester som gjør en forskjell for kunders trygghet og trivsel."
+  },
+  {
+   "id": "nav-2916bfce-d5e8-4b06-bfd5-0522d4258fd2",
+   "uuid": "2916bfce-d5e8-4b06-bfd5-0522d4258fd2",
+   "title": "Er du sulten på å tjene penger?",
+   "jobtitle": "Salgskonsulent",
+   "employer": "ABMARKETING AS",
+   "location": "OSLO, OSLO",
+   "postalCode": "0663",
+   "published": "2027-01-01T00:00:01+01:00",
+   "updated": "2027-01-01T21:30:22.444665+01:00",
+   "expires": "2027-01-15T23:59:59+01:00",
+   "applicationDue": "2027-01-15",
+   "applicationUrl": "https://apply.recman.page/job_post.php?id=497303&path=nav&sub_id=916",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/2916bfce-d5e8-4b06-bfd5-0522d4258fd2",
+   "sourceurl": "",
+   "source": "IMPORTAPI",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "",
+   "occupations": [
+    "Salg og service / Salg, butikk- og varehandel"
+   ],
+   "description": "Salgskonsulent\nHar du lyst til å tjene skikkelig bra og er gira på suksess?\nEr du glad i å prate med folk og digger følelsen av å vinne?\n\nHerlig! Da er dette kanskje noe for deg, for vi er på jakt etter nye selgere og salgskonsulenter som kan forsterke laget vårt.\nAB Marketing er et av Norges raskest voksende salgsbyråer innenfor direktesalg. Vi har hatt stor suksess med våre prosjekter innenfor stand- og dørsalg over hele landet, og ønsker nå å utvide i O.\n\nVi søker dedikerte selgere som vil bli nøkkelspillere i vårt team og hjelpe oss å bygge opp avdelingen i Oslo. Tidligere salgserfaring er ikke et krav, vi er vant til å lære opp de uten erfaring, det viktigste er at man har et stert ønske om å få det til.\n\nVi er en god gjeng som jobber på ulike team, noen team er på stand/felt og andre på dør, noen jobber med klassisk tjenstesalg, andre med fundraising/veldedighet, så her har du mulighet å velge det som passer deg best etter hvert.\n\nVi legger vekt på at du skal bli en del av teamet og at vi skal ha en bra arbeidsmiljø, slik at du trives godt, har det gøy og får prestert på ditt beste. Det har faktisk ført til en gjennomsnittslønn på 56 000 kr i måneden for de som jobber fulltid. Uansett om du har lang fartstid i salgsbransjen eller er helt fersk, vil vi ta godt vare på deg, sørge for at du utvikler deg videre, og leverer skikkelig gode resultater.\n\nDu får tilgang til vår egen salgsakademi, grundig personlig opplæring og coaching, og vi har en kultur hvor vi sørger for å lære og utvikle oss sammen, slik at vi blir de beste menneskene og selgerne vi kan. Ved å mestre salg ansikt til ansikt vil du bygge en ekstremt god erfaring som du kan bruke videre i karrieren uansett hvor du ender, i relasjoner, nettverking, presentasjoner, taler osv.\n\nFun fact: De fleste av våre ansatte fikk høre om oss fra en venn som allerede jobber her, og mange har faktisk byttet fra andre salgsbyråer til oss. Vi er også stolte og takknemlige for å ha fått sertifisering som \"Great Place To Work\" - så det virker som vi er en veldig god plass å være på.\n\nHos oss har du muligheten å tjene veldig godt og ha gøy, samtidig som du utvikler deg og bygger karriere. Så lenge du har en lyst å få det til, så hjelper vi deg å komme dit.\n\nVi tilbyr deg:\n• Attraktiv lønn og belønninger: Vi tilbyr en svært konkurransedyktig provisjonsmodell med mulighet for garantilønn i starten. Vi skal ha de beste modellene i bransjen, ettersom det gjør at våre selgere er førnøyde og blir, win-win. Våre selgere, enten de jobber full- eller deltids, har en gjennomsnittslønn på 42.000 kr/mnd, Våre beste selgere tjener fort over 100.000 kr hver måned. . Vi arrangerer også konkurranser med premier, fra kinobilletter, reiser og til klokker.\n• Verdifulle produkter: Jobb med produkter og tjenester som gir verdi til kundene, og som du kan være stolt av å selge. Vi samarbeider med noen av Norges største merkevarer, inkludert Talkmore, Fortum og anerkjente veldedige organisasjoner fra Norge.\n• Utviklingsmuligheter: Få faglig og personlig utvikling gjennom vårt eget salgsakademi. Du vil også ha tett oppfølging og coaching fra erfarne salgsledere som vet hva som skal til for å lykkes i bransjen..\n• Inspirerende arbeidsmiljø: Vi vet hvor viktig et godt arbeidsmiljø er for at vi alle skal lykkes med salget. En sosial og levende bedrift, alt ifra bordtennis på kontoret og folk som trener sammen, til middager og afterwork, her tar vi vare på hverandre og sørger for at vi har det bra. Vi lever etter prinsippet \"frihet under ansvar\", vi har selgere som jobber full- og deltid, stand teamet jobber sa 9-17, dørteamet 14-21, noen velger også å jobbe i helgen.\n• Karrieremuligheter: Se for deg en karrierevei som starter her og fører til spennende muligheter. Våre teamledere og salgssjefer har steget opp fra egne rekker, og våre gründere begynte som selgere akkurat som deg. Karrieremuligheter over tid - noen av de vi jobbet sammen med gjennom årene har blitt Salgssjefer, Rekrutteringsrådgivere, Finansmeglere, Account Manager innenfor IT og HR, startet egne bedrifter osv.\n• Lokasjon: Vi har hovedkontoret sentralt ved Helsfyr i Oslo, med avdelinger sentralt i Bergen og Stavanger. For de som ønsker er vi in i mellom på reisende fot, for å gjennomføre aktiviteter i hele landet.\n\nKrav:\n• Flytende muntlig Norsk/Skandinavisk - Siden våre kunder er Norske privatpersoner\n• Erfaring? - Selv om tidligere salgserfaring kan være en fordel for deg, er det absolutt ikke et krav fra vår side. Vi tror sterkt på å gi folk en sjanse til å lykkes, uavhengig av tidligere erfaring. Mange av våre mest suksessrike selgere startet uten erfaring, men med vilje, dedikasjon og vår støtte har de bygget vellykkede karrierer innen salg.\n\nHøres dette ut som noe for deg?\nKult, du kan ta kontakt eller sende CV/søknad så finner vi ut hvis dette er en god match. Vi ansetter fortløpende, og har mulighet å vente på deg med riktige evner.\n\nFor ytterligere informasjon eller spørsmål:\nTa kontakt med meg, så hjelper jeg til. Du kan også besøke vår hjemmeside: https://www.abmarketing.no/\n\nKontaktinformasjon\nEpost: rasmus@abmarketing.no, mobil: +47 46 30 54 32\nLinkedIn: https://www.linkedin.com/in/perrasmusjohansson/\nSøknad og CV kan også sendes via vår rekrutteringsportal:\nhttps://abmarketing.recman.no/register.php\n\nGleder meg til å høre fra deg! :)"
+  },
+  {
+   "id": "nav-186ae431-aa0c-41e5-8074-c900741b0f0a",
+   "uuid": "186ae431-aa0c-41e5-8074-c900741b0f0a",
+   "title": "Vil du tjene godt, utvikle deg, og bli med på vårt vekst eventyr?",
+   "jobtitle": "Salgkonsulent veldedighet",
+   "employer": "ABMARKETING AS",
+   "location": "OSLO, OSLO",
+   "postalCode": "0663",
+   "published": "2027-01-01T00:00:01+01:00",
+   "updated": "2027-01-01T21:25:53.803881+01:00",
+   "expires": "2027-01-15T23:59:59+01:00",
+   "applicationDue": "2027-01-15",
+   "applicationUrl": "https://apply.recman.page/job_post.php?id=497298&path=nav&sub_id=916",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/186ae431-aa0c-41e5-8074-c900741b0f0a",
+   "sourceurl": "",
+   "source": "IMPORTAPI",
+   "engagementtype": "Fast",
+   "extent": "Heltid",
+   "sector": "Privat",
+   "starttime": "",
+   "occupations": [
+    "Salg og service / Salg, butikk- og varehandel"
+   ],
+   "description": "Salgskonsulent veldedighet\nAB Marketing er et av Norges raskest voksende salgsbyråer innenfor direktesalg og veldedighet. Vi har hatt stor suksess med våre prosjekter innenfor stand- og dørsalg over hele landet og skal nå utvide i Oslo.\n\nVi søker dedikerte salgskonsulenter som vil bli nøkkelspillere i vårt team og være med oss å videreutvikle avdelingen i Oslo. Tidligere salgserfaring er ikke et krav, vi er vant til å lære opp de uten erfaring, det viktigste er at man har et stert ønske om å få det til.\n\nPer nå fokuserer vi på å bygge opp dør avdelingen gjennom salg/fundraising for en anerkjent norsk veldedighetsorganisasjon, for å så ekspandere med flere prosjekter etter hvert, så her vil det kunne åpne seg kule muligheter for deg hvis du viser til gode resultater og lederevne.\n\nVi legger stor vekt på at du blir en del av gjengen og at vi har et bra arbeidsmiljø, sånn at du trives, har det gøy, og presterer på topp. Det har faktisk ført til en gjennomsnittslønn på om lag 56.000 kr i måneden for de som jobber fulltid. Uansett om du har lang fartstid i salgsbransjen eller er helt fersk, vil vi ta godt vare på deg, sørge for at du utvikler deg videre, og leverer skikkelig gode resultater.\n\nDu får tilgang til vårt eget salgsakademi, grundig personlig opplæring og coaching - fra folk som vet hva som skal til for at du skal lykkes. Og hos oss har vi en kultur hvor vi sørger for å lære og utvikle oss sammen, slik at vi blir de beste menneskene og selgerne vi kan bli. Ved å mestre salg ansikt til ansikt, vil du bygge en vanvittig god erfaring som du kan dra nytte av uansett hvor veien fører deg – i relasjoner, nettverking, presentasjoner, taler - you name it!\n\nFun fact: De fleste av våre ansatte fikk høre om oss fra en venn som allerede jobber her, og mange har faktisk byttet fra andre salgsbyråer til oss. Vi er også stolte og takknemlige for å ha fått sertifisering som \"Great Place To Work\" - så det virker som vi er en veldig god plass å være på.\n\nHos oss har du muligheten å tjene veldig godt og ha gøy, samtidig som du utvikler deg og bygger karriere. Så lenge du har en lyst å få det til, så hjelper vi deg å komme dit.\n\nVi tilbyr deg:\n• Attraktiv lønn og belønninger: Vi tilbyr en svært konkurransedyktig provisjonsmodell med mulighet for garantilønn i starten. Vi skal ha de beste modellene i bransjen, ettersom det gjør at våre selgere er førnøyde og blir, win-win. Våre selgere, enten de jobber full- eller deltids, har en gjennomsnittslønn på 42.000 kr/mnd, Våre beste selgere tjener fort over 100.000 kr hver måned. . Vi arrangerer også konkurranser med premier, fra kinobilletter, reiser og til klokker.\n• Verdifulle produkter: Jobb med produkter og tjenester som gir verdi til kundene, og som du kan være stolt av å selge. Vi samarbeider med noen av Norges største merkevarer, inkludert Fortum og veldedige organisasjoner.\n• Utviklingsmuligheter: Få faglig og personlig utvikling gjennom vårt eget salgsakademi. Du vil også ha tett oppfølging og coaching fra erfarne salgsledere som vet hva som skal til for å lykkes i bransjen..\n• Inspirerende arbeidsmiljø: Vi vet hvor viktig et godt arbeidsmiljø er for at vi alle skal lykkes med salget. En sosial og levende bedrift, alt ifra bordtennis på kontoret og folk som trener sammen, til middager og afterwork, her tar vi vare på hverandre og sørger for at vi har det bra. Vi lever etter prinsippet \"frihet under ansvar\", vi har selgere som jobber full- og deltid, stand teamene jobber sa 9-17, dørteamene 14-21, noen velger også å jobbe i helgen.\n• Karrieremuligheter: Se for deg en karrierevei som starter her og fører til spennende muligheter. Våre teamledere og salgssjefer har steget opp fra egne rekker, og våre gründere begynte som selgere akkurat som deg. Karrieremuligheter over tid - noen av de vi jobbet sammen med gjennom årene har blitt Salgssjefer, Rekrutteringsrådgivere, Finansmeglere, Account Manager innenfor IT og HR, startet egne bedrifter osv.\n• Lokasjon: Vi har hovedkontoret sentralt ved Helsfyr i Oslo, med avdelinger sentralt i Bergen, Trondheim, Kristiansand og Stavanger. For de som ønsker er vi in i mellom på reisende fot, for å gjennomføre aktiviteter i hele landet.\n\nKrav:\n• Flytende muntlig Norsk/Skandinavisk - Siden våre kunder er Norske privatpersoner\n• Erfaring? - Selv om tidligere salgserfaring kan være en fordel for deg, er det absolutt ikke et krav fra vår side. Vi tror sterkt på å gi folk en sjanse til å lykkes, uavhengig av tidligere erfaring. Mange av våre mest suksessrike selgere startet uten erfaring, men med vilje, dedikasjon og vår støtte har de bygget vellykkede karrierer innen salg.\n\nHøres dette ut som noe for deg?\nKult, du kan ta kontakt eller sende CV/søknad så finner vi ut hvis dette er en god match. Vi ansetter fortløpende, og har mulighet å vente på deg med riktige evner.\n\nFor ytterligere informasjon eller spørsmål:\nTa kontakt med meg, så hjelper jeg til. Du kan også besøke vår hjemmeside: https://www.abmarketing.no/\n\nKontaktinformasjon\nEpost: rasmus@abmarketing.no, mobil: +47 46 30 54 32\nLinkedIn: https://www.linkedin.com/in/perrasmusjohansson/\nSøknad og CV kan også sendes via vår rekrutteringsportal:\nhttps://abmarketing.recman.no/register.php\n\nGleder meg til å høre fra deg! :)"
   },
   {
    "id": "nav-8764a4cb-3014-4626-9214-95a9f6a743a6",
@@ -3682,106 +3832,6 @@
     "Industri og produksjon / Elektro/elektronikk"
    ],
    "description": "Hvordan skalerer du en betalingsplattform på tvers av regioner uten å miste kontroll på data, oppetid eller gjenoppretting? Hos Dintero får du jobbe med nettopp de avveiingene, tett på både arkitekturen og produksjon.\n\nDette vil du gjøre. Skalere applikasjoner og databaser, forbedre kapasitetsplanlegging og observability, og gjøre failover, backup og gjenoppretting mer pålitelig. Automatiser drift og utrulling sammen med utviklerne som eier tjenestene.\n\nVi ser etter deg som har skalert distribuerte produksjonssystemer og kjenner replikering eller sharding. Erfaring med AWS og tjenester som DynamoDB, Aurora, Fargate eller Lambda er en fordel.\n\nHvorfor Dintero? Dintero er blant Norges raskest voksende teknologiselskaper i Deloitte Technology Fast 50 2026, med 466 % omsetningsvekst fra 2022 til 2025. Bare i 2025 økte betalingsvolumet med over 150 %, og plattformen håndterer over 150 millioner API-kall i måneden.\n\nDet gir deg reelle skaleringsutfordringer å løse. Dintero har bygget plattformen selv, og i et lite ingeniørmiljø får du ta tekniske valg og se effekten direkte i produksjon. Konkurransedyktig lønn og mulighet for opsjoner.\n\nSøk innen 10. januar 2027: Dinteros søknadsskjema."
-  },
-  {
-   "id": "nav-9f27c7e3-44b1-47a5-ae56-1c3855d79ce6",
-   "uuid": "9f27c7e3-44b1-47a5-ae56-1c3855d79ce6",
-   "title": "2 elbilmekanikere / EV Technicians – Tesla, høyvolt og diagnose, Oslo",
-   "jobtitle": "Bilmekaniker",
-   "employer": "Elbilexpressen AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0196",
-   "published": "2026-12-25T00:03:08+01:00",
-   "updated": "2026-12-30T17:01:00.341807+01:00",
-   "expires": "2027-01-15T00:00:00+01:00",
-   "applicationDue": "Snarest",
-   "applicationUrl": "",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/9f27c7e3-44b1-47a5-ae56-1c3855d79ce6",
-   "sourceurl": "",
-   "source": "Stillingsregistrering",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "2027-02-01",
-   "occupations": [
-    "Håndverkere / Mekaniker"
-   ],
-   "description": "Vil du løse de krevende feilene? Elbilexpressen søker to erfarne elbilmekanikere i Oslo. Fast jobb, fra 290 NOK/t og faglig utvikling. Søkere fra Sverige og andre land er velkomne. Join our EV workshop in Oslo – experienced technicians wanted.\n\nHva vi ser etter\n\n• \nSolid erfaring som bilmekaniker, med fagbrev eller tilsvarende dokumentert kompetanse.\n\n• \nErfaring med diagnostikk, elektrisk feilsøking og høyvoltsystemer på el- eller hybridbiler.\n\n• \nErfaring med Tesla er en fordel, men andre elbilmerker er også relevante.\n\n• \nDu jobber systematisk, selvstendig og sikkert, og kommuniserer godt på norsk, skandinavisk eller engelsk.\n\nSlik søker du: Bruk superrask søknad hos NAV, eller send CV og en kort beskrivelse av erfaringen din til ajet@elbilexpressen.no. Legg gjerne ved relevante fagbrev og kursbevis, og oppgi når du kan begynne. Søkere fra Sverige og andre land er velkomne.\n\nEnglish:\n\n• \nSubstantial vehicle mechanic experience, a trade certificate or equivalent documented qualifications.\n\n• \nExperience with diagnostics, electrical troubleshooting and high-voltage systems on EVs or hybrids.\n\n• \nTesla experience is an advantage, but other EV brands are also relevant.\n\n• \nSystematic, independent and safety-conscious approach, with good communication skills in a Scandinavian language or English.\n\nHow to apply: Apply through NAV or email your CV and a short summary of your experience, qualifications, training certificates and earliest start date to ajet@elbilexpressen.no. Applicants from Sweden and other countries are welcome.\n\nArbeidsoppgaver\n\n• \nService og mekanisk reparasjon av el- og hybridbiler, blant annet Tesla.\n\n• \nSystematisk feilsøking, diagnostikk og elektriske målinger.\n\n• \nFeilsøking og reparasjon av drivlinje og høyvoltsystemer innenfor egen kompetanse og gjeldende sikkerhetsrutiner.\n\n• \nDokumentasjon og kvalitetssikring av utført arbeid.\n\nEnglish:\n\n• \nService and mechanical repairs on electric and hybrid vehicles, including Tesla.\n\n• \nSystematic troubleshooting, diagnostics and electrical testing.\n\n• \nDrivetrain and high-voltage diagnostics and repairs within your qualifications and safety procedures.\n\n• \nDocumentation and quality checks.\n\nVi tilbyr\n\n• \nFast 100 % stilling med arbeid på dagtid, mandag til fredag.\n\n• \nLønn fra 290 kr/t brutto, avhengig av erfaring og kompetanse.\n\n• \nKurs og faglig utvikling gjennom MECA og andre relevante aktører.\n\n• \nVarierte oppgaver -- fra service og mekanikk til avansert elbildiagnostikk.\n\n• \nMulighet til å være med på å bygge opp et spesialisert elbilverksted i Oslo.\n\nEnglish:\n\n• \nPermanent, full-time job with daytime work, Monday to Friday.\n\n• \nGross hourly salary from NOK 290, depending on experience and skills.\n\n• \nTraining and professional development through MECA and other relevant providers.\n\n• \nVaried work from servicing and mechanical repairs to advanced EV diagnostics.\n\n• \nThe opportunity to help build a specialist EV workshop in Oslo."
-  },
-  {
-   "id": "nav-bc092b73-0134-4869-893a-c39c8176497d",
-   "uuid": "bc092b73-0134-4869-893a-c39c8176497d",
-   "title": "Business Controller",
-   "jobtitle": "Business Controller",
-   "employer": "CargoNet AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0191",
-   "published": "2026-12-25T00:00:00+01:00",
-   "updated": "2026-12-28T10:45:39.485844+01:00",
-   "expires": "2027-01-17T00:00:00+01:00",
-   "applicationDue": "2027-01-17T00:00:00",
-   "applicationUrl": "https://candidate.webcruiter.com/cv?advertid=5227885590&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/bc092b73-0134-4869-893a-c39c8176497d",
-   "sourceurl": "",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "",
-   "occupations": [
-    "Kontor og økonomi / Bank finans forsikring"
-   ],
-   "description": "Vil du bruke økonomisk innsikt til å skape konkrete forbedringer i en av Norges viktigste transportvirksomheter?\nCargoNet er inne i en spennende utvikling der økt lønnsomhet, effektiv drift og styrket konkurransekraft står sentralt. Vi søker nå en analytisk og forretningsorientert Business Controller som ønsker å bidra aktivt til selskapets videre utvikling. \nHos oss får du en sentral rolle i skjæringspunktet mellom økonomi, kommersiell virksomhet og operativ drift. Du vil jobbe tett med ledere og fagmiljøer for å forstå hva som driver resultatene, identifisere forbedringsmuligheter og omsette analyser til konkrete tiltak. \nStillingen vil også ha en viktig rolle i CargoNets forbedrings- og transformasjonsarbeid, der målet er å realisere varige økonomiske og operative gevinster. \nVi ser etter deg som ikke bare er opptatt av å forklare tallene, men som også ønsker å påvirke dem.\n\nDin arbeidshverdag: \nSom Business Controller vil du være en viktig sparringspartner for ledere og beslutningstakere i CargoNet. \nDu skal bidra til å styrke den økonomiske virksomhetsstyringen gjennom gode analyser, relevante styringsindikatorer og tydelige beslutningsgrunnlag. Rollen kombinerer tradisjonell økonomioppfølging med et sterkt fokus på forretningsutvikling, lønnsomhet og kontinuerlig forbedring.\nDine viktigste arbeidsoppgaver vil være å:\n• Analysere økonomiske og operative resultater og identifisere sentrale resultat- og kostnadsdrivere\n• Utarbeide og følge opp budsjetter, prognoser og økonomiske handlingsplaner\n• Utvikle lønnsomhetsanalyser på tvers av kunder, produkter, transportkorridorer og aktiviteter\n• Bidra til bedre forståelse av sammenhengen mellom operativ drift, ressursutnyttelse og økonomiske resultater\n• Utarbeide beslutningsgrunnlag for investeringer, forbedringstiltak og kommersielle beslutninger\n• Identifisere og følge opp tiltak som styrker lønnsomhet, produktivitet og kapitalutnyttelse\n• Bidra til å dokumentere og følge opp økonomiske gevinster fra selskapets forbedrings- og transformasjonsinitiativ\n• Videreutvikle KPI-er, rapportering og styringsinformasjon i samarbeid med ledere og fagmiljøer\n• Utnytte data, digitale verktøy og AI til å effektivisere analyse- og rapporteringsprosesser\nDu vil få mulighet til å arbeide tett på den operative virksomheten og bidra til beslutninger som har direkte betydning for CargoNets økonomiske resultater.\nHvilken kompetanse trenger du for å lykkes?\nVi ser etter deg som har solid økonomisk forståelse, gode analytiske ferdigheter og interesse for hvordan virksomheter skaper verdier. \n\nVi tror du har:\n• Høyere relevant utdanning innen økonomi, finans, industriell økonomi eller tilsvarende\n• Erfaring fra controlling, økonomisk analyse, virksomhetsstyring eller tilsvarende roller\n• God forståelse for resultatregnskap, balanse, kontantstrøm og sentrale økonomiske sammenhenger\n• Erfaring med budsjettering, prognoser, lønnsomhetsanalyser og økonomisk rapportering\n• Svært gode ferdigheter i Excel og erfaring med analyse- og rapporteringsverktøy\n• Evne til å formidle komplekse analyser på en enkel og beslutningsorientert måte\nDet er en fordel om du også har:\n• Erfaring fra transport, logistikk, industri eller annen kapitalintensiv virksomhet\n• Erfaring med Power BI, datamodellering eller avanserte analyseverktøy\n• Erfaring med utvikling av business case, forbedringsprosjekter eller gevinstrealisering\n• Interesse for digitalisering, automatisering og bruk av AI i økonomifunksjonen\nVi er åpne for kandidater med ulik erfaringsbakgrunn. Det viktigste er at du kombinerer analytiske evner med forretningsforståelse og et ønske om å skape resultater.\nPersonlige egenskaper\n• Du er nysgjerrig på hva som ligger bak tallene, og liker å forstå hvordan virksomheten faktisk fungerer\n• Du evner å se sammenhenger mellom økonomi, kunder og operativ drift, og bruker denne innsikten til å utfordre etablerte sannheter og identifisere forbedringsmuligheter\nVi tror du vil lykkes hos oss dersom du:\n• Er analytisk, strukturert og har god gjennomføringsevne\n• Har sterk forretningsforståelse og er opptatt av verdiskaping\n• Tar initiativ, stiller gode spørsmål og utfordrer konstruktivt\n• Kommuniserer godt og bygger tillit på tvers av fagområder\n• Trives med å jobbe tett på virksomheten og omsette analyser til handling\n• Er utviklingsorientert og ønsker å bidra til smartere arbeidsprosesser og bedre beslutninger\n• Du er ikke bare en som rapporterer hva som har skjedd. Du ønsker å bidra til det som skal skje\nVi tilbyr\n• Du får mulighet til å påvirke beslutninger som har direkte betydning for CargoNets lønnsomhet og utvikling\n• Du jobber i skjæringspunktet mellom økonomi, kommersiell virksomhet og operativ drift, med innsikt i hele verdikjeden\n• Du får bidra til å videreutvikle økonomistyringen og ta i bruk nye analysemetoder, teknologi og digitale verktøy\n• Du arbeider med alt fra løpende resultatoppfølging til strategiske analyser, investeringer og forbedringsinitiativ\n• Du bidrar til å gjøre godstransport på jernbane mer konkurransedyktig, effektiv og bærekraftig\n• Konkurransedyktige betingelser, gode pensjons- og forsikringsordninger samt personalbillettordning\nBakgrunnsjekk: For å sikre et trygt og pålitelig arbeidsmiljø gjennomfører vi bakgrunnssjekk i enkelte prosesser. Dette kan omfatte verifisering av opplysninger fra CV og annen dokumentasjon, samt gjennomgang av åpent tilgjengelig informasjon. Du vil alltid bli informert på forhånd, og bakgrunnssjekk gjennomføres kun med ditt samtykke.\n\nKontaktinformasjon\nRunar Steen, CFO/økonomidirektør, 950 59 968\n\nTrine Curri, HR-rådgiver, trine.curri@cargonet.no\n\nArbeidssted\nSchweigaards gate 23\n\n0191 Oslo\n\nNøkkelinformasjon:\nArbeidsgiver: CargoNet AS\n\nReferansenr.: 5227885590\n\nStillingsprosent: 100%\n\nFast\n\nSøknadsfrist: 17.01.2027"
-  },
-  {
-   "id": "nav-05e9bbab-5902-44dd-8458-6db7884fef2d",
-   "uuid": "05e9bbab-5902-44dd-8458-6db7884fef2d",
-   "title": "HMS-sjef",
-   "jobtitle": "HMS-sjef",
-   "employer": "CargoNet AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0191",
-   "published": "2026-12-25T00:00:00+01:00",
-   "updated": "2026-12-28T10:34:56.855547+01:00",
-   "expires": "2027-01-17T00:00:00+01:00",
-   "applicationDue": "2027-01-17T00:00:00",
-   "applicationUrl": "https://candidate.webcruiter.com/cv?advertid=5227048225&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/05e9bbab-5902-44dd-8458-6db7884fef2d",
-   "sourceurl": "",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "",
-   "occupations": [
-    "Kontor og økonomi / Ledelse, administrasjon og rådgivning"
-   ],
-   "description": "Vil du bidra til å utvikle et trygt og godt arbeidsmiljø i en virksomhet med en viktig samfunnsrolle? \n\nVi søker en HMS-sjef som brenner for mennesker, arbeidsmiljø og sikkerhet samt forbedring. Hos oss får du muligheten til å påvirke hvordan vi jobber med HMS i hele virksomheten, fra forebyggende sikkerhetsarbeid og risikostyring til utvikling av et godt fysisk og psykososialt arbeidsmiljø.\nDu vil være en viktig faglig rådgiver for våre ledere og en sentral samarbeidspartner for vernetjenesten. Vi ser etter deg som kombinerer solid fagkompetanse med evnen til å skape engasjement, samarbeid og konkrete resultater\n\nDine viktigste arbeidsoppgaver:\n• Ha fagansvar for HMS, inkludert fysisk og psykososialt arbeidsmiljø, trafikksikkerhet, operasjonell risikostyring, sikring og beredskap\n• Videreutvikle HMS-mål, planer, faglige krav og styrende HMS-dokumenter. Følge opp måloppnåelsen og gi ledelsen analyser og beslutningsgrunnlag\n• Videreutvikle sikkerhetskulturen og det forebyggende arbeidet med fysisk og psykososialt arbeidsmiljø, blant annet gjennom kartlegging og oppfølging av arbeidsmiljøundersøkelser\n• Veilede linjeledere i risikovurderinger og følge opp prioriterte risikoreduserende tiltak.\n• Følge opp uønskede hendelser, nestenulykker og skader. Undersøke alvorlige hendelser og sikre at årsaksanalysene brukes til læring og forebygging\n• Videreutvikle sikringsarbeidet og beredskapen gjennom trussel- og sårbarhetsvurderinger, beredskapsplaner og øvelser\n• Samarbeide tett med hovedverneombud, lokale verneombud og bedriftshelsetjenesten om arbeidsmiljø og forebygging\n• Koordinere og følge opp arbeidet i det sentrale og de lokale arbeidsmiljøutvalgene (AMU) innenfor utvalgenes mandat\n• Bidra til HMS-opplæring og følge opp krav til sikkerhetskritisk kompetanse og instrukser i samarbeid med ansvarlige ledere\n• Gi ledere på alle nivåer faglige råd om arbeidsmiljø, forebygging og sikkerhet, og være faglig kontaktpunkt for myndigheter i HMS- og sikkerhetsspørsmål\n• Samarbeide med kvalitets- og miljøsjefen om avvik, revisjoner og forbedring av HMS-arbeidet i styringssystemet. \n• Gi sikkerhetsfaglige innspill til arbeidet med sikkerhetssertifikatet, som kvalitets- og miljøsjefen koordinerer\n\n• Delta i konsern felles fagforum og bidra til erfaringsdeling og utvikling på tvers av virksomheten\nHvem ser vi etter?\nVi ser etter deg som har solid HMS-faglig kompetanse, god organisasjonsforståelse og evne til å omsette faglige krav til praktiske løsninger.\nVi ønsker at du har:\n• Relevant høyere utdanning innen HMS, sikkerhet, risikostyring eller tilsvarende\n• Erfaring med systematisk HMS-arbeid, risikovurderinger og forbedringsprosesser\n• God kunnskap om arbeidsmiljøregelverket og arbeid med fysisk og psykososialt arbeidsmiljø\n• Erfaring med hendelsesoppfølging, undersøkelser og forebyggende HMS-arbeid\n\n• God skriftlig og muntlig fremstillingsevne\nFor å lykkes i rollen tror vi at du:\n• Er trygg i faget og evner å utfordre og støtte ledere på en konstruktiv måte\n• Er strukturert, analytisk og har god gjennomføringsevne\n• Skaper tillit og bygger gode relasjoner på tvers av organisasjonen\n• Er utviklingsorientert og ser muligheter for forbedring\n• Kommuniserer tydelig og gjør komplekse problemstillinger forståelige\n• Trives med å kombinere strategisk utviklingsarbeid og praktisk problemløsning\nDette får du i hverdagen som en del av CargoNet-laget:\nHos oss får du en spennende og betydningsfull rolle i et selskap med et viktig samfunnsoppdrag.\nDu får:\n• Mulighet til å påvirke og videreutvikle HMS-arbeidet i hele virksomheten\n• En sentral rolle med stor faglig bredde og varierte arbeidsoppgaver\n• Tett samarbeid med ledere, medarbeidere og vernetjenesten\n• Mulighet til å bidra til å gjøre godstransport på jernbane mer konkurransedyktig og bærekraftig\n• Et arbeidsmiljø med engasjerte kolleger og gode muligheter for utvikling\n• Konkurransedyktige betingelser, gode pensjons- og forsikringsordninger samt personalbillettordning\nVi tror på mangfold og inkludering, og oppfordrer alle som kjenner seg igjen i rollen til å søke.\nBakgrunnsjekk: For å sikre et trygt og pålitelig arbeidsmiljø gjennomfører vi bakgrunnssjekk i enkelte prosesser. Dette kan omfatte verifisering av opplysninger fra CV og annen dokumentasjon, samt gjennomgang av åpent tilgjengelig informasjon. Du vil alltid bli informert på forhånd, og bakgrunnssjekk gjennomføres kun med ditt samtykke.\n\nKontaktinformasjon\nTrine Alexandersen, HR-direktør, 917 07 464\n\nArbeidssted\nSchweigaards gate 23\n\n0191 Oslo\n\nNøkkelinformasjon:\nArbeidsgiver: CargoNet AS\n\nReferansenr.: 5227048225\n\nStillingsprosent: 100%\n\nFast\n\nSøknadsfrist: 17.01.2027"
-  },
-  {
-   "id": "nav-9a8b6b65-961b-4334-aba6-78f5caf4a871",
-   "uuid": "9a8b6b65-961b-4334-aba6-78f5caf4a871",
-   "title": "Materiellsjef",
-   "jobtitle": "Materiellsjef",
-   "employer": "CargoNet AS",
-   "location": "OSLO, OSLO",
-   "postalCode": "0668",
-   "published": "2026-12-25T00:00:00+01:00",
-   "updated": "2026-12-28T10:33:54.081357+01:00",
-   "expires": "2027-01-17T00:00:00+01:00",
-   "applicationDue": "2027-01-17T00:00:00",
-   "applicationUrl": "https://candidate.webcruiter.com/cv?advertid=5225856553&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/9a8b6b65-961b-4334-aba6-78f5caf4a871",
-   "sourceurl": "",
-   "source": "IMPORTAPI",
-   "engagementtype": "Fast",
-   "extent": "Heltid",
-   "sector": "Privat",
-   "starttime": "",
-   "occupations": [
-    "Industri og produksjon / Maskinteknikk og mekanikk"
-   ],
-   "description": "Vil du være med å sikre fremtidens godstransport på jernbane?\nCargoNet har en viktig rolle i å sikre trygg, effektiv og bærekraftig godstransport på jernbane. For å lykkes trenger vi lokomotiver og vogner som er tilgjengelige når de skal, og som utnyttes på best mulig måte. Nå ser vi etter en Materiellsjef som vil være med og utvikle dette viktige området videre.\n\nSom Materiellsjef får du en sentral rolle i å utvikle og forvalte CargoNets rullende materiell. Du skal bidra til høy driftssikkerhet, god materielltilgjengelighet og kostnadseffektive løsninger, i tett samarbeid med våre leverandører og fagmiljøer.\nVi ser etter deg som kombinerer teknisk innsikt med god økonomisk og kommersiell forståelse, og som motiveres av å skape resultater, utvikle gode løsninger og gjøre oss enda bedre.\n\nHva skal du gjøre? \nSom Materiellsjef får du det samlede ansvaret for å utvikle og forvalte CargoNets rullende materiell. Du leder arbeidet med materiellstrategi, anskaffelser, vedlikehold og leverandørsamarbeid. Målet er trygg og stabil drift, god kvalitet og riktig kostnadsnivå. Du rapporterer til direktør Togfremføring og er en del av ledergruppen i området. \nDu skal blant annet: \n• Sørge for at vi har riktig kapasitet og en materiellportefølje som møter behovene i togproduksjonen\n• Forbedre materielltilgjengeligheten og redusere tekniske feil, driftsavbrudd og vedlikeholdskostnader\n• Utvikle beslutningsgrunnlag og lede strategiske anskaffelser av lokomotiver og vogner\n• Forhandle og følge opp leverandøravtaler med tydelige forventninger til kvalitet, pris og levering\n• Bruke driftsdata, teknologi og tilstandsbasert vedlikehold til å ta bedre beslutninger\n• Sikre at arbeidet følger krav til sikkerhet, HMS og vedlikehold, inkludert regelverket for vedlikeholdsansvarlig enhet (ECM)\n• Utvikle medarbeidere, arbeidsprosesser og en kultur der vi lærer og forbedrer oss sammen\nHva må du kunne noe om for å lykkes i rollen? \nVi tror du har relevant teknisk utdanning og erfaring fra et miljø der sikkerhet, drift og økonomi må fungere sammen. \nVi ser særlig etter:\n• Høyere teknisk utdanning innen et relevant fagområde\n• Minst 3–5 års erfaring med utvikling, anskaffelse, drift eller vedlikehold av teknisk materiell\n• Erfaring med kontrakter, leverandøroppfølging og kommersielle forhandlinger\n• God økonomiforståelse, gjerne med erfaring fra investeringsvurderinger og kostnadsforbedringer\n• Erfaring med prosjektledelse og forbedringsarbeid\n• Det er en fordel om du bruker data aktivt i forbedringsarbeid eller har erfaring med ny teknologi og løsninger med lave utslipp\nDette tror vi er viktige personlige egenskaper for å trives:\n• Du er strategisk og analytisk, men samtidig operativ og handlingsorientert\n• Du har sterk kommersiell forståelse og utfordrer etablerte løsninger\n• Du er tydelig, strukturert og beslutningsdyktig\n• Du skaper resultater gjennom medarbeidere og samarbeidspartnere\n• Du evner å balansere sikkerhet, kvalitet, tilgjengelighet og økonomi\n• Du har gjennomføringskraft og motiveres av kontinuerlig forbedring\nDette får du i hverdagen som en del av CargoNet-laget:\n• Stor påvirkning på CargoNets materiellstrategi og fremtidige investeringer\n• Mulighet til å utvikle en mer effektiv og konkurransedyktig materiellforvaltning\n• Ansvar for betydelige økonomiske verdier og strategiske leverandørrelasjoner\n• Tett samarbeid med operative miljøer, tekniske fagmiljøer og selskapets ledelse\n• Mulighet til å bidra til mer bærekraftig godstransport gjennom teknologi og smartere ressursutnyttelse\n• Konkurransedyktige betingelser, gode pensjons- og forsikringsordninger samt personalbillettordning\nBakgrunnsjekk:For å sikre et trygt og pålitelig arbeidsmiljø gjennomfører vi bakgrunnssjekk i enkelte prosesser. Dette kan omfatte verifisering av opplysninger fra CV og annen dokumentasjon, samt gjennomgang av åpent tilgjengelig informasjon. Du vil alltid bli informert på forhånd, og bakgrunnssjekk gjennomføres kun med ditt samtykke.\n\nKontaktinformasjon\nTrine Curri, HR-rådgiver, trine.curri@cargonet.no\n\nArbeidssted\nAlfaset 3. Industrivei 27\n\n0668 Oslo\n\nNøkkelinformasjon:\nArbeidsgiver: CargoNet AS\n\nReferansenr.: 5225856553\n\nStillingsprosent: 100%\n\nFast\n\nSøknadsfrist: 17.01.2027"
   }
  ]
 }
